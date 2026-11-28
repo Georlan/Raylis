@@ -4,55 +4,17 @@ Base inicial do site/catálogo digital da **Raylis Produtos Naturais**, criada p
 
 **Estado:** estrutura funcional; cadastro oficial ainda não recebido. A versão pública não exibe itens fictícios como mercadorias reais.
 
-## Interface mobile-first
+## Interface mobile-first — Raylis 2.0
 
-A UI atual é **programada em HTML, CSS e JavaScript reais**, não reproduz um mockup ou uma tela de IA. O site usa componentes simples que funcionam em celular, teclado e mouse.
+A interface prioriza busca e descoberta do catálogo. A nova abertura tipográfica não usa fotografia gerada; categorias têm ícones vetoriais e nomes visíveis. Produtos sem fotos reais exibem um aviso neutro, não uma representação fictícia. O logotipo oficial, a busca sem acentos, os filtros, a paginação, o modo demo, o catálogo JSON e os canais oficiais foram preservados.
 
-- **Entrada compacta:** cabeçalho fixo, abertura curta e início do catálogo próximo da primeira tela.
-- **Categorias em trilho horizontal:** controle por toque/arrasto, botões de avançar e voltar, indicação da categoria ativa.
-- **Busca de produtos:** destaque no topo da seção, atalho da lupa no cabeçalho e filtros rápidos por categoria.
-- **Filtros mobile em painel inferior:** drawer com categorias, marca e disponibilidade, contador e botão de fechar. Desktop usa painel lateral temporário.
-- **Resultados compactos:** 12 cards por lote, detalhes em dialog e botão de consulta pelo WhatsApp somente para produtos reais.
-- **Navegação mobile fixa:** Início, Categorias, Catálogo e Contato.
-- **Animações discretas:** resposta a hover, leve efeito de ponteiro na composição ilustrada da abertura, transição de cards e estados ativos. Respeita `prefers-reduced-motion`; no celular, nenhuma interação depende de hover.
-- **Asset independente:** ícone `assets/whatsapp.svg`, leve, local, inserido nos links de contato. Não carrega imagem de terceiros.
-- **Sem fluxos falsos:** nenhuma sacola, pedido, checkout, preço, estoque, avaliações ou informações de saúde inventados.
-- **Sem custo recorrente de aplicação:** o catálogo é JSON estático, sem API, autenticação nem servidor remoto.
-
-A nova camada visual está em `styles/app-ui.css`. Os estilos anteriores foram mantidos como base de compatibilidade durante a transição; consolidar as folhas após a aprovação visual. O conteúdo de demonstração contém itens fictícios claramente identificados e não disponibiliza ações de compra.
-
-## Cabeçalho e abertura atualizados
-
-O cabeçalho usa os elementos reais da Raylis, com marca, navegação por seções, pesquisa e WhatsApp. No desktop, o item da navegação correspondente à seção visível recebe um indicador discreto. No celular, a navegação colapsa em menu e a abertura preserva leitura e ação sem depender de hover.
-
-A abertura foi reconstruída separando conteúdo HTML de fotografia: `assets/photos/hero-editorial.webp` é um recorte editorial sem textos, extraído da referência visual aprovada. A fotografia é decorativa e **não corresponde a um item específico do estoque**. Fundo e transição são controlados por CSS, enquanto texto, botão e localização são elementos HTML; nenhum print de interface é publicado como imagem de página.
-
-Estilos da navegação: `styles/app-ui.css`. Estilos responsivos da abertura: `styles/artwork.css`. Navegação ativa: `src/app.mjs`.
-
-## Assets individuais das categorias
-
-A Raylis usa **sete fotografias editoriais otimizadas** em WebP. Cada imagem fica em um arquivo independente; as seis categorias são botões reais, não uma imagem de interface. As fotografias foram produzidas com IA como *direção de arte ilustrativa*, sem copiar marcas, embalagens reais, preços ou textos.
-
-| Categoria | Arquivo | Uso |
-| --- | --- | --- |
-| Chás e infusões | `assets/photos/category-chas.webp` | Botão da categoria |
-| Suplementos | `assets/photos/category-suplementos.webp` | Botão da categoria |
-| Vitaminas e minerais | `assets/photos/category-vitaminas.webp` | Botão da categoria |
-| Alimentos naturais | `assets/photos/category-alimentos.webp` | Botão da categoria |
-| Cuidados pessoais | `assets/photos/category-cuidados.webp` | Botão da categoria |
-| Outros produtos | `assets/photos/category-outros.webp` | Botão da categoria |
-| Fotografia de chá | `assets/photos/hero-editorial.webp` | Abertura da página |
-
-### Comportamento e acessibilidade
-
-- O HTML e o JavaScript renderizam os cartões como `<button>` com `aria-pressed` e selecionam efetivamente a categoria correspondente, inclusive por teclado.
-- O trilho rola horizontalmente pelo toque, mouse ou botões anterior/próximo.
-- Em telas com mouse, as fotos têm movimento leve no hover. Em dispositivos de toque, não há dependência de hover. `prefers-reduced-motion` desabilita transições.
-- Os itens demonstrativos são explicitamente fictícios. Quando um produto não tem foto real, aparece a **imagem ilustrativa de sua categoria**, com aviso visível. Nunca usar estas fotografias como prova de que um item específico é comercializado.
-- A consulta por WhatsApp continua restrita a produtos reais. Não há checkout ou backend.
-- A marca oficial continua usando os arquivos Raylis de logo e símbolo aprovados anteriormente.
-
-Os caminhos são centralizados em `src/artwork.mjs`; o CSS fica em `styles/artwork.css` e a interação em `src/app.mjs`. Para trocar uma fotografia, basta substituir o arquivo mantendo o nome, ou atualizar o mapeamento. O objetivo é que os clientes reconheçam a categoria pelos elementos visuais, e que as fotos oficiais dos produtos tenham precedência quando cadastradas.
+- Busca com botão explícito antes das categorias, campo de 16 px e retorno de contagem.
+- Categorias em grade, duas colunas no celular, sem trilho obrigatório.
+- Filtros em painel responsivo, permanecem abertos enquanto o cliente refina os resultados; Escape e foco de retorno.
+- Navegação inferior em quatro colunas, com WhatsApp explícito.
+- Estilos atuais centralizados em `styles.css`; `styles/contacts.css` é uma base de compatibilidade. Os módulos fotográficos antigos não são carregados pela interface.
+- Sem novas dependências de execução, sem checkout e sem alteração no catálogo real.
+- Identidade, regras e verificação: [DESIGN.md](DESIGN.md).
 
 ## Navegação
 

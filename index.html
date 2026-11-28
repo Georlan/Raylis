@@ -8,15 +8,14 @@
   <meta name="description" content="Explore o catálogo de produtos naturais da Raylis. Encontre por categoria, pesquise e converse diretamente com a loja." />
   <title>Raylis | Produtos Naturais</title>
   <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml" />
-  <link rel="stylesheet" href="./styles.css" />
   <link rel="stylesheet" href="./styles/contacts.css" />
-  <link rel="stylesheet" href="./styles/app-ui.css" />
-  <link rel="stylesheet" href="./styles/artwork.css" />
+  <link rel="stylesheet" href="./styles.css" />
   <script type="module" src="./src/app.mjs"></script>
+  <meta name="raylis-design" content="catalogo-mobile-v2" />
 </head>
-<body>
+<body id="inicio">
   <a class="skip-link" href="#catalogo">Ir para o catálogo</a>
-  <header class="site-header" id="inicio">
+  <header class="site-header">
     <div class="container header-inner">
       <a class="brand" href="#inicio" aria-label="Raylis Produtos Naturais, início">
         <img class="brand-symbol" src="./assets/raylis-symbol.svg" alt="" width="70" height="37" />
@@ -49,18 +48,22 @@
 
   <main>
     <section class="hero" aria-labelledby="hero-title">
-      <div class="container">
-        <div class="hero-card" id="hero-card">
-          <div class="hero-content">
-            <p class="hero-kicker">RAYLIS PRODUTOS NATURAIS</p>
-            <h1 id="hero-title">Os produtos da Raylis, <em>sem perder tempo.</em></h1>
-            <p class="hero-description">Pesquise por nome, marca ou categoria. Se tiver dúvidas, fale diretamente com a loja.</p>
-            <a class="button hero-button" href="#catalogo">Explorar catálogo <span aria-hidden="true">↗</span></a>
-          </div>
-          <div class="hero-visual" aria-hidden="true">
-            <img class="hero-artwork" src="./assets/photos/hero-editorial.webp" alt="" width="900" height="449" fetchpriority="high" decoding="async" />
-            <span class="hero-visual-caption"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg> JAGUARIBARA, CE</span>
-          </div>
+      <div class="container hero-card" id="hero-card">
+        <div class="hero-content">
+          <p class="hero-kicker"><span class="location-dot"></span> JAGUARIBARA · CE</p>
+          <h1 id="hero-title">Produtos naturais.<br><em>Perto de você.</em></h1>
+          <p class="hero-description">Encontre os produtos da Raylis e consulte nossa loja.</p>
+        </div>
+        <div class="hero-search">
+          <p class="search-heading">O que você procura?</p>
+          <form id="search-form" class="search-field" role="search">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8" /><path d="m16 16 5 5" /></svg>
+            <label class="sr-only" for="search-input">Buscar produtos</label>
+            <input id="search-input" type="search" name="q" placeholder="Ex.: chá, granola, vitamina C" enterkeyhint="search" autocomplete="off" />
+            <button class="search-clear" id="search-clear" type="button" aria-label="Limpar busca" hidden>×</button>
+            <button type="submit" class="search-submit">Buscar</button>
+          </form>
+          <p id="search-summary" class="search-summary" hidden></p>
         </div>
       </div>
     </section>
@@ -68,8 +71,8 @@
     <section id="categorias" class="categories-section" aria-labelledby="categories-title">
       <div class="container">
         <div class="section-heading compact-heading">
-          <div><p class="section-kicker">ESCOLHA UM CAMINHO</p><h2 id="categories-title">Categorias</h2></div>
-          <div class="rail-controls" aria-label="Navegar pelas categorias">
+          <div><h2 id="categories-title">Explore por categoria</h2></div>
+          <div class="rail-controls" aria-label="Navegar pelas categorias" hidden>
             <button id="category-prev" type="button" aria-label="Categorias anteriores"><span aria-hidden="true">←</span></button>
             <button id="category-next" type="button" aria-label="Próximas categorias"><span aria-hidden="true">→</span></button>
           </div>
@@ -81,8 +84,8 @@
     <section id="catalogo" class="catalog-section" aria-labelledby="catalog-title">
       <div class="container">
         <div class="section-heading catalog-heading">
-          <div><p class="section-kicker">EXPLORE COM FACILIDADE</p><h2 id="catalog-title">Catálogo</h2></div>
-          <p class="catalog-subtitle">Encontre por nome, categoria ou marca.</p>
+          <div><h2 id="catalog-title">Catálogo</h2></div>
+          <p class="catalog-subtitle">Consulte produtos e disponibilidade.</p>
         </div>
         <div id="demo-notice" class="demo-notice" hidden role="status">
           <strong>Modo de demonstração</strong>
@@ -90,12 +93,6 @@
           <a href="./#catalogo">Ver catálogo real</a>
         </div>
         <div class="catalog-controls">
-          <form id="search-form" class="search-field" role="search">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8" /><path d="m16 16 5 5" /></svg>
-            <label class="sr-only" for="search-input">Buscar produtos</label>
-            <input id="search-input" type="search" name="q" placeholder="Buscar produtos, marcas ou categorias" autocomplete="off" />
-            <button class="search-clear" id="search-clear" type="button" aria-label="Limpar busca" hidden>×</button>
-          </form>
           <div class="catalog-actions">
             <button class="button button-outline filter-toggle" id="filter-toggle" type="button" aria-expanded="false" aria-controls="filters-panel">
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M7 12h10M10 17h4" /></svg><span>Filtros</span><span class="filter-badge" id="filter-badge" hidden>0</span>
@@ -108,9 +105,9 @@
         <div id="quick-categories" class="quick-categories" aria-label="Filtrar por categoria"></div>
         <div class="catalog-layout">
           <div id="filters-backdrop" class="filters-backdrop" hidden></div>
-          <aside id="filters-panel" class="filters-panel" aria-label="Filtros do catálogo" tabindex="-1">
+          <aside id="filters-panel" class="filters-panel" role="dialog" aria-modal="true" aria-labelledby="filters-title" tabindex="-1">
             <div class="filter-handle" aria-hidden="true"></div>
-            <div class="filter-header"><h3>Refinar resultados</h3><button type="button" id="filter-close" class="icon-button" aria-label="Fechar filtros">×</button></div>
+            <div class="filter-header"><h3 id="filters-title">Refinar resultados</h3><button type="button" id="filter-close" class="icon-button" aria-label="Fechar filtros">×</button></div>
             <fieldset class="filter-group"><legend>Categorias</legend><div id="filter-categories" class="filter-category-list"></div></fieldset>
             <div class="filter-group"><label for="brand-select">Marca</label><select id="brand-select"><option value="">Todas as marcas</option></select></div>
             <fieldset class="filter-group"><legend>Disponibilidade</legend>
@@ -123,10 +120,10 @@
           </aside>
           <div class="catalog-results">
             <div class="results-topline">
-              <p id="results-count" aria-live="polite">Carregando produtos</p>
+              <p id="results-count" aria-live="polite" tabindex="-1">Carregando produtos</p>
               <div id="active-filters" class="active-filters" aria-label="Filtros aplicados"></div>
             </div>
-            <div id="product-grid" class="product-grid" aria-live="polite" aria-busy="true"></div>
+            <div id="product-grid" class="product-grid" aria-busy="true"></div>
             <div id="empty-state" class="empty-state" hidden>
               <div class="empty-symbol" aria-hidden="true"><img src="./assets/raylis-symbol.svg" alt="" /></div>
               <p class="section-kicker" id="empty-eyebrow">EM PREPARAÇÃO</p>
@@ -150,7 +147,7 @@
     <section id="contato" class="contact-section" aria-labelledby="contact-title">
       <div class="container">
         <div class="section-heading compact-heading">
-          <div><p class="section-kicker">ESTAMOS POR AQUI</p><h2 id="contact-title">Fale com a Raylis</h2></div>
+          <div><h2 id="contact-title">Fale com a Raylis</h2></div>
           <p>Escolha como prefere entrar em contato.</p>
         </div>
         <div class="contact-grid">
@@ -171,9 +168,9 @@
       <div class="container about-layout">
         <div class="about-mark"><img src="./assets/raylis-logo.svg" alt="Raylis Produtos Naturais" width="280" height="275" /></div>
         <div>
-          <p class="section-kicker">NOSSA MARCA</p>
-          <h2 id="about-title">Um catálogo feito para encontrar com facilidade.</h2>
-          <p>Estamos organizando os produtos da Raylis para que você possa pesquisar, explorar categorias e falar com a loja de forma direta.</p>
+
+          <h2 id="about-title">Raylis Produtos Naturais</h2>
+          <p>Sua loja de produtos naturais em Jaguaribara, Ceará. Consulte nossa equipe para saber mais sobre os produtos.</p>
         </div>
       </div>
     </section>
@@ -202,7 +199,7 @@
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9h14l-1 12H6L5 9Z"/><path d="M9 10V7a3 3 0 0 1 6 0v3"/></svg><span>Catálogo</span>
     </a>
     <a class="quick-dock-item" href="https://wa.me/5588921917797" target="_blank" rel="noopener noreferrer" data-contact="whatsapp">
-      <img src="./assets/whatsapp.svg" alt="" width="23" height="23"/><span>Contato</span>
+      <img src="./assets/whatsapp.svg" alt="" width="23" height="23"/><span>WhatsApp</span>
     </a>
   </nav>
 
