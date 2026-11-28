@@ -26,22 +26,20 @@ test("fotografias WebP são válidas, leves e não dependem de serviços externo
   }
   assert.equal(new Set(paths).size,7);
 });
-test("UI real usa fotos nas categorias e exibe rótulo de imagem ilustrativa",async()=>{
+test("categorias usam ícones funcionais e produtos sem fotografia são identificados",async()=>{
   const [html,app,style]=await Promise.all([
-    readFile("index.html","utf8"),
-    readFile("src/app.mjs","utf8"),
-    readFile("styles/artwork.css","utf8")
+    readFile("index.html","utf8"),readFile("src/app.mjs","utf8"),readFile("styles.css","utf8")
   ]);
-  assert.ok(html.includes('src="./assets/photos/hero-editorial.webp"'));
-  assert.ok(html.includes('styles/artwork.css'));
-  assert.ok(app.includes('import {categoryArtwork} from "./artwork.mjs"'));
-  assert.ok(app.includes('class="category-art"'));
-  assert.ok(app.includes('class="category-illustration"'));
-  assert.ok(app.includes("Imagem de categoria"));
+  assert.ok(!html.includes('src="./assets/photos/hero-editorial.webp"'));
+  assert.ok(!html.includes('styles/artwork.css'));
+  assert.ok(!app.includes('categoryArtwork('));
+  assert.ok(app.includes('categoryIcon(cat.id)'));
+  assert.ok(app.includes('class="product-placeholder"'));
+  assert.ok(app.includes("Sem foto"));
   assert.ok(app.includes("aria-pressed"));
   assert.ok(app.includes('data-tile='));
   assert.ok(app.includes('data-quick-category'));
-  assert.ok(style.includes(".category-tile.active"));
+  assert.ok(style.includes('.category-tile[aria-pressed="true"]'));
   assert.ok(style.includes("prefers-reduced-motion:reduce"));
 });
 test("imagens demonstrativas não habilitam venda de produtos fictícios",()=>{
