@@ -20,6 +20,16 @@ if(!contactsCss.includes("max-width:720px")||!contactsCss.includes(".quick-dock"
 const data=JSON.parse(await readFile("data/products.json","utf8"));
 if(!Array.isArray(data))throw new Error("O catálogo precisa ser uma lista JSON.");
 if(cleanProducts(data).length!==data.length)throw new Error("O JSON contém itens inválidos ou IDs repetidos.");
+const publicFields = new Set(["id","name","categoryId","brand","shortDescription","imageUrl","status","sku","tags","addedAt"]);
+for(const item of data){
+  if(Object.keys(item).some(key=>!publicFields.has(key)))throw new Error("Campo não autorizado no catálogo público: "+item.id);
+  if(item.imageUrl && !/^https:\/\//i.test(item.imageUrl)){
+    const path=item.imageUrl.replace(/^\.\//,"");
+    if(!/^assets\/[\w./-]+\.(?:png|jpe?g|webp|avif|svg)$/i.test(path)||path.includes(".."))throw new Error("Caminho de foto inválido: "+item.id);
+    await access(path);
+  }
+}
+
 if(new Set(CATEGORIES.map(c=>c.id)).size!==CATEGORIES.length)throw new Error("IDs de categorias duplicados.");
 const htmlRefs=["assets/raylis-logo.svg","assets/raylis-symbol.svg"];
 for(const asset of htmlRefs){

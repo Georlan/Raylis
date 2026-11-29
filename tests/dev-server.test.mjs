@@ -1,6 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import {once} from "node:events";
+import {readFile} from "node:fs/promises";
 import {createPreviewServer} from "../scripts/dev-server.mjs";
 
 test("prévia serve o catálogo estático sem backend ou dependências",async()=>{
@@ -19,7 +20,14 @@ test("prévia serve o catálogo estático sem backend ou dependências",async()=
 
     const catalog=await fetch(url+"/data/products.json");
     assert.equal(catalog.status,200);
-    assert.deepEqual(await catalog.json(),[]);
+    const products=JSON.parse(await readFile(new URL("../data/products.json",import.meta.url),"utf8"));
+    assert.deepEqual(await catalog.json(),products);
+    for(const item of products.filter(p=>p.imageUrl?.startsWith("assets/"))){
+      const img=await fetch(url+"/"+item.imageUrl);
+      assert.equal(img.status,200,item.id);
+      assert.match(img.headers.get("content-type"),/^image\//);
+      assert.ok((await img.arrayBuffer()).byteLength>0,item.id);
+    }
 
     for(const asset of ["raylis-logo.svg","raylis-symbol.svg"]){
       const svg=await fetch(url+"/assets/"+asset);

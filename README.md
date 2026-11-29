@@ -2,7 +2,7 @@
 
 Base inicial do site/catálogo digital da **Raylis Produtos Naturais**, criada para um catálogo que poderá chegar a cerca de **500 produtos**.
 
-**Estado:** estrutura funcional; cadastro oficial ainda não recebido. A versão pública não exibe itens fictícios como mercadorias reais.
+**Estado (28/11/2026):** catálogo real inicial importado com 707 produtos, dos 717 registros originais, incluindo 23 fotografias reais. Todos os itens estão sob consulta. A versão pública não exibe itens fictícios como mercadorias reais.
 
 ## Interface mobile-first — Raylis 2.0
 
@@ -13,7 +13,7 @@ A interface prioriza busca e descoberta do catálogo. A nova abertura tipográfi
 - Filtros em painel responsivo, permanecem abertos enquanto o cliente refina os resultados; Escape e foco de retorno.
 - Navegação inferior em quatro colunas, com WhatsApp explícito.
 - Estilos atuais centralizados em `styles.css`; `styles/contacts.css` é uma base de compatibilidade. Os módulos fotográficos antigos não são carregados pela interface.
-- Sem novas dependências de execução, sem checkout e sem alteração no catálogo real.
+- Sem novas dependências de execução, sem checkout, com catálogo real estático.
 - Identidade, regras e verificação: [DESIGN.md](DESIGN.md).
 
 ## Navegação
@@ -35,7 +35,7 @@ Dados fornecidos diretamente para este projeto e conferidos com a captura do per
 - **Instagram:** [@raylis_produtosnaturais](https://www.instagram.com/raylis_produtosnaturais/) — link para o perfil, sem incorporar feed.
 - **Referência de localização:** Jaguaribara, Ceará. **Não publicar endereço completo nem horário de funcionamento até confirmação.**
 
-O perfil apresenta a Raylis como loja de alimentos naturais, com menções a produtos a granel e manipulados e categorias especiais. Essa informação é apenas um contexto comercial do Instagram; **não pressupõe disponibilidade, composição, isenção de alérgenos, preços ou estoque de produtos específicos**. As categorias do catálogo ainda dependem da planilha oficial.
+O perfil apresenta a Raylis como loja de alimentos naturais, com menções a produtos a granel e manipulados e categorias especiais. Essa informação é apenas um contexto comercial do Instagram; **não pressupõe disponibilidade, composição, isenção de alérgenos, preços ou estoque de produtos específicos**. As categorias atuais foram classificadas a partir da planilha oficial e podem ser refinadas pela loja.
 
 ### Onde ficam os atalhos
 
@@ -81,7 +81,7 @@ O comando inicia um servidor HTTP local em `127.0.0.1:8000`, com atualização d
 
 Se não tiver Node.js instalado, também é possível usar Python 3 (`python3 -m http.server 8000 --bind 127.0.0.1`); neste caso, recarregue com F5 após editar.
 
-O modo `?demo=1` é para avaliar usabilidade e desempenho dos filtros: os 520 itens são **fictícios**, sem preços nem alegações de produtos reais. A rota sem parâmetro utiliza apenas `data/products.json`, que começará vazia.
+O modo `?demo=1` é para avaliar usabilidade e desempenho dos filtros: os 520 itens são **fictícios**, sem preços nem alegações de produtos reais. A rota sem parâmetro utiliza apenas `data/products.json`, que contém o catálogo real.
 
 ### Rotina de alterações
 
@@ -95,7 +95,7 @@ O modo `?demo=1` é para avaliar usabilidade e desempenho dos filtros: os 520 it
 
 A versão inicial não requer Railway, Supabase, Firebase, PostgreSQL, hospedagem de APIs ou painel de administração. A futura publicação pode ser feita em **Cloudflare Pages (plano gratuito, sujeito a limites e termos vigentes)**. Domínio personalizado, recursos premium e eventuais serviços de terceiros são opcionais e podem ter custo separado.
 
-A Raylis poderá ter cerca de 500 produtos sem mensalidade de backend: prepare uma planilha CSV e exporte-a para `data/products.json`. Qualquer mudança feita no catálogo será publicada como atualização do site. O cliente **não tem painel administrativo ou checkout** nesta fase; caso queira edição online sem Git e sem servidor, isso será avaliado separadamente para não introduzir custo ou complexidade sem necessidade.
+A Raylis possui inicialmente 707 produtos sem mensalidade de backend: prepare uma planilha CSV e exporte-a para `data/products.json`. Qualquer mudança feita no catálogo será publicada como atualização do site. O cliente **não tem painel administrativo ou checkout** nesta fase; caso queira edição online sem Git e sem servidor, isso será avaliado separadamente para não introduzir custo ou complexidade sem necessidade.
 
 Seus dados ficam nos arquivos do repositório. **Não colocar credenciais, dados privados de clientes ou informações confidenciais nos arquivos públicos de catálogo.**
 
@@ -126,7 +126,7 @@ As cores foram obtidas por amostragem dos pixels das artes aprovadas; são refer
 
 ## Adicionar produtos
 
-O arquivo `data/products.json` contém inicialmente `[]`.
+O arquivo `data/products.json` contém o catálogo público; veja [CATALOGO.md](CATALOGO.md) para atualizar os itens com segurança.
 
 Preencha uma planilha e exporte como **CSV UTF-8** com as colunas de `data/products-template.csv`:
 
