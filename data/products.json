@@ -1,1 +1,7660 @@
-[]
+[
+  {
+    "id": "1",
+    "name": "GRANOLA X-PIN LIGHT 200G",
+    "categoryId": "alimentos",
+    "brand": "X-Pin",
+    "status": "inquiry",
+    "sku": "1",
+    "tags": [
+      "Grãos, sementes e farinhas"
+    ]
+  },
+  {
+    "id": "2",
+    "name": "CRISTAIS DE GENGIBRE MENTA DOCE 15G",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "2",
+    "tags": [
+      "Doces e barras"
+    ]
+  },
+  {
+    "id": "3",
+    "name": "BANANINHA CREMOSA FORLIFE PREMIUM 24X30G",
+    "categoryId": "alimentos",
+    "brand": "Forlife",
+    "status": "inquiry",
+    "sku": "3",
+    "tags": [
+      "Doces e barras"
+    ]
+  },
+  {
+    "id": "4",
+    "name": "KOMBUCHA DR K ORG. AGUA DE COCO 350ML",
+    "categoryId": "alimentos",
+    "brand": "Dr K",
+    "status": "inquiry",
+    "sku": "4",
+    "tags": [
+      "Bebidas"
+    ]
+  },
+  {
+    "id": "5",
+    "name": "CUBOS DE FRUTAS BANANA/MORANGO 12X30G",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "5",
+    "tags": [
+      "Doces e barras"
+    ]
+  },
+  {
+    "id": "6",
+    "name": "KOMBUCHA PEDY+KIDS ORG. UVA 260ML",
+    "categoryId": "alimentos",
+    "brand": "Pedy+Kids",
+    "status": "inquiry",
+    "sku": "6",
+    "tags": [
+      "Bebidas"
+    ]
+  },
+  {
+    "id": "7",
+    "name": "KOMBUCHA PEDY+KIDS ORG. MACA VERDE 260ML",
+    "categoryId": "alimentos",
+    "brand": "Pedy+Kids",
+    "status": "inquiry",
+    "sku": "7",
+    "tags": [
+      "Bebidas"
+    ]
+  },
+  {
+    "id": "8",
+    "name": "CRISTAIS DE GENGIBRE ACEROLA DOCE 15G",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "8",
+    "tags": [
+      "Doces e barras"
+    ]
+  },
+  {
+    "id": "9",
+    "name": "BANANINHA CREMOSA FORLIFE S/ACUCAR 24X30",
+    "categoryId": "alimentos",
+    "brand": "Forlife",
+    "status": "inquiry",
+    "sku": "9",
+    "tags": [
+      "Doces e barras"
+    ]
+  },
+  {
+    "id": "10",
+    "name": "BOLINHO LARANJ/CHOC.S/AC/LACT/GLU.10X40G",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "10",
+    "tags": [
+      "Pães, bolos e massas"
+    ]
+  },
+  {
+    "id": "11",
+    "name": "KOMBUCHA DR K ORG. LIMAO 350ML",
+    "categoryId": "alimentos",
+    "brand": "Dr K",
+    "status": "inquiry",
+    "sku": "11",
+    "tags": [
+      "Bebidas"
+    ]
+  },
+  {
+    "id": "12",
+    "name": "BARRA 2 FRUTAS MACA/MORANGO 12X30G",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "12",
+    "tags": [
+      "Doces e barras"
+    ]
+  },
+  {
+    "id": "13",
+    "name": "PACOCA ESPECIAL ZERO 24X20G",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "13",
+    "tags": [
+      "Doces e barras"
+    ]
+  },
+  {
+    "id": "14",
+    "name": "PALITOS SALGADOS AIPIM 120G",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "14",
+    "tags": [
+      "Biscoitos, torradas e similares"
+    ]
+  },
+  {
+    "id": "15",
+    "name": "SEQUILHOS DE CACAU 120G",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "15",
+    "tags": [
+      "Biscoitos, torradas e similares"
+    ]
+  },
+  {
+    "id": "16",
+    "name": "KOMBUCHA PEDY+KIDS ORG. LARANJA 260ML",
+    "categoryId": "alimentos",
+    "brand": "Pedy+Kids",
+    "status": "inquiry",
+    "sku": "16",
+    "tags": [
+      "Bebidas"
+    ]
+  },
+  {
+    "id": "17",
+    "name": "KOMBUCHA PEDY+KIDS ORG.GUARANA/ACAI260ML",
+    "categoryId": "alimentos",
+    "brand": "Pedy+Kids",
+    "status": "inquiry",
+    "sku": "17",
+    "tags": [
+      "Bebidas"
+    ]
+  },
+  {
+    "id": "18",
+    "name": "BROWNIE ZERO AC./GLUT./LACT. CHOC.10X40G",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "18",
+    "tags": [
+      "Pães, bolos e massas"
+    ]
+  },
+  {
+    "id": "19",
+    "name": "GOIABADA ZERO CREM. COLHER RB AMORE 400G",
+    "categoryId": "alimentos",
+    "brand": "Rb Amore",
+    "status": "inquiry",
+    "sku": "19",
+    "tags": [
+      "Doces e barras"
+    ]
+  },
+  {
+    "id": "20",
+    "name": "TORRADAS SCHAR S/ GLUTEN S/ LACTOSE 87G",
+    "categoryId": "alimentos",
+    "brand": "Schär",
+    "status": "inquiry",
+    "sku": "20",
+    "tags": [
+      "Biscoitos, torradas e similares"
+    ]
+  },
+  {
+    "id": "21",
+    "name": "KOMBUCHA DR K ORG. LARANJA/GENG. 350ML",
+    "categoryId": "alimentos",
+    "brand": "Dr K",
+    "status": "inquiry",
+    "sku": "21",
+    "tags": [
+      "Bebidas"
+    ]
+  },
+  {
+    "id": "22",
+    "name": "KOMBUCHA DR K ORG. MARACUJA 350ML",
+    "categoryId": "alimentos",
+    "brand": "Dr K",
+    "status": "inquiry",
+    "sku": "22",
+    "tags": [
+      "Bebidas"
+    ]
+  },
+  {
+    "id": "23",
+    "name": "PALITOS SALGADOS BATATA DOCE 120G",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "23",
+    "tags": [
+      "Biscoitos, torradas e similares"
+    ]
+  },
+  {
+    "id": "24",
+    "name": "KOMBUCHA DR K ORG. MACA VERDE 350ML",
+    "categoryId": "alimentos",
+    "brand": "Dr K",
+    "status": "inquiry",
+    "sku": "24",
+    "tags": [
+      "Bebidas"
+    ]
+  },
+  {
+    "id": "25",
+    "name": "BANANADA CREMOSA DE COLHER ZERO RB 400G",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "25",
+    "tags": [
+      "Doces e barras"
+    ]
+  },
+  {
+    "id": "26",
+    "name": "KOMBUCHA DR K ORG. ABACAXI/MENTA 350ML",
+    "categoryId": "alimentos",
+    "brand": "Dr K",
+    "status": "inquiry",
+    "sku": "26",
+    "tags": [
+      "Bebidas"
+    ]
+  },
+  {
+    "id": "27",
+    "name": "KOMBUCHA DR K ORG. GUARANA/ACAI 350ML",
+    "categoryId": "alimentos",
+    "brand": "Dr K",
+    "status": "inquiry",
+    "sku": "27",
+    "tags": [
+      "Bebidas"
+    ]
+  },
+  {
+    "id": "28",
+    "name": "KOMBUCHA DR K ORG. UVA/HIBISCO 350ML",
+    "categoryId": "alimentos",
+    "brand": "Dr K",
+    "status": "inquiry",
+    "sku": "28",
+    "tags": [
+      "Bebidas"
+    ]
+  },
+  {
+    "id": "29",
+    "name": "SNACKS DE ARROZ PIZZA 35G",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "29",
+    "tags": [
+      "Snacks e salgados"
+    ]
+  },
+  {
+    "id": "30",
+    "name": "PAOZINHO DE BATATA S/ GLUTEN 198G",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "30",
+    "tags": [
+      "Pães, bolos e massas"
+    ]
+  },
+  {
+    "id": "31",
+    "name": "ACAI EM PO DESIDRATADO 2KG (VIDA EM GRAOS)",
+    "categoryId": "alimentos",
+    "brand": "Vida em Grãos",
+    "status": "inquiry",
+    "sku": "31",
+    "tags": [
+      "Grãos, sementes e farinhas",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "32",
+    "name": "ALCACHOFRA EM FOLHAS 1KG (VIDA EM GRAOS)",
+    "categoryId": "chas",
+    "brand": "Vida em Grãos",
+    "status": "inquiry",
+    "sku": "32",
+    "tags": [
+      "Ervas e infusões",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "33",
+    "name": "AMEIXA SEM CAROCO 110/132 5KG (VIDA EM GRAOS)",
+    "categoryId": "alimentos",
+    "brand": "Vida em Grãos",
+    "status": "inquiry",
+    "sku": "33",
+    "tags": [
+      "Castanhas e frutas secas",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "34",
+    "name": "AMENDOAS",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "34",
+    "tags": [
+      "Castanhas e frutas secas",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "35",
+    "name": "AMENDOIM SEM PELE TORRADO E SALGADO 5KG (VIDA EM GRAOS)",
+    "categoryId": "alimentos",
+    "brand": "Vida em Grãos",
+    "status": "inquiry",
+    "sku": "35",
+    "tags": [
+      "Castanhas e frutas secas",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "36",
+    "name": "ANIS ESTRELADO 2KG (VIDA EM GRAOS)",
+    "categoryId": "alimentos",
+    "brand": "Vida em Grãos",
+    "status": "inquiry",
+    "sku": "36",
+    "tags": [
+      "Temperos e especiarias",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "37",
+    "name": "AROEIRA EM FOLHA 1KG (VIDA EM GRAOS)",
+    "categoryId": "chas",
+    "brand": "Vida em Grãos",
+    "status": "inquiry",
+    "sku": "37",
+    "tags": [
+      "Ervas e infusões",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "38",
+    "name": "BARBATIMAO 1KG",
+    "categoryId": "chas",
+    "status": "inquiry",
+    "sku": "38",
+    "tags": [
+      "Ervas e infusões",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "39",
+    "name": "BLUEBERRY 2KG (VIDA EM GRAOS)",
+    "categoryId": "alimentos",
+    "brand": "Vida em Grãos",
+    "status": "inquiry",
+    "sku": "39",
+    "tags": [
+      "Castanhas e frutas secas",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "40",
+    "name": "BOLDO EM FOLHAS CHILENO 1KG (VIDA EM GRAOS)",
+    "categoryId": "chas",
+    "brand": "Vida em Grãos",
+    "status": "inquiry",
+    "sku": "40",
+    "tags": [
+      "Ervas e infusões",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "41",
+    "name": "BUGRE EM FOLHAS PORANGABA 1KG (VIDA EM GRAOS)",
+    "categoryId": "chas",
+    "brand": "Vida em Grãos",
+    "status": "inquiry",
+    "sku": "41",
+    "tags": [
+      "Ervas e infusões",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "42",
+    "name": "CACAU EM PO NATURAL 5KG (FRALIA)",
+    "categoryId": "alimentos",
+    "brand": "Fralia",
+    "status": "inquiry",
+    "sku": "42",
+    "tags": [
+      "Grãos, sementes e farinhas",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "43",
+    "name": "CAMOMILA 1KG (VIDA EM GRAOS)",
+    "categoryId": "chas",
+    "brand": "Vida em Grãos",
+    "status": "inquiry",
+    "sku": "43",
+    "tags": [
+      "Ervas e infusões",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "44",
+    "name": "CANELA EM PO PREMIUM PURA 2KG (VIDA EM GRAOS)",
+    "categoryId": "alimentos",
+    "brand": "Vida em Grãos",
+    "status": "inquiry",
+    "sku": "44",
+    "tags": [
+      "Temperos e especiarias",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "45",
+    "name": "CAPIM LIMAO 1KG (VIDA EM GRAOS)",
+    "categoryId": "chas",
+    "brand": "Vida em Grãos",
+    "status": "inquiry",
+    "sku": "45",
+    "tags": [
+      "Ervas e infusões",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "46",
+    "name": "CARQUEJA AMARGA 1KG (VIDA EM GRAOS)",
+    "categoryId": "chas",
+    "brand": "Vida em Grãos",
+    "status": "inquiry",
+    "sku": "46",
+    "tags": [
+      "Ervas e infusões",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "47",
+    "name": "CASTANHA DO PARA SEM CASCA MEDIA 5KG (VIDA EM GRAOS)",
+    "categoryId": "alimentos",
+    "brand": "Vida em Grãos",
+    "status": "inquiry",
+    "sku": "47",
+    "tags": [
+      "Castanhas e frutas secas",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "48",
+    "name": "CATUABA RASURADA 5KG",
+    "categoryId": "chas",
+    "status": "inquiry",
+    "sku": "48",
+    "tags": [
+      "Ervas e infusões",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "49",
+    "name": "CAVALINHA",
+    "categoryId": "chas",
+    "status": "inquiry",
+    "sku": "49",
+    "tags": [
+      "Ervas e infusões",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "50",
+    "name": "CHIPS DE JACA 1KG",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "50",
+    "tags": [
+      "Castanhas e frutas secas",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "51",
+    "name": "CHIPS DE KIWI 3KG",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "51",
+    "tags": [
+      "Castanhas e frutas secas",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "52",
+    "name": "COENZIMA Q10 200 MG 6X60 CAPS (NUTRIFY)",
+    "categoryId": "suplementos",
+    "brand": "Nutrify",
+    "status": "inquiry",
+    "sku": "52",
+    "tags": [
+      "Outros suplementos"
+    ]
+  },
+  {
+    "id": "53",
+    "name": "COLLAGEN CHOCOLATE BELGA BODY BALANCE ZERO LACTOSE 04X450 G (NUTRIFY)",
+    "categoryId": "suplementos",
+    "brand": "Nutrify",
+    "status": "inquiry",
+    "sku": "53",
+    "tags": [
+      "Colágeno"
+    ]
+  },
+  {
+    "id": "54",
+    "name": "CRANBERRY INTEIRO 5,67KG (VIDA EM GRAOS)",
+    "categoryId": "alimentos",
+    "brand": "Vida em Grãos",
+    "status": "inquiry",
+    "sku": "54",
+    "tags": [
+      "Castanhas e frutas secas",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "55",
+    "name": "CRAVO EM FLOR EXTRA 2KG (VIDA EM GRAOS)",
+    "categoryId": "alimentos",
+    "brand": "Vida em Grãos",
+    "status": "inquiry",
+    "sku": "55",
+    "tags": [
+      "Temperos e especiarias",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "56",
+    "name": "CREATINA 100% 04X300G (NUTRIFY)",
+    "categoryId": "suplementos",
+    "brand": "Nutrify",
+    "status": "inquiry",
+    "sku": "56",
+    "tags": [
+      "Proteínas, creatina e nutrição esportiva"
+    ]
+  },
+  {
+    "id": "57",
+    "name": "CURCUMA PURA EM PO PREMIUM 2KG (VIDA EM GRAOS)",
+    "categoryId": "alimentos",
+    "brand": "Vida em Grãos",
+    "status": "inquiry",
+    "sku": "57",
+    "tags": [
+      "Temperos e especiarias",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "58",
+    "name": "CURRY S/ GLUTAMATO 2KG (VIDA EM GRAOS)",
+    "categoryId": "alimentos",
+    "brand": "Vida em Grãos",
+    "status": "inquiry",
+    "sku": "58",
+    "tags": [
+      "Temperos e especiarias",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "59",
+    "name": "DAMASCO TURCO DOCE (N 2) 5KG (VIDA EM GRAOS)",
+    "categoryId": "alimentos",
+    "brand": "Vida em Grãos",
+    "status": "inquiry",
+    "sku": "59",
+    "tags": [
+      "Castanhas e frutas secas",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "60",
+    "name": "DENTE DE LEAO 1KG (VIDA EM GRAOS)",
+    "categoryId": "chas",
+    "brand": "Vida em Grãos",
+    "status": "inquiry",
+    "sku": "60",
+    "tags": [
+      "Ervas e infusões",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "61",
+    "name": "ESPINHEIRA SANTA 1KG (VIDA EM GRAOS)",
+    "categoryId": "chas",
+    "brand": "Vida em Grãos",
+    "status": "inquiry",
+    "sku": "61",
+    "tags": [
+      "Ervas e infusões",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "62",
+    "name": "EUCALIPTO 1KG",
+    "categoryId": "chas",
+    "status": "inquiry",
+    "sku": "62",
+    "tags": [
+      "Ervas e infusões",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "63",
+    "name": "FARINHA DE BANANA VERDE 2KG (VIDA EM GRAOS)",
+    "categoryId": "alimentos",
+    "brand": "Vida em Grãos",
+    "status": "inquiry",
+    "sku": "63",
+    "tags": [
+      "Grãos, sementes e farinhas",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "64",
+    "name": "FARINHA DE BETERRABA DESIDRATADA 5KG (VIDA EM GRAOS)",
+    "categoryId": "alimentos",
+    "brand": "Vida em Grãos",
+    "status": "inquiry",
+    "sku": "64",
+    "tags": [
+      "Grãos, sementes e farinhas",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "65",
+    "name": "FARINHA DE MACA PREMIUM PURA 2KG (VIDA EM GRAOS)",
+    "categoryId": "alimentos",
+    "brand": "Vida em Grãos",
+    "status": "inquiry",
+    "sku": "65",
+    "tags": [
+      "Grãos, sementes e farinhas",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "66",
+    "name": "GERGELIM PRETO 5KG (VIDA EM GRAOS)",
+    "categoryId": "alimentos",
+    "brand": "Vida em Grãos",
+    "status": "inquiry",
+    "sku": "66",
+    "tags": [
+      "Grãos, sementes e farinhas",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "67",
+    "name": "GINSENG EM PO 2KG",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "67",
+    "tags": [
+      "Grãos, sementes e farinhas",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "68",
+    "name": "GOJI BERRY 5KG (VIDA EM GRAOS)",
+    "categoryId": "alimentos",
+    "brand": "Vida em Grãos",
+    "status": "inquiry",
+    "sku": "68",
+    "tags": [
+      "Castanhas e frutas secas",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "69",
+    "name": "GRAVIOLA EM FOLHAS 1KG (VIDA EM GRAOS)",
+    "categoryId": "chas",
+    "brand": "Vida em Grãos",
+    "status": "inquiry",
+    "sku": "69",
+    "tags": [
+      "Ervas e infusões",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "70",
+    "name": "HIBISCO EM FLORES 2,5KG (VIDA EM GRAOS)",
+    "categoryId": "chas",
+    "brand": "Vida em Grãos",
+    "status": "inquiry",
+    "sku": "70",
+    "tags": [
+      "Ervas e infusões",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "71",
+    "name": "HORTELA EM FLOCOS 1KG (VIDA EM GRAOS)",
+    "categoryId": "chas",
+    "brand": "Vida em Grãos",
+    "status": "inquiry",
+    "sku": "71",
+    "tags": [
+      "Ervas e infusões",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "72",
+    "name": "JAMBOLAO 1KG",
+    "categoryId": "chas",
+    "status": "inquiry",
+    "sku": "72",
+    "tags": [
+      "Ervas e infusões",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "73",
+    "name": "LEITE DE COCO EM PO 5KG (VIDA EM GRAOS)",
+    "categoryId": "alimentos",
+    "brand": "Vida em Grãos",
+    "status": "inquiry",
+    "sku": "73",
+    "tags": [
+      "Grãos, sementes e farinhas",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "74",
+    "name": "MALVA EM FOLHAS 1KG (VIDA EM GRAOS)",
+    "categoryId": "chas",
+    "brand": "Vida em Grãos",
+    "status": "inquiry",
+    "sku": "74",
+    "tags": [
+      "Ervas e infusões",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "75",
+    "name": "MULUNGU RASURADO 1KG (VIDA EM GRAOS)",
+    "categoryId": "chas",
+    "brand": "Vida em Grãos",
+    "status": "inquiry",
+    "sku": "75",
+    "tags": [
+      "Ervas e infusões",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "76",
+    "name": "NIBS DE CACAU 5KG (VIDA EM GRAOS)",
+    "categoryId": "alimentos",
+    "brand": "Vida em Grãos",
+    "status": "inquiry",
+    "sku": "76",
+    "tags": [
+      "Grãos, sementes e farinhas",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "77",
+    "name": "OLEO DE COCO SEM SABOR 12X200ML (COPRA)",
+    "categoryId": "alimentos",
+    "brand": "Copra",
+    "status": "inquiry",
+    "sku": "77",
+    "tags": [
+      "Mercearia e ingredientes"
+    ]
+  },
+  {
+    "id": "78",
+    "name": "PAPRICA DEFUMADA PICANTE S/ GLUTAMATO 2KG (VIDA EM GRAOS)",
+    "categoryId": "alimentos",
+    "brand": "Vida em Grãos",
+    "status": "inquiry",
+    "sku": "78",
+    "tags": [
+      "Temperos e especiarias",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "79",
+    "name": "PAPRICA DEFUMADA S/ GLUTAMATO 2KG (VIDA EM GRAOS)",
+    "categoryId": "alimentos",
+    "brand": "Vida em Grãos",
+    "status": "inquiry",
+    "sku": "79",
+    "tags": [
+      "Temperos e especiarias",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "80",
+    "name": "PAU TENENTE CEPILHADO 1KG (VIDA EM GRAOS)",
+    "categoryId": "chas",
+    "brand": "Vida em Grãos",
+    "status": "inquiry",
+    "sku": "80",
+    "tags": [
+      "Ervas e infusões",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "81",
+    "name": "PISTACHE COM CASCA TORRADO E SALGADO 2KG (VIDA EM GRAOS)",
+    "categoryId": "alimentos",
+    "brand": "Vida em Grãos",
+    "status": "inquiry",
+    "sku": "81",
+    "tags": [
+      "Castanhas e frutas secas",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "82",
+    "name": "PISTACHE SEM CASCA CRU INTEIRO 2KG (VIDA EM GRAOS)",
+    "categoryId": "alimentos",
+    "brand": "Vida em Grãos",
+    "status": "inquiry",
+    "sku": "82",
+    "tags": [
+      "Castanhas e frutas secas",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "83",
+    "name": "PSYLLIUM HUSK 99% 5KG (CASCA)",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "83",
+    "tags": [
+      "Grãos, sementes e farinhas",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "84",
+    "name": "QUINUA EM FLOCOS BRANCA 2KG (VIDA EM GRAOS)",
+    "categoryId": "alimentos",
+    "brand": "Vida em Grãos",
+    "status": "inquiry",
+    "sku": "84",
+    "tags": [
+      "Grãos, sementes e farinhas",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "85",
+    "name": "SEMENTE DE ABOBORA SEM CASCA CRUA AA 5KG (VIDA EM GRAOS)",
+    "categoryId": "alimentos",
+    "brand": "Vida em Grãos",
+    "status": "inquiry",
+    "sku": "85",
+    "tags": [
+      "Grãos, sementes e farinhas",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "86",
+    "name": "SEMENTE DE CHIA PRETA PREMIUM 5KG (VIDA EM GRAOS)",
+    "categoryId": "alimentos",
+    "brand": "Vida em Grãos",
+    "status": "inquiry",
+    "sku": "86",
+    "tags": [
+      "Grãos, sementes e farinhas",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "87",
+    "name": "SENE EM FOLHAS 1KG (VIDA EM GRAOS)",
+    "categoryId": "chas",
+    "brand": "Vida em Grãos",
+    "status": "inquiry",
+    "sku": "87",
+    "tags": [
+      "Ervas e infusões",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "88",
+    "name": "TAMARA JUMBO FRESCA 5KG",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "88",
+    "tags": [
+      "Castanhas e frutas secas",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "89",
+    "name": "TEMPERO ANA MARIA S/SODIO S/ GLUTAMATO 2KG",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "89",
+    "tags": [
+      "Temperos e especiarias",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "90",
+    "name": "TEMPERO CHIMICHURRI S/ GLUTAMATO 2KG (VIDA EM GRAOS)",
+    "categoryId": "alimentos",
+    "brand": "Vida em Grãos",
+    "status": "inquiry",
+    "sku": "90",
+    "tags": [
+      "Temperos e especiarias",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "91",
+    "name": "TEMPERO CONQUISTA SOGRA S/ GLUTAMATO 2KG (VIDA EM GRAOS)",
+    "categoryId": "alimentos",
+    "brand": "Vida em Grãos",
+    "status": "inquiry",
+    "sku": "91",
+    "tags": [
+      "Temperos e especiarias",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "92",
+    "name": "TEMPERO ERVAS FINAS S/ GLUTAMATO 2KG",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "92",
+    "tags": [
+      "Temperos e especiarias",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "93",
+    "name": "TEMPERO FAMOSO S/ GLUTAMATO 2KG",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "93",
+    "tags": [
+      "Temperos e especiarias",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "94",
+    "name": "TEMPERO LEMON PEPPER S/ GLUTAMATO 2KG (VIDA EM GRAOS)",
+    "categoryId": "alimentos",
+    "brand": "Vida em Grãos",
+    "status": "inquiry",
+    "sku": "94",
+    "tags": [
+      "Temperos e especiarias",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "95",
+    "name": "TEMPERO PEGA ESPOSA S/ GLUTAMATO 2KG",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "95",
+    "tags": [
+      "Temperos e especiarias",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "96",
+    "name": "TEMPERO PEGA MARIDO S/ GLUTAMATO 2KG (VIDA EM GRAOS)",
+    "categoryId": "alimentos",
+    "brand": "Vida em Grãos",
+    "status": "inquiry",
+    "sku": "96",
+    "tags": [
+      "Temperos e especiarias",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "97",
+    "name": "TEMPERO VINAGRETE EM FLOCOS S/ GLUTAMATO 2KG (VIDA EM GRAOS)",
+    "categoryId": "alimentos",
+    "brand": "Vida em Grãos",
+    "status": "inquiry",
+    "sku": "97",
+    "tags": [
+      "Temperos e especiarias",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "98",
+    "name": "UNHA DE GATO",
+    "categoryId": "chas",
+    "status": "inquiry",
+    "sku": "98",
+    "tags": [
+      "Ervas e infusões",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "99",
+    "name": "UVA PASSA",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "99",
+    "tags": [
+      "Castanhas e frutas secas",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "100",
+    "name": "UVA PASSA PRETA ARGENTINA 5KG (VIDA EM GRAOS)",
+    "categoryId": "alimentos",
+    "brand": "Vida em Grãos",
+    "status": "inquiry",
+    "sku": "100",
+    "tags": [
+      "Castanhas e frutas secas",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "101",
+    "name": "VEGAN TASTY BROWNIE DE CHOCOLATE 4X420G (NUTRIFY)",
+    "categoryId": "suplementos",
+    "brand": "Nutrify",
+    "status": "inquiry",
+    "sku": "101",
+    "tags": [
+      "Proteínas, creatina e nutrição esportiva"
+    ]
+  },
+  {
+    "id": "102",
+    "name": "VINAGRE DE FRUTA MACA ALMAROMI ORGANICO 12X400ML PET",
+    "categoryId": "alimentos",
+    "brand": "Almaromi",
+    "status": "inquiry",
+    "sku": "102",
+    "tags": [
+      "Mercearia e ingredientes"
+    ]
+  },
+  {
+    "id": "103",
+    "name": "XILITOL CRISTAL 2KG",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "103",
+    "tags": [
+      "Mercearia e ingredientes",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "104",
+    "name": "GHEE NATURAL 200G",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "104",
+    "tags": [
+      "Mercearia e ingredientes"
+    ]
+  },
+  {
+    "id": "105",
+    "name": "GHEE NATURAL 500G",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "105",
+    "tags": [
+      "Mercearia e ingredientes"
+    ]
+  },
+  {
+    "id": "106",
+    "name": "GHEE ERVAS 200G",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "106",
+    "tags": [
+      "Mercearia e ingredientes"
+    ]
+  },
+  {
+    "id": "107",
+    "name": "GHEE ESPECIARIAS 200G",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "107",
+    "tags": [
+      "Mercearia e ingredientes"
+    ]
+  },
+  {
+    "id": "108",
+    "name": "GHEE SAL ROSA 200G",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "108",
+    "tags": [
+      "Mercearia e ingredientes"
+    ]
+  },
+  {
+    "id": "109",
+    "name": "GHEE FLOR DE SAL 200G",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "109",
+    "tags": [
+      "Mercearia e ingredientes"
+    ]
+  },
+  {
+    "id": "110",
+    "name": "VINAGRE BALSAMICO ALMAROMI 280ML",
+    "categoryId": "alimentos",
+    "brand": "Almaromi",
+    "status": "inquiry",
+    "sku": "110",
+    "tags": [
+      "Mercearia e ingredientes"
+    ]
+  },
+  {
+    "id": "111",
+    "name": "BISC.LIGHT CACAU ARUBA PC.C/100G",
+    "categoryId": "alimentos",
+    "brand": "Aruba",
+    "status": "inquiry",
+    "sku": "111",
+    "tags": [
+      "Biscoitos, torradas e similares"
+    ]
+  },
+  {
+    "id": "112",
+    "name": "BISCOITO ARUBA KIDS MICKEY CHOCOLATE 30G",
+    "categoryId": "alimentos",
+    "brand": "Aruba",
+    "status": "inquiry",
+    "sku": "112",
+    "tags": [
+      "Biscoitos, torradas e similares"
+    ]
+  },
+  {
+    "id": "113",
+    "name": "BISCOITO ARUBA KIDS MINNIE MORANGO 30G",
+    "categoryId": "alimentos",
+    "brand": "Aruba",
+    "status": "inquiry",
+    "sku": "113",
+    "tags": [
+      "Biscoitos, torradas e similares"
+    ]
+  },
+  {
+    "id": "114",
+    "name": "BISCOITO DOCE ARUBA ZERO COCO 50G",
+    "categoryId": "alimentos",
+    "brand": "Aruba",
+    "status": "inquiry",
+    "sku": "114",
+    "tags": [
+      "Biscoitos, torradas e similares"
+    ]
+  },
+  {
+    "id": "115",
+    "name": "PACOCA WHEY COOKIES DE CHOCOLATE 20G BENDU",
+    "categoryId": "alimentos",
+    "brand": "Bendu",
+    "status": "inquiry",
+    "sku": "115",
+    "tags": [
+      "Biscoitos, torradas e similares"
+    ]
+  },
+  {
+    "id": "116",
+    "name": "SUBLIME PISTACHE ZERO ACUCAR 40G BENDU",
+    "categoryId": "alimentos",
+    "brand": "Bendu",
+    "status": "inquiry",
+    "sku": "116",
+    "tags": [
+      "Doces e barras"
+    ]
+  },
+  {
+    "id": "117",
+    "name": "BOLD WHEY CHOCOLATE AO LEITE 450G",
+    "categoryId": "suplementos",
+    "brand": "Bold",
+    "status": "inquiry",
+    "sku": "117",
+    "tags": [
+      "Proteínas, creatina e nutrição esportiva"
+    ]
+  },
+  {
+    "id": "118",
+    "name": "BOLD WHEY COOKIES CREAM 450G",
+    "categoryId": "suplementos",
+    "brand": "Bold",
+    "status": "inquiry",
+    "sku": "118",
+    "tags": [
+      "Proteínas, creatina e nutrição esportiva"
+    ]
+  },
+  {
+    "id": "119",
+    "name": "BOLD WHEY SACHE MOUSSE DE MORANGO 30G",
+    "categoryId": "suplementos",
+    "brand": "Bold",
+    "status": "inquiry",
+    "sku": "119",
+    "tags": [
+      "Proteínas, creatina e nutrição esportiva"
+    ]
+  },
+  {
+    "id": "120",
+    "name": "ENERGY KICK ABACAXI 1KG",
+    "categoryId": "suplementos",
+    "status": "inquiry",
+    "sku": "120",
+    "tags": [
+      "Nutrição esportiva e energéticos"
+    ]
+  },
+  {
+    "id": "121",
+    "name": "HAIR GRO 60CAPS DUX NUTRITION",
+    "categoryId": "suplementos",
+    "brand": "Dux Nutrition",
+    "status": "inquiry",
+    "sku": "121",
+    "tags": [
+      "Outros suplementos"
+    ]
+  },
+  {
+    "id": "122",
+    "name": "PRE WORKOUT ORIGINAL STIM FREE 300G MACA VERDE",
+    "categoryId": "suplementos",
+    "status": "inquiry",
+    "sku": "122",
+    "tags": [
+      "Nutrição esportiva e energéticos"
+    ]
+  },
+  {
+    "id": "123",
+    "name": "PRE WORKOUT ORIGINAL STIM FREE 300G FRUTAS VERMELHAS",
+    "categoryId": "suplementos",
+    "status": "inquiry",
+    "sku": "123",
+    "tags": [
+      "Nutrição esportiva e energéticos"
+    ]
+  },
+  {
+    "id": "124",
+    "name": "BLISSFUL NOVO 269ML ESSENTIAL",
+    "categoryId": "suplementos",
+    "brand": "Essential",
+    "status": "inquiry",
+    "sku": "124",
+    "tags": [
+      "Proteínas, creatina e nutrição esportiva"
+    ]
+  },
+  {
+    "id": "125",
+    "name": "COLLAGEN PEPT PROTEIN 250ML ESSENTIAL",
+    "categoryId": "suplementos",
+    "brand": "Essential",
+    "status": "inquiry",
+    "sku": "125",
+    "tags": [
+      "Colágeno"
+    ]
+  },
+  {
+    "id": "126",
+    "name": "BOMBOM COOKIES  CREAM GOLDKO 13,5G",
+    "categoryId": "alimentos",
+    "brand": "Goldko",
+    "status": "inquiry",
+    "sku": "126",
+    "tags": [
+      "Biscoitos, torradas e similares"
+    ]
+  },
+  {
+    "id": "127",
+    "name": "CHOCOLATE AO LEITE + CRISPY DE QUINOA 20G GOLDKO",
+    "categoryId": "alimentos",
+    "brand": "Goldko",
+    "status": "inquiry",
+    "sku": "127",
+    "tags": [
+      "Doces e barras"
+    ]
+  },
+  {
+    "id": "128",
+    "name": "MUSA MARSHMALLOW+ C/CHOC. AO LEITE ZERO 30G GOLDKO",
+    "categoryId": "alimentos",
+    "brand": "Goldko",
+    "status": "inquiry",
+    "sku": "128",
+    "tags": [
+      "Doces e barras"
+    ]
+  },
+  {
+    "id": "129",
+    "name": "BARRA DE FRUTAS MACA E MORANGO 30G",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "129",
+    "tags": [
+      "Doces e barras"
+    ]
+  },
+  {
+    "id": "130",
+    "name": "MINI PUFFS AMORA E BETERRABA 15G",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "130",
+    "tags": [
+      "Nutrição infantil"
+    ]
+  },
+  {
+    "id": "131",
+    "name": "MINI PUFFS BETERRABA E MORANGO 15G",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "131",
+    "tags": [
+      "Nutrição infantil"
+    ]
+  },
+  {
+    "id": "132",
+    "name": "MINI PUFFS BROCOLIS E MACA 15G",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "132",
+    "tags": [
+      "Nutrição infantil"
+    ]
+  },
+  {
+    "id": "133",
+    "name": "MINI VEGGIES ERVILHA E BROCOLIS 18G",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "133",
+    "tags": [
+      "Nutrição infantil"
+    ]
+  },
+  {
+    "id": "134",
+    "name": "MINI VEGGIES GRAO DE BICO E CENOURA 18G",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "134",
+    "tags": [
+      "Nutrição infantil"
+    ]
+  },
+  {
+    "id": "135",
+    "name": "YO SNACK CEBOLA E SALSA 40G",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "135",
+    "tags": [
+      "Snacks e salgados"
+    ]
+  },
+  {
+    "id": "136",
+    "name": "YO SNACK REQUEIJAO 40G",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "136",
+    "tags": [
+      "Snacks e salgados"
+    ]
+  },
+  {
+    "id": "137",
+    "name": "OMEGA 3 DHA 100% VEGETAL 120 CAPSULAS 700 MG",
+    "categoryId": "suplementos",
+    "status": "inquiry",
+    "sku": "137",
+    "tags": [
+      "Ômegas e óleos em suplemento"
+    ]
+  },
+  {
+    "id": "138",
+    "name": "BARRA PROT PASTA DE AMENDOIM 50G PINCBAR",
+    "categoryId": "alimentos",
+    "brand": "Pincbar",
+    "status": "inquiry",
+    "sku": "138",
+    "tags": [
+      "Doces e barras"
+    ]
+  },
+  {
+    "id": "139",
+    "name": "CHIPS MACAXEIRA 60G RAIZZES",
+    "categoryId": "alimentos",
+    "brand": "Raizzes",
+    "status": "inquiry",
+    "sku": "139",
+    "tags": [
+      "Snacks e salgados"
+    ]
+  },
+  {
+    "id": "140",
+    "name": "CHIPS MACAXEIRA CEBOLA E SALSA RAIZZES 60G",
+    "categoryId": "alimentos",
+    "brand": "Raizzes",
+    "status": "inquiry",
+    "sku": "140",
+    "tags": [
+      "Snacks e salgados"
+    ]
+  },
+  {
+    "id": "141",
+    "name": "MAGNESIO + INOSITOL RELIEF 3.0 CAMOMILA E LAVANDA 350G TRUE SOURCE",
+    "categoryId": "vitaminas",
+    "brand": "True Source",
+    "status": "inquiry",
+    "sku": "141",
+    "tags": [
+      "Vitaminas e minerais"
+    ]
+  },
+  {
+    "id": "142",
+    "name": "CURCUMA PLUS 30CAPS VITAFOR",
+    "categoryId": "suplementos",
+    "brand": "Vitafor",
+    "status": "inquiry",
+    "sku": "142",
+    "tags": [
+      "Outros suplementos"
+    ]
+  },
+  {
+    "id": "143",
+    "name": "HEPATOFOR 60CAPS 1000MG VITAFOR",
+    "categoryId": "suplementos",
+    "brand": "Vitafor",
+    "status": "inquiry",
+    "sku": "143",
+    "tags": [
+      "Outros suplementos"
+    ]
+  },
+  {
+    "id": "144",
+    "name": "IMUNOMULT MULTIVITAMINICO 60 CAPSULAS 1000MG VITAFOR",
+    "categoryId": "vitaminas",
+    "brand": "Vitafor",
+    "status": "inquiry",
+    "sku": "144",
+    "tags": [
+      "Vitaminas e minerais"
+    ]
+  },
+  {
+    "id": "145",
+    "name": "L-CARNITINA 60CAPS 530MG VITAFOR",
+    "categoryId": "suplementos",
+    "brand": "Vitafor",
+    "status": "inquiry",
+    "sku": "145",
+    "tags": [
+      "Proteínas, creatina e nutrição esportiva"
+    ]
+  },
+  {
+    "id": "146",
+    "name": "VITAMINA B12 20ML VITAFOR",
+    "categoryId": "vitaminas",
+    "brand": "Vitafor",
+    "status": "inquiry",
+    "sku": "146",
+    "tags": [
+      "Vitaminas e minerais"
+    ]
+  },
+  {
+    "id": "147",
+    "name": "WHEY PROTEIN WPC POUCH 900G MOUSSE DE MARACUJA",
+    "categoryId": "suplementos",
+    "status": "inquiry",
+    "sku": "147",
+    "tags": [
+      "Proteínas, creatina e nutrição esportiva",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "148",
+    "name": "WHEY PROTEIN WPC POUCH BAUNILHA 900G VITAFOR",
+    "categoryId": "suplementos",
+    "brand": "Vitafor",
+    "status": "inquiry",
+    "sku": "148",
+    "tags": [
+      "Proteínas, creatina e nutrição esportiva"
+    ]
+  },
+  {
+    "id": "149",
+    "name": "FLORAL THÉRAPI KIDS - TRANQUILITO - 30 ML",
+    "categoryId": "cuidados",
+    "brand": "Thérapi",
+    "status": "inquiry",
+    "sku": "149",
+    "tags": [
+      "Florais"
+    ]
+  },
+  {
+    "id": "150",
+    "name": "FLORAL THÉRAPI KIDS - SONEQUITA - 30 ML",
+    "categoryId": "cuidados",
+    "brand": "Thérapi",
+    "status": "inquiry",
+    "sku": "150",
+    "tags": [
+      "Florais"
+    ]
+  },
+  {
+    "id": "151",
+    "name": "FLORAL THÉRAPI KIDS - ESPERTIM - 30 ML",
+    "categoryId": "cuidados",
+    "brand": "Thérapi",
+    "status": "inquiry",
+    "sku": "151",
+    "tags": [
+      "Florais"
+    ]
+  },
+  {
+    "id": "152",
+    "name": "FLORAL THÉRAPI KIDS - CORÁGENIS - 30 ML",
+    "categoryId": "cuidados",
+    "brand": "Thérapi",
+    "status": "inquiry",
+    "sku": "152",
+    "tags": [
+      "Florais"
+    ]
+  },
+  {
+    "id": "153",
+    "name": "FLORAL THÉRAPI - SERENIDE - 30 ML",
+    "categoryId": "cuidados",
+    "brand": "Thérapi",
+    "status": "inquiry",
+    "sku": "153",
+    "tags": [
+      "Florais"
+    ]
+  },
+  {
+    "id": "154",
+    "name": "FLORAL THÉRAPI - SONHO BOM - 30 ML",
+    "categoryId": "cuidados",
+    "brand": "Thérapi",
+    "status": "inquiry",
+    "sku": "154",
+    "tags": [
+      "Florais"
+    ]
+  },
+  {
+    "id": "155",
+    "name": "FLORAL THÉRAPI - CALMIM - 30 ML",
+    "categoryId": "cuidados",
+    "brand": "Thérapi",
+    "status": "inquiry",
+    "sku": "155",
+    "tags": [
+      "Florais"
+    ]
+  },
+  {
+    "id": "156",
+    "name": "FLORAL THERAPI - RESGATE SOS 30 ML",
+    "categoryId": "cuidados",
+    "brand": "Thérapi",
+    "status": "inquiry",
+    "sku": "156",
+    "tags": [
+      "Florais"
+    ]
+  },
+  {
+    "id": "157",
+    "name": "FLORAL THÉRAPI - FOCUS - 30 ML",
+    "categoryId": "cuidados",
+    "brand": "Thérapi",
+    "status": "inquiry",
+    "sku": "157",
+    "tags": [
+      "Florais"
+    ]
+  },
+  {
+    "id": "158",
+    "name": "FLORAL THÉRAPI - MAIS DESEJO - 30 ML",
+    "categoryId": "cuidados",
+    "brand": "Thérapi",
+    "status": "inquiry",
+    "sku": "158",
+    "tags": [
+      "Florais"
+    ]
+  },
+  {
+    "id": "159",
+    "name": "FLORAL THÉRAPI - FASE FEMME - 30 ML",
+    "categoryId": "cuidados",
+    "brand": "Thérapi",
+    "status": "inquiry",
+    "sku": "159",
+    "tags": [
+      "Florais"
+    ]
+  },
+  {
+    "id": "160",
+    "name": "FLORAL THÉRAPI - FOCO FIT - 30 ML",
+    "categoryId": "cuidados",
+    "brand": "Thérapi",
+    "status": "inquiry",
+    "sku": "160",
+    "tags": [
+      "Florais"
+    ]
+  },
+  {
+    "id": "161",
+    "name": "FLORAL THÉRAPI - TÔ TRANQUILO - 30 ML",
+    "categoryId": "cuidados",
+    "brand": "Thérapi",
+    "status": "inquiry",
+    "sku": "161",
+    "tags": [
+      "Florais"
+    ]
+  },
+  {
+    "id": "162",
+    "name": "FLORAL THÉRAPI - BACH-THÉRAPI - 30 ML",
+    "categoryId": "cuidados",
+    "brand": "Thérapi",
+    "status": "inquiry",
+    "sku": "162",
+    "tags": [
+      "Florais"
+    ]
+  },
+  {
+    "id": "163",
+    "name": "FLORAL THÉRAPI - MEDO DE TUDO - 30 ML",
+    "categoryId": "cuidados",
+    "brand": "Thérapi",
+    "status": "inquiry",
+    "sku": "163",
+    "tags": [
+      "Florais"
+    ]
+  },
+  {
+    "id": "164",
+    "name": "FLORAL THERAPI - DESTRISTE 30 ML",
+    "categoryId": "cuidados",
+    "brand": "Thérapi",
+    "status": "inquiry",
+    "sku": "164",
+    "tags": [
+      "Florais"
+    ]
+  },
+  {
+    "id": "165",
+    "name": "FLORAL THÉRAPI - CHORA NÃO - 30 ML",
+    "categoryId": "cuidados",
+    "brand": "Thérapi",
+    "status": "inquiry",
+    "sku": "165",
+    "tags": [
+      "Florais"
+    ]
+  },
+  {
+    "id": "166",
+    "name": "ÓLEO DE ROSA MOSQUETA THÉRAPI - BIOROSÊ 10ML",
+    "categoryId": "cuidados",
+    "brand": "Thérapi",
+    "status": "inquiry",
+    "sku": "166",
+    "tags": [
+      "Óleos, cosméticos e cuidado pessoal"
+    ]
+  },
+  {
+    "id": "167",
+    "name": "THERAPI ROLL-ON MIX DE OLEOS CHICO BENTO 10 ML",
+    "categoryId": "cuidados",
+    "brand": "Thérapi",
+    "status": "inquiry",
+    "sku": "167",
+    "tags": [
+      "Óleos, cosméticos e cuidado pessoal"
+    ]
+  },
+  {
+    "id": "168",
+    "name": "THERAPI ROLL-ON MIX DE OLEOS TABATA 10 ML",
+    "categoryId": "cuidados",
+    "brand": "Thérapi",
+    "status": "inquiry",
+    "sku": "168",
+    "tags": [
+      "Óleos, cosméticos e cuidado pessoal"
+    ]
+  },
+  {
+    "id": "169",
+    "name": "THERAPI ROLL-ON MIX DE OLEOS ZE LELE 10 ML",
+    "categoryId": "cuidados",
+    "brand": "Thérapi",
+    "status": "inquiry",
+    "sku": "169",
+    "tags": [
+      "Óleos, cosméticos e cuidado pessoal"
+    ]
+  },
+  {
+    "id": "170",
+    "name": "THERAPI ROLL-ON MIX DE OLEOS ROSINHA 10 ML",
+    "categoryId": "cuidados",
+    "brand": "Thérapi",
+    "status": "inquiry",
+    "sku": "170",
+    "tags": [
+      "Óleos, cosméticos e cuidado pessoal"
+    ]
+  },
+  {
+    "id": "171",
+    "name": "FLORAL THÉRAPI - ZERO ANGÚSTIA - 30 ML",
+    "categoryId": "cuidados",
+    "brand": "Thérapi",
+    "status": "inquiry",
+    "sku": "171",
+    "tags": [
+      "Florais"
+    ]
+  },
+  {
+    "id": "172",
+    "name": "AZULZINHO ROSA - 30 CAPS",
+    "categoryId": "suplementos",
+    "status": "inquiry",
+    "sku": "172",
+    "tags": [
+      "Outros suplementos"
+    ]
+  },
+  {
+    "id": "173",
+    "name": "MIX DE ÓLEOS VEGETAIS THÉRAPI - 30 ML",
+    "categoryId": "cuidados",
+    "brand": "Thérapi",
+    "status": "inquiry",
+    "sku": "173",
+    "tags": [
+      "Óleos, cosméticos e cuidado pessoal"
+    ]
+  },
+  {
+    "id": "178",
+    "name": "MORESBELT - 60 CPS / 600 MG - NATTUBRAS",
+    "categoryId": "suplementos",
+    "brand": "Nattubras",
+    "status": "inquiry",
+    "sku": "178",
+    "tags": [
+      "Outros suplementos"
+    ]
+  },
+  {
+    "id": "179",
+    "name": "THERAPI - CURCUMA EM CAPSULAS 500 MG X 60",
+    "categoryId": "suplementos",
+    "brand": "Thérapi",
+    "status": "inquiry",
+    "sku": "179",
+    "tags": [
+      "Outros suplementos"
+    ]
+  },
+  {
+    "id": "180",
+    "name": "ANSIOLINE 60 CAPS",
+    "categoryId": "suplementos",
+    "status": "inquiry",
+    "sku": "180",
+    "tags": [
+      "Outros suplementos"
+    ]
+  },
+  {
+    "id": "181",
+    "name": "APIS FLORA EXT.DE PROPOLIS VERDE 70 FR.C/30ML",
+    "categoryId": "outros",
+    "brand": "Apis Flora",
+    "status": "inquiry",
+    "sku": "181",
+    "tags": [
+      "Própolis e produtos apícolas"
+    ]
+  },
+  {
+    "id": "182",
+    "name": "APIS FLORA EXT.PROPOLIS VERDE ORG. CX.C/30ML",
+    "categoryId": "outros",
+    "brand": "Apis Flora",
+    "status": "inquiry",
+    "sku": "182",
+    "tags": [
+      "Própolis e produtos apícolas"
+    ]
+  },
+  {
+    "id": "183",
+    "name": "PROPOMAX EXT.PROPOLIS S/ALC. FR.C/30ML",
+    "categoryId": "outros",
+    "brand": "Propomax",
+    "status": "inquiry",
+    "sku": "183",
+    "tags": [
+      "Própolis e produtos apícolas"
+    ]
+  },
+  {
+    "id": "184",
+    "name": "PROPOMAX KIDS FR.C/30ML",
+    "categoryId": "outros",
+    "brand": "Propomax",
+    "status": "inquiry",
+    "sku": "184",
+    "tags": [
+      "Própolis e produtos apícolas"
+    ]
+  },
+  {
+    "id": "185",
+    "name": "PROPOMAX SPRAY ALIVIO FR.C/30ML",
+    "categoryId": "outros",
+    "brand": "Propomax",
+    "status": "inquiry",
+    "sku": "185",
+    "tags": [
+      "Própolis e produtos apícolas"
+    ]
+  },
+  {
+    "id": "186",
+    "name": "PROPOMAX SPRAY REGENERACAO DA VOZ FR.C/30ML",
+    "categoryId": "outros",
+    "brand": "Propomax",
+    "status": "inquiry",
+    "sku": "186",
+    "tags": [
+      "Própolis e produtos apícolas"
+    ]
+  },
+  {
+    "id": "187",
+    "name": "GELEIA AMORA QUEENSBERRY VD.C/320G",
+    "categoryId": "alimentos",
+    "brand": "Queensberry",
+    "status": "inquiry",
+    "sku": "187",
+    "tags": [
+      "Mercearia e ingredientes"
+    ]
+  },
+  {
+    "id": "188",
+    "name": "GELEIA DIET FR.VERMELHAS QUEENSBERRY VD.C/280G",
+    "categoryId": "alimentos",
+    "brand": "Queensberry",
+    "status": "inquiry",
+    "sku": "188",
+    "tags": [
+      "Mercearia e ingredientes"
+    ]
+  },
+  {
+    "id": "189",
+    "name": "GELEIA DIET MORANGO QUEENSBE VD.C/280G",
+    "categoryId": "alimentos",
+    "brand": "Queensberry",
+    "status": "inquiry",
+    "sku": "189",
+    "tags": [
+      "Mercearia e ingredientes"
+    ]
+  },
+  {
+    "id": "190",
+    "name": "GELEIA FRT. VERMELHAS QUEENSBERRY VD.C/320G",
+    "categoryId": "alimentos",
+    "brand": "Queensberry",
+    "status": "inquiry",
+    "sku": "190",
+    "tags": [
+      "Mercearia e ingredientes"
+    ]
+  },
+  {
+    "id": "191",
+    "name": "COOKIES LIGHT AVEIA E MEL DA FAZENDA PC.C/100G",
+    "categoryId": "alimentos",
+    "brand": "Da Fazenda",
+    "status": "inquiry",
+    "sku": "191",
+    "tags": [
+      "Biscoitos, torradas e similares"
+    ]
+  },
+  {
+    "id": "192",
+    "name": "COOKIES LIGHT CASTANHAS DA FAZENDA PC.C/100G",
+    "categoryId": "alimentos",
+    "brand": "Da Fazenda",
+    "status": "inquiry",
+    "sku": "192",
+    "tags": [
+      "Biscoitos, torradas e similares"
+    ]
+  },
+  {
+    "id": "193",
+    "name": "COOKIES ZERO BANANA E AVEIA DA FAZENDA PC.C/100G",
+    "categoryId": "alimentos",
+    "brand": "Da Fazenda",
+    "status": "inquiry",
+    "sku": "193",
+    "tags": [
+      "Biscoitos, torradas e similares"
+    ]
+  },
+  {
+    "id": "194",
+    "name": "COOKIES ZERO COCO DA FAZENDA PC.C/100G",
+    "categoryId": "alimentos",
+    "brand": "Da Fazenda",
+    "status": "inquiry",
+    "sku": "194",
+    "tags": [
+      "Biscoitos, torradas e similares"
+    ]
+  },
+  {
+    "id": "195",
+    "name": "GRANOLA DIET CASTANHAS DA FAZENDA PC.C/230G",
+    "categoryId": "alimentos",
+    "brand": "Da Fazenda",
+    "status": "inquiry",
+    "sku": "195",
+    "tags": [
+      "Grãos, sementes e farinhas"
+    ]
+  },
+  {
+    "id": "196",
+    "name": "GRANOLA LIGHT TRADICIONAL DA FAZENDA PC.C/230G",
+    "categoryId": "alimentos",
+    "brand": "Da Fazenda",
+    "status": "inquiry",
+    "sku": "196",
+    "tags": [
+      "Grãos, sementes e farinhas"
+    ]
+  },
+  {
+    "id": "197",
+    "name": "BISC. LOWCUCAR DIET LEITE PC.C/115G",
+    "categoryId": "alimentos",
+    "brand": "Lowcucar",
+    "status": "inquiry",
+    "sku": "197",
+    "tags": [
+      "Biscoitos, torradas e similares"
+    ]
+  },
+  {
+    "id": "198",
+    "name": "BISC. LOWCUCAR DIET MAISENA CHOC. PC.C/115G",
+    "categoryId": "alimentos",
+    "brand": "Lowcucar",
+    "status": "inquiry",
+    "sku": "198",
+    "tags": [
+      "Biscoitos, torradas e similares"
+    ]
+  },
+  {
+    "id": "199",
+    "name": "CHOCOLOW 70% FT. VERMELHAS PC.C/70G",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "199",
+    "tags": [
+      "Doces e barras"
+    ]
+  },
+  {
+    "id": "200",
+    "name": "WAFER LOWCUCAR DIET CHOC/AVELA PC.C/115G",
+    "categoryId": "alimentos",
+    "brand": "Lowcucar",
+    "status": "inquiry",
+    "sku": "200",
+    "tags": [
+      "Biscoitos, torradas e similares"
+    ]
+  },
+  {
+    "id": "201",
+    "name": "WAFER LOWCUCAR PROTEIN AMENDOIM PC.C/35G",
+    "categoryId": "alimentos",
+    "brand": "Lowcucar",
+    "status": "inquiry",
+    "sku": "201",
+    "tags": [
+      "Biscoitos, torradas e similares"
+    ]
+  },
+  {
+    "id": "202",
+    "name": "WAFER LOWCUCAR PROTEIN CHOCOLATE PC.C/35G",
+    "categoryId": "alimentos",
+    "brand": "Lowcucar",
+    "status": "inquiry",
+    "sku": "202",
+    "tags": [
+      "Biscoitos, torradas e similares"
+    ]
+  },
+  {
+    "id": "203",
+    "name": "WAFER LOWCUCAR QUADRADINHO CH. BRANCO PC.C/60G",
+    "categoryId": "alimentos",
+    "brand": "Lowcucar",
+    "status": "inquiry",
+    "sku": "203",
+    "tags": [
+      "Biscoitos, torradas e similares"
+    ]
+  },
+  {
+    "id": "204",
+    "name": "WAFER LOWCUCAR QUADRADINHO MORANGO PC.C/60G",
+    "categoryId": "alimentos",
+    "brand": "Lowcucar",
+    "status": "inquiry",
+    "sku": "204",
+    "tags": [
+      "Biscoitos, torradas e similares"
+    ]
+  },
+  {
+    "id": "205",
+    "name": "FLORMEL BANANADA ZERO DP DP.C/20X22G",
+    "categoryId": "alimentos",
+    "brand": "Flormel",
+    "status": "inquiry",
+    "sku": "205",
+    "tags": [
+      "Doces e barras"
+    ]
+  },
+  {
+    "id": "206",
+    "name": "FLORMEL BANANADA+WHEY ZERO DP DP.C/20X22G",
+    "categoryId": "alimentos",
+    "brand": "Flormel",
+    "status": "inquiry",
+    "sku": "206",
+    "tags": [
+      "Doces e barras"
+    ]
+  },
+  {
+    "id": "207",
+    "name": "FLORMEL BOMBOM AVELA CROCANTE CX.C/60G",
+    "categoryId": "alimentos",
+    "brand": "Flormel",
+    "status": "inquiry",
+    "sku": "207",
+    "tags": [
+      "Doces e barras"
+    ]
+  },
+  {
+    "id": "208",
+    "name": "FLORMEL BOMBOM CRANBERRY CX.C/60G",
+    "categoryId": "alimentos",
+    "brand": "Flormel",
+    "status": "inquiry",
+    "sku": "208",
+    "tags": [
+      "Doces e barras"
+    ]
+  },
+  {
+    "id": "209",
+    "name": "FLORMEL DOCE DE LEITE ZERO DP DP.C/24X20G",
+    "categoryId": "alimentos",
+    "brand": "Flormel",
+    "status": "inquiry",
+    "sku": "209",
+    "tags": [
+      "Doces e barras"
+    ]
+  },
+  {
+    "id": "210",
+    "name": "FLORMEL MINI BOMBOM C/BANANA PC.C/60G",
+    "categoryId": "alimentos",
+    "brand": "Flormel",
+    "status": "inquiry",
+    "sku": "210",
+    "tags": [
+      "Doces e barras"
+    ]
+  },
+  {
+    "id": "211",
+    "name": "FLORMEL MINI BOMBOM COCO ZERO PC.C/60G",
+    "categoryId": "alimentos",
+    "brand": "Flormel",
+    "status": "inquiry",
+    "sku": "211",
+    "tags": [
+      "Doces e barras"
+    ]
+  },
+  {
+    "id": "212",
+    "name": "FLORMEL MINI BOMBOM CROCANTE C/CARAMELO PC.C/54G",
+    "categoryId": "alimentos",
+    "brand": "Flormel",
+    "status": "inquiry",
+    "sku": "212",
+    "tags": [
+      "Doces e barras"
+    ]
+  },
+  {
+    "id": "213",
+    "name": "BOM BISC.DIET CACAU PC.C/100G",
+    "categoryId": "alimentos",
+    "brand": "Bom Bisc",
+    "status": "inquiry",
+    "sku": "213",
+    "tags": [
+      "Biscoitos, torradas e similares"
+    ]
+  },
+  {
+    "id": "214",
+    "name": "BOM BISC.DIET COCO PC.C/100G",
+    "categoryId": "alimentos",
+    "brand": "Bom Bisc",
+    "status": "inquiry",
+    "sku": "214",
+    "tags": [
+      "Biscoitos, torradas e similares"
+    ]
+  },
+  {
+    "id": "215",
+    "name": "BOM BISC.DIET NATA PC.C/100G",
+    "categoryId": "alimentos",
+    "brand": "Bom Bisc",
+    "status": "inquiry",
+    "sku": "215",
+    "tags": [
+      "Biscoitos, torradas e similares"
+    ]
+  },
+  {
+    "id": "216",
+    "name": "BOM BISC.SEQUILHOS ZERO COCO PC.C/320G",
+    "categoryId": "alimentos",
+    "brand": "Bom Bisc",
+    "status": "inquiry",
+    "sku": "216",
+    "tags": [
+      "Biscoitos, torradas e similares"
+    ]
+  },
+  {
+    "id": "217",
+    "name": "BOM BISC.SEQUILHOS ZERO LEITE COND. PC.C/320G",
+    "categoryId": "alimentos",
+    "brand": "Bom Bisc",
+    "status": "inquiry",
+    "sku": "217",
+    "tags": [
+      "Biscoitos, torradas e similares"
+    ]
+  },
+  {
+    "id": "218",
+    "name": "VITALIN FARELO AVEIA S/GLUTEN CX.C/12X200G",
+    "categoryId": "alimentos",
+    "brand": "Vitalin",
+    "status": "inquiry",
+    "sku": "218",
+    "tags": [
+      "Grãos, sementes e farinhas"
+    ]
+  },
+  {
+    "id": "219",
+    "name": "MANDUBIM PASTA AMENDOIM GRANULADO PT.C/450G",
+    "categoryId": "alimentos",
+    "brand": "Mandubim",
+    "status": "inquiry",
+    "sku": "219",
+    "tags": [
+      "Mercearia e ingredientes"
+    ]
+  },
+  {
+    "id": "220",
+    "name": "MANDUBIM PASTA AMENDOIM TRADICIONAL PT.C/450G",
+    "categoryId": "alimentos",
+    "brand": "Mandubim",
+    "status": "inquiry",
+    "sku": "220",
+    "tags": [
+      "Mercearia e ingredientes"
+    ]
+  },
+  {
+    "id": "221",
+    "name": "CANJICA DE MILHO C/AZEITE OKOSHI PC.C/40G",
+    "categoryId": "alimentos",
+    "brand": "Okoshi",
+    "status": "inquiry",
+    "sku": "221",
+    "tags": [
+      "Snacks e salgados"
+    ]
+  },
+  {
+    "id": "222",
+    "name": "CANJICA DE MILHO C/MANTEIGA OKOSHI PC.C/40G",
+    "categoryId": "alimentos",
+    "brand": "Okoshi",
+    "status": "inquiry",
+    "sku": "222",
+    "tags": [
+      "Snacks e salgados"
+    ]
+  },
+  {
+    "id": "223",
+    "name": "CANJICA DE MILHO C/SAL OKOSHI PC.C/40G",
+    "categoryId": "alimentos",
+    "brand": "Okoshi",
+    "status": "inquiry",
+    "sku": "223",
+    "tags": [
+      "Snacks e salgados"
+    ]
+  },
+  {
+    "id": "224",
+    "name": "ROOTS TO GO CHIPS BATATA DOCE PC.C/45G",
+    "categoryId": "alimentos",
+    "brand": "Roots To Go",
+    "status": "inquiry",
+    "sku": "224",
+    "tags": [
+      "Snacks e salgados"
+    ]
+  },
+  {
+    "id": "225",
+    "name": "ROOTS TO GO CHIPS BATATA DOCE ROXA PC.C/45G",
+    "categoryId": "alimentos",
+    "brand": "Roots To Go",
+    "status": "inquiry",
+    "sku": "225",
+    "tags": [
+      "Snacks e salgados"
+    ]
+  },
+  {
+    "id": "226",
+    "name": "ROOTS TO GO CHIPS MANDIOCA E BATATA DOCE PC.C/45G",
+    "categoryId": "alimentos",
+    "brand": "Roots To Go",
+    "status": "inquiry",
+    "sku": "226",
+    "tags": [
+      "Snacks e salgados"
+    ]
+  },
+  {
+    "id": "227",
+    "name": "CHA OETKER C/10 6 ERVAS CX.10SACHE",
+    "categoryId": "chas",
+    "brand": "Oetker",
+    "status": "inquiry",
+    "sku": "227",
+    "tags": [
+      "Chás embalados"
+    ]
+  },
+  {
+    "id": "228",
+    "name": "CHA OETKER C/10 CID./CAMOMILA/LAVANDA CX.10SACHE",
+    "categoryId": "chas",
+    "brand": "Oetker",
+    "status": "inquiry",
+    "sku": "228",
+    "tags": [
+      "Chás embalados"
+    ]
+  },
+  {
+    "id": "229",
+    "name": "CHA OETKER C/10 HIBISCO/CHA VERDE/CAN./PIM. CX.10SACHE",
+    "categoryId": "chas",
+    "brand": "Oetker",
+    "status": "inquiry",
+    "sku": "229",
+    "tags": [
+      "Chás embalados"
+    ]
+  },
+  {
+    "id": "230",
+    "name": "CHA OETKER C/10 VERDE GENG./ABAC./HORT. CX.10SACHE",
+    "categoryId": "chas",
+    "brand": "Oetker",
+    "status": "inquiry",
+    "sku": "230",
+    "tags": [
+      "Chás embalados"
+    ]
+  },
+  {
+    "id": "231",
+    "name": "LIANE BISC. AGUA E SAL PC.C/330G",
+    "categoryId": "alimentos",
+    "brand": "Liane",
+    "status": "inquiry",
+    "sku": "231",
+    "tags": [
+      "Biscoitos, torradas e similares"
+    ]
+  },
+  {
+    "id": "232",
+    "name": "LIANE BISC. CANAPE QUEIJO PC.C/90G",
+    "categoryId": "alimentos",
+    "brand": "Liane",
+    "imageUrl": "assets/products/232.webp",
+    "status": "inquiry",
+    "sku": "232",
+    "tags": [
+      "Biscoitos, torradas e similares"
+    ]
+  },
+  {
+    "id": "233",
+    "name": "LIANE BISC. CANAPE TRADICIONAL PC.C/90G",
+    "categoryId": "alimentos",
+    "brand": "Liane",
+    "status": "inquiry",
+    "sku": "233",
+    "tags": [
+      "Biscoitos, torradas e similares"
+    ]
+  },
+  {
+    "id": "234",
+    "name": "LIANE BISC. MAIZENA PC.C/110G",
+    "categoryId": "alimentos",
+    "brand": "Liane",
+    "status": "inquiry",
+    "sku": "234",
+    "tags": [
+      "Biscoitos, torradas e similares"
+    ]
+  },
+  {
+    "id": "235",
+    "name": "LIANE BISC. MARIA PC.C/110G",
+    "categoryId": "alimentos",
+    "brand": "Liane",
+    "status": "inquiry",
+    "sku": "235",
+    "tags": [
+      "Biscoitos, torradas e similares"
+    ]
+  },
+  {
+    "id": "236",
+    "name": "LIANE CREAM CRACKER PC.C/330G",
+    "categoryId": "alimentos",
+    "brand": "Liane",
+    "status": "inquiry",
+    "sku": "236",
+    "tags": [
+      "Biscoitos, torradas e similares"
+    ]
+  },
+  {
+    "id": "237",
+    "name": "LIANE KIDS MAIZENA PC.C/100G",
+    "categoryId": "alimentos",
+    "brand": "Liane",
+    "imageUrl": "assets/products/237.webp",
+    "status": "inquiry",
+    "sku": "237",
+    "tags": [
+      "Biscoitos, torradas e similares"
+    ]
+  },
+  {
+    "id": "238",
+    "name": "LIANE ROSQUINHAS AO LEITE PC.C/280G",
+    "categoryId": "alimentos",
+    "brand": "Liane",
+    "status": "inquiry",
+    "sku": "238",
+    "tags": [
+      "Biscoitos, torradas e similares"
+    ]
+  },
+  {
+    "id": "239",
+    "name": "LIANE ROSQUINHAS CHOCOLATE PC.C/280G",
+    "categoryId": "alimentos",
+    "brand": "Liane",
+    "status": "inquiry",
+    "sku": "239",
+    "tags": [
+      "Biscoitos, torradas e similares"
+    ]
+  },
+  {
+    "id": "240",
+    "name": "NATURATTA BISC.ARROZ INT. ZERO FRT.VERM. PC.C/60G",
+    "categoryId": "alimentos",
+    "brand": "Naturatta",
+    "status": "inquiry",
+    "sku": "240",
+    "tags": [
+      "Biscoitos, torradas e similares"
+    ]
+  },
+  {
+    "id": "241",
+    "name": "NATURATTA BISC.TAPIOCA ZERO CHOC. AMARGO PC.C/60G",
+    "categoryId": "alimentos",
+    "brand": "Naturatta",
+    "status": "inquiry",
+    "sku": "241",
+    "tags": [
+      "Biscoitos, torradas e similares"
+    ]
+  },
+  {
+    "id": "242",
+    "name": "VITAO COOKIES INT. ORIGINAL PC.C/60G",
+    "categoryId": "alimentos",
+    "brand": "Vitão",
+    "status": "inquiry",
+    "sku": "242",
+    "tags": [
+      "Biscoitos, torradas e similares"
+    ]
+  },
+  {
+    "id": "243",
+    "name": "VITAO COOKIES S/GLUTEN CHOC. C/GOTAS PC.C/60G",
+    "categoryId": "alimentos",
+    "brand": "Vitão",
+    "status": "inquiry",
+    "sku": "243",
+    "tags": [
+      "Biscoitos, torradas e similares"
+    ]
+  },
+  {
+    "id": "244",
+    "name": "VITAO COOKIES S/GLUTEN ORIGINAL PC.C/60G",
+    "categoryId": "alimentos",
+    "brand": "Vitão",
+    "status": "inquiry",
+    "sku": "244",
+    "tags": [
+      "Biscoitos, torradas e similares"
+    ]
+  },
+  {
+    "id": "245",
+    "name": "VITAO COOKIES ZERO ORIGINAL PC.C/60G",
+    "categoryId": "alimentos",
+    "brand": "Vitão",
+    "status": "inquiry",
+    "sku": "245",
+    "tags": [
+      "Biscoitos, torradas e similares"
+    ]
+  },
+  {
+    "id": "246",
+    "name": "VITAO SNACK INT. QUEIJO PC.C/40G",
+    "categoryId": "alimentos",
+    "brand": "Vitão",
+    "status": "inquiry",
+    "sku": "246",
+    "tags": [
+      "Snacks e salgados"
+    ]
+  },
+  {
+    "id": "247",
+    "name": "FAZENDINHA BANANADA S/ACUCAR DP.C/32X23G",
+    "categoryId": "alimentos",
+    "brand": "Fazendinha",
+    "status": "inquiry",
+    "sku": "247",
+    "tags": [
+      "Doces e barras"
+    ]
+  },
+  {
+    "id": "248",
+    "name": "BIFUM MASSA INST. CARNE PC.C/67G",
+    "categoryId": "alimentos",
+    "brand": "Bifum",
+    "status": "inquiry",
+    "sku": "248",
+    "tags": [
+      "Pães, bolos e massas"
+    ]
+  },
+  {
+    "id": "249",
+    "name": "BIFUM MASSA INST. GALINHA PC.C/67G",
+    "categoryId": "alimentos",
+    "brand": "Bifum",
+    "status": "inquiry",
+    "sku": "249",
+    "tags": [
+      "Pães, bolos e massas"
+    ]
+  },
+  {
+    "id": "250",
+    "name": "BIFUM MASSA INST. LEGUMES PC.C/67G",
+    "categoryId": "alimentos",
+    "brand": "Bifum",
+    "status": "inquiry",
+    "sku": "250",
+    "tags": [
+      "Pães, bolos e massas"
+    ]
+  },
+  {
+    "id": "251",
+    "name": "BIFUM MASSA INST. YAKISSOBA PC.C/67G",
+    "categoryId": "alimentos",
+    "brand": "Bifum",
+    "status": "inquiry",
+    "sku": "251",
+    "tags": [
+      "Pães, bolos e massas"
+    ]
+  },
+  {
+    "id": "252",
+    "name": "NUDE CREME DE AVEIA CX.C/200G",
+    "categoryId": "alimentos",
+    "brand": "Nude",
+    "status": "inquiry",
+    "sku": "252",
+    "tags": [
+      "Mercearia e ingredientes"
+    ]
+  },
+  {
+    "id": "253",
+    "name": "NUDE PROTEINA CACAU CX.C/250ML",
+    "categoryId": "suplementos",
+    "brand": "Nude",
+    "status": "inquiry",
+    "sku": "253",
+    "tags": [
+      "Proteínas, creatina e nutrição esportiva"
+    ]
+  },
+  {
+    "id": "254",
+    "name": "SUPERCOFFEE 3.0 DOCE DE LEITE PT.C/220G",
+    "categoryId": "suplementos",
+    "brand": "Supercoffee",
+    "status": "inquiry",
+    "sku": "254",
+    "tags": [
+      "Nutrição esportiva e energéticos"
+    ]
+  },
+  {
+    "id": "255",
+    "name": "SUPERCOFFEE 3.0 VANILLA LATTE LT.C/220G",
+    "categoryId": "suplementos",
+    "brand": "Supercoffee",
+    "status": "inquiry",
+    "sku": "255",
+    "tags": [
+      "Nutrição esportiva e energéticos"
+    ]
+  },
+  {
+    "id": "256",
+    "name": "BROWNIE DE TAPIOCA DP.C/12X50G",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "256",
+    "tags": [
+      "Pães, bolos e massas"
+    ]
+  },
+  {
+    "id": "257",
+    "name": "IQI TORTILHA TRADICIONAL DP.C/12X240G",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "257",
+    "tags": [
+      "Pães, bolos e massas"
+    ]
+  },
+  {
+    "id": "258",
+    "name": "DOBRO GEL BT ACEROLA DP.C/10X30G",
+    "categoryId": "suplementos",
+    "brand": "Dobro",
+    "status": "inquiry",
+    "sku": "258",
+    "tags": [
+      "Nutrição esportiva e energéticos"
+    ]
+  },
+  {
+    "id": "259",
+    "name": "DOBRO GEL BT LARANJA DP.C/10X30G",
+    "categoryId": "suplementos",
+    "brand": "Dobro",
+    "status": "inquiry",
+    "sku": "259",
+    "tags": [
+      "Nutrição esportiva e energéticos"
+    ]
+  },
+  {
+    "id": "260",
+    "name": "FLOWBAR CHOC. AO LEITE DP DP.C/24X24G",
+    "categoryId": "alimentos",
+    "brand": "Flowbar",
+    "status": "inquiry",
+    "sku": "260",
+    "tags": [
+      "Doces e barras"
+    ]
+  },
+  {
+    "id": "261",
+    "name": "AWE CITRUS FD.C/6X355ML",
+    "categoryId": "alimentos",
+    "brand": "Awe",
+    "status": "inquiry",
+    "sku": "261",
+    "tags": [
+      "Bebidas"
+    ]
+  },
+  {
+    "id": "262",
+    "name": "CASTANHA NATURAL",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "262",
+    "tags": [
+      "Castanhas e frutas secas",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "263",
+    "name": "BISNAGUINHA SCHAR S/GLUTEN 150G",
+    "categoryId": "alimentos",
+    "brand": "Schär",
+    "status": "inquiry",
+    "sku": "263",
+    "tags": [
+      "Pães, bolos e massas"
+    ]
+  },
+  {
+    "id": "264",
+    "name": "PAO DE FORMA MULT. BELIVE S/ GLUTEN 400G",
+    "categoryId": "alimentos",
+    "brand": "Belive",
+    "status": "inquiry",
+    "sku": "264",
+    "tags": [
+      "Pães, bolos e massas"
+    ]
+  },
+  {
+    "id": "265",
+    "name": "PAO DE FORMA TRAD. SCHAR S/ GLUTEN 200G",
+    "categoryId": "alimentos",
+    "brand": "Schär",
+    "status": "inquiry",
+    "sku": "265",
+    "tags": [
+      "Pães, bolos e massas"
+    ]
+  },
+  {
+    "id": "266",
+    "name": "BISNAGUINHA TRADICIONAL S/ GLUTEN 200G",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "266",
+    "tags": [
+      "Pães, bolos e massas"
+    ]
+  },
+  {
+    "id": "267",
+    "name": "PAO DE FORMA TRAD. BELIVE S/ GLUTEN 400G",
+    "categoryId": "alimentos",
+    "brand": "Belive",
+    "status": "inquiry",
+    "sku": "267",
+    "tags": [
+      "Pães, bolos e massas"
+    ]
+  },
+  {
+    "id": "268",
+    "name": "MEL FORMEL 250G",
+    "categoryId": "outros",
+    "status": "inquiry",
+    "sku": "268",
+    "tags": [
+      "Própolis e produtos apícolas"
+    ]
+  },
+  {
+    "id": "269",
+    "name": "PSYLLIUM A GRANEL GRANEL DIV MARCAS",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "269",
+    "tags": [
+      "Grãos, sementes e farinhas",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "270",
+    "name": "MORINGA EM PO A GRANEL",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "270",
+    "tags": [
+      "Grãos, sementes e farinhas",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "271",
+    "name": "GUARANA EM PO A GRANEL",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "271",
+    "tags": [
+      "Grãos, sementes e farinhas",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "272",
+    "name": "TERERE MENTA BOLDO BLACK 500G",
+    "categoryId": "chas",
+    "status": "inquiry",
+    "sku": "272",
+    "tags": [
+      "Ervas e infusões"
+    ]
+  },
+  {
+    "id": "273",
+    "name": "SOPA DETOX 100% NATURAL 130G BIO BLEND",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "273",
+    "tags": [
+      "Pães, bolos e massas"
+    ]
+  },
+  {
+    "id": "274",
+    "name": "SIMFORT PLUS 390MG 30CAPS VITAFOR",
+    "categoryId": "suplementos",
+    "brand": "Vitafor",
+    "status": "inquiry",
+    "sku": "274",
+    "tags": [
+      "Outros suplementos"
+    ]
+  },
+  {
+    "id": "275",
+    "name": "BOLD BAR BOMBOM CROCANTE 60G",
+    "categoryId": "alimentos",
+    "brand": "Bold",
+    "status": "inquiry",
+    "sku": "275",
+    "tags": [
+      "Doces e barras"
+    ]
+  },
+  {
+    "id": "276",
+    "name": "BOLD BAR COOKIES  CREAM 60G",
+    "categoryId": "alimentos",
+    "brand": "Bold",
+    "status": "inquiry",
+    "sku": "276",
+    "tags": [
+      "Doces e barras"
+    ]
+  },
+  {
+    "id": "277",
+    "name": "BOLD MOUSSE DE MARACUJA 60G",
+    "categoryId": "alimentos",
+    "brand": "Bold",
+    "status": "inquiry",
+    "sku": "277",
+    "tags": [
+      "Doces e barras"
+    ]
+  },
+  {
+    "id": "278",
+    "name": "GRANOLA LOW CARB 190G LOVE NUTS",
+    "categoryId": "alimentos",
+    "brand": "Love Nuts",
+    "status": "inquiry",
+    "sku": "278",
+    "tags": [
+      "Grãos, sementes e farinhas"
+    ]
+  },
+  {
+    "id": "279",
+    "name": "CHIPS MACAXEIRA C/ OREGANO 60G RAIZZES",
+    "categoryId": "alimentos",
+    "brand": "Raizzes",
+    "status": "inquiry",
+    "sku": "279",
+    "tags": [
+      "Snacks e salgados"
+    ]
+  },
+  {
+    "id": "280",
+    "name": "MAGNESIO + INOSITOL RELIEF MARACUJA 2.0 375G TRUE SOURCE",
+    "categoryId": "vitaminas",
+    "brand": "True Source",
+    "status": "inquiry",
+    "sku": "280",
+    "tags": [
+      "Vitaminas e minerais"
+    ]
+  },
+  {
+    "id": "281",
+    "name": "TRUE WHEY CHOCOLATE C AVELA 418G TRUE SOURCE",
+    "categoryId": "suplementos",
+    "brand": "True Source",
+    "status": "inquiry",
+    "sku": "281",
+    "tags": [
+      "Proteínas, creatina e nutrição esportiva"
+    ]
+  },
+  {
+    "id": "282",
+    "name": "NAC 60CAPS 600MG VITAFOR",
+    "categoryId": "suplementos",
+    "brand": "Vitafor",
+    "status": "inquiry",
+    "sku": "282",
+    "tags": [
+      "Outros suplementos"
+    ]
+  },
+  {
+    "id": "283",
+    "name": "PAO DE MEL BELIVE ZERO S/ GLUTEN/LACT.",
+    "categoryId": "alimentos",
+    "brand": "Belive",
+    "status": "inquiry",
+    "sku": "283",
+    "tags": [
+      "Pães, bolos e massas"
+    ]
+  },
+  {
+    "id": "284",
+    "name": "BISNAGUINHA MULTIGRAOS S/ GLUTEN 200G",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "284",
+    "tags": [
+      "Pães, bolos e massas"
+    ]
+  },
+  {
+    "id": "285",
+    "name": "BOLO DE CHOCOLATE ZERO AC/GLUT. 260G",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "285",
+    "tags": [
+      "Pães, bolos e massas"
+    ]
+  },
+  {
+    "id": "286",
+    "name": "ROSQUINHAS/HOOPS SCHAR S/GLUTEN 200G",
+    "categoryId": "alimentos",
+    "brand": "Schär",
+    "status": "inquiry",
+    "sku": "286",
+    "tags": [
+      "Biscoitos, torradas e similares"
+    ]
+  },
+  {
+    "id": "287",
+    "name": "S.LOURENCO BRIGADEIRO DE COLHER DIET LT.C/345G",
+    "categoryId": "alimentos",
+    "brand": "São Lourenço",
+    "status": "inquiry",
+    "sku": "287",
+    "tags": [
+      "Doces e barras"
+    ]
+  },
+  {
+    "id": "288",
+    "name": "S.LOURENCO D.LEITE PURO DIET VD.C/210G",
+    "categoryId": "alimentos",
+    "brand": "São Lourenço",
+    "status": "inquiry",
+    "sku": "288",
+    "tags": [
+      "Doces e barras"
+    ]
+  },
+  {
+    "id": "289",
+    "name": "BOM BISC.SEQUILHOS ZERO COCO PC.C/200G",
+    "categoryId": "alimentos",
+    "brand": "Bom Bisc",
+    "status": "inquiry",
+    "sku": "289",
+    "tags": [
+      "Biscoitos, torradas e similares"
+    ]
+  },
+  {
+    "id": "290",
+    "name": "BOM BISC.SEQUILHOS ZERO LEITE COND. PC.C/200G",
+    "categoryId": "alimentos",
+    "brand": "Bom Bisc",
+    "status": "inquiry",
+    "sku": "290",
+    "tags": [
+      "Biscoitos, torradas e similares"
+    ]
+  },
+  {
+    "id": "291",
+    "name": "BOM BISC.SEQUILHOS ZERO NATA PC.C/200G",
+    "categoryId": "alimentos",
+    "brand": "Bom Bisc",
+    "status": "inquiry",
+    "sku": "291",
+    "tags": [
+      "Biscoitos, torradas e similares"
+    ]
+  },
+  {
+    "id": "292",
+    "name": "CASARAO FUSILLI PREMIUM PC.C/500G",
+    "categoryId": "alimentos",
+    "brand": "Casarao",
+    "status": "inquiry",
+    "sku": "292",
+    "tags": [
+      "Pães, bolos e massas"
+    ]
+  },
+  {
+    "id": "293",
+    "name": "CASARAO PENNE PREMIUM PC.C/500G",
+    "categoryId": "alimentos",
+    "brand": "Casarao",
+    "status": "inquiry",
+    "sku": "293",
+    "tags": [
+      "Pães, bolos e massas"
+    ]
+  },
+  {
+    "id": "294",
+    "name": "CANJICA DE MILHO ZERO OKOSHI PC.C/40G",
+    "categoryId": "alimentos",
+    "brand": "Okoshi",
+    "status": "inquiry",
+    "sku": "294",
+    "tags": [
+      "Snacks e salgados"
+    ]
+  },
+  {
+    "id": "295",
+    "name": "VITAO COOKIES ZERO CHOC. C/GOTAS PC.C/60G",
+    "categoryId": "alimentos",
+    "brand": "Vitão",
+    "status": "inquiry",
+    "sku": "295",
+    "tags": [
+      "Biscoitos, torradas e similares"
+    ]
+  },
+  {
+    "id": "296",
+    "name": "AMEIXA SEM CAROCO A GRANEL",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "296",
+    "tags": [
+      "Castanhas e frutas secas",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "297",
+    "name": "FARINHA DE BANANA VERDE A GRANEL",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "297",
+    "tags": [
+      "Grãos, sementes e farinhas",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "298",
+    "name": "SEMENTE DE GIRASSOL A GRANEL",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "298",
+    "tags": [
+      "Grãos, sementes e farinhas",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "299",
+    "name": "FLOCOS DE MILHO ORGANICO 500G MANO VELHO",
+    "categoryId": "alimentos",
+    "brand": "Mano Velho",
+    "status": "inquiry",
+    "sku": "299",
+    "tags": [
+      "Grãos, sementes e farinhas"
+    ]
+  },
+  {
+    "id": "300",
+    "name": "BISCOITO DOCE BANANA CANELA 100G",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "300",
+    "tags": [
+      "Biscoitos, torradas e similares"
+    ]
+  },
+  {
+    "id": "301",
+    "name": "BISCOITO DOCE MARACUJA SG 100G",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "301",
+    "tags": [
+      "Biscoitos, torradas e similares"
+    ]
+  },
+  {
+    "id": "302",
+    "name": "BEBIDA DE AVEIA SEM GLUTEN 1L",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "302",
+    "tags": [
+      "Bebidas"
+    ]
+  },
+  {
+    "id": "303",
+    "name": "AGUA PERF. CASZULO 500ML BAMBU ORIENTAL",
+    "categoryId": "cuidados",
+    "brand": "Caszulo",
+    "status": "inquiry",
+    "sku": "303",
+    "tags": [
+      "Aromatização e casa"
+    ]
+  },
+  {
+    "id": "304",
+    "name": "AGUA PERF. VIA AROMA 500ML CLASSICA BAMBOO",
+    "categoryId": "cuidados",
+    "brand": "Via Aroma",
+    "status": "inquiry",
+    "sku": "304",
+    "tags": [
+      "Aromatização e casa"
+    ]
+  },
+  {
+    "id": "305",
+    "name": "AGUA PERF. VIA AROMA 500ML CLASSICA FLOR DE CEREJEIRA",
+    "categoryId": "cuidados",
+    "brand": "Via Aroma",
+    "status": "inquiry",
+    "sku": "305",
+    "tags": [
+      "Aromatização e casa"
+    ]
+  },
+  {
+    "id": "306",
+    "name": "AROMAT. KIT PRESENTE STANDARD BAMBOO/LAVANDA",
+    "categoryId": "cuidados",
+    "status": "inquiry",
+    "sku": "306",
+    "tags": [
+      "Aromatização e casa"
+    ]
+  },
+  {
+    "id": "307",
+    "name": "AROMAT. VIA AROMA ORIGINAL",
+    "categoryId": "cuidados",
+    "brand": "Via Aroma",
+    "status": "inquiry",
+    "sku": "307",
+    "tags": [
+      "Aromatização e casa"
+    ]
+  },
+  {
+    "id": "308",
+    "name": "DIFUSOR ELET. ULTRASSONICO 150ML ULTRA150 MADEIRA",
+    "categoryId": "cuidados",
+    "status": "inquiry",
+    "sku": "308",
+    "tags": [
+      "Aromatização e casa"
+    ]
+  },
+  {
+    "id": "309",
+    "name": "ESSENCIA VIA AROMA 10ML CLASSICA BABY",
+    "categoryId": "cuidados",
+    "brand": "Via Aroma",
+    "status": "inquiry",
+    "sku": "309",
+    "tags": [
+      "Aromatização e casa"
+    ]
+  },
+  {
+    "id": "310",
+    "name": "ESSENCIA VIA AROMA 10ML CLASSICA CAPIM LIMAO",
+    "categoryId": "cuidados",
+    "brand": "Via Aroma",
+    "status": "inquiry",
+    "sku": "310",
+    "tags": [
+      "Aromatização e casa"
+    ]
+  },
+  {
+    "id": "311",
+    "name": "ESSENCIA VIA AROMA 10ML CLASSICA FLOR DE CEREJEIRA",
+    "categoryId": "cuidados",
+    "brand": "Via Aroma",
+    "status": "inquiry",
+    "sku": "311",
+    "tags": [
+      "Aromatização e casa"
+    ]
+  },
+  {
+    "id": "312",
+    "name": "LIMPADOR PERFUMADO 120ML CEREJA TROPICAL",
+    "categoryId": "cuidados",
+    "status": "inquiry",
+    "sku": "312",
+    "tags": [
+      "Aromatização e casa"
+    ]
+  },
+  {
+    "id": "313",
+    "name": "BISC. LIGHT CHOCOLATE DA FAZENDA PC.C/100G",
+    "categoryId": "alimentos",
+    "brand": "Da Fazenda",
+    "status": "inquiry",
+    "sku": "313",
+    "tags": [
+      "Biscoitos, torradas e similares"
+    ]
+  },
+  {
+    "id": "314",
+    "name": "COOKIES ZERO BAUNILHA DA FAZENDA PC.C/100G",
+    "categoryId": "alimentos",
+    "brand": "Da Fazenda",
+    "status": "inquiry",
+    "sku": "314",
+    "tags": [
+      "Biscoitos, torradas e similares"
+    ]
+  },
+  {
+    "id": "315",
+    "name": "COOKIES ZERO CHOCOLATE DA FAZENDA PC.C/100G",
+    "categoryId": "alimentos",
+    "brand": "Da Fazenda",
+    "status": "inquiry",
+    "sku": "315",
+    "tags": [
+      "Biscoitos, torradas e similares"
+    ]
+  },
+  {
+    "id": "316",
+    "name": "ACHOC. LOWCUCAR NEW CHOCO DARK PT.C/210G",
+    "categoryId": "alimentos",
+    "brand": "Lowcucar",
+    "status": "inquiry",
+    "sku": "316",
+    "tags": [
+      "Mercearia e ingredientes"
+    ]
+  },
+  {
+    "id": "317",
+    "name": "SENSAH COOKIES ZERO DP DP.C/16X30G",
+    "categoryId": "alimentos",
+    "brand": "Sensah",
+    "status": "inquiry",
+    "sku": "317",
+    "tags": [
+      "Biscoitos, torradas e similares"
+    ]
+  },
+  {
+    "id": "318",
+    "name": "CASARAO FUSILLI PRETO CASARAO PC.C/200G",
+    "categoryId": "alimentos",
+    "brand": "Casarao",
+    "status": "inquiry",
+    "sku": "318",
+    "tags": [
+      "Pães, bolos e massas"
+    ]
+  },
+  {
+    "id": "319",
+    "name": "CASARAO PENNE PRETO CASARAO PC.C/200G",
+    "categoryId": "alimentos",
+    "brand": "Casarao",
+    "status": "inquiry",
+    "sku": "319",
+    "tags": [
+      "Pães, bolos e massas"
+    ]
+  },
+  {
+    "id": "320",
+    "name": "YAI CHA T.MONICA FR. VERMELHAS CX.C/200ML",
+    "categoryId": "alimentos",
+    "brand": "Yai",
+    "status": "inquiry",
+    "sku": "320",
+    "tags": [
+      "Bebidas"
+    ]
+  },
+  {
+    "id": "321",
+    "name": "YAI CHA T.MONICA MELANCIA CX.C/200ML",
+    "categoryId": "alimentos",
+    "brand": "Yai",
+    "status": "inquiry",
+    "sku": "321",
+    "tags": [
+      "Bebidas"
+    ]
+  },
+  {
+    "id": "322",
+    "name": "YAI CHA T.MONICA UVA CX.C/200ML",
+    "categoryId": "alimentos",
+    "brand": "Yai",
+    "status": "inquiry",
+    "sku": "322",
+    "tags": [
+      "Bebidas"
+    ]
+  },
+  {
+    "id": "323",
+    "name": "LIANE RECHEADO NAPOLITANO PC.C/115G",
+    "categoryId": "alimentos",
+    "brand": "Liane",
+    "status": "inquiry",
+    "sku": "323",
+    "tags": [
+      "Biscoitos, torradas e similares"
+    ]
+  },
+  {
+    "id": "324",
+    "name": "NATURATTA BISC.ARROZ INT. ZERO CHOC. AMARGO PC.C/60G",
+    "categoryId": "alimentos",
+    "brand": "Naturatta",
+    "status": "inquiry",
+    "sku": "324",
+    "tags": [
+      "Biscoitos, torradas e similares"
+    ]
+  },
+  {
+    "id": "325",
+    "name": "VITAO DISNEY COOKIES BAUNILHA PC.C/60G",
+    "categoryId": "alimentos",
+    "brand": "Vitão",
+    "status": "inquiry",
+    "sku": "325",
+    "tags": [
+      "Biscoitos, torradas e similares"
+    ]
+  },
+  {
+    "id": "326",
+    "name": "VITAO DISNEY COOKIES CHOCOLATE PC.C/60G",
+    "categoryId": "alimentos",
+    "brand": "Vitão",
+    "status": "inquiry",
+    "sku": "326",
+    "tags": [
+      "Biscoitos, torradas e similares"
+    ]
+  },
+  {
+    "id": "327",
+    "name": "VITAO DISNEY COOKIES MORANGO PC.C/60G",
+    "categoryId": "alimentos",
+    "brand": "Vitão",
+    "status": "inquiry",
+    "sku": "327",
+    "tags": [
+      "Biscoitos, torradas e similares"
+    ]
+  },
+  {
+    "id": "328",
+    "name": "VITAO DISNEY ROSQUINHA CHOCOLATE PC.C/60G",
+    "categoryId": "alimentos",
+    "brand": "Vitão",
+    "status": "inquiry",
+    "sku": "328",
+    "tags": [
+      "Biscoitos, torradas e similares"
+    ]
+  },
+  {
+    "id": "329",
+    "name": "VITAO DISNEY ROSQUINHA LEITE PC.C/60G",
+    "categoryId": "alimentos",
+    "brand": "Vitão",
+    "status": "inquiry",
+    "sku": "329",
+    "tags": [
+      "Biscoitos, torradas e similares"
+    ]
+  },
+  {
+    "id": "330",
+    "name": "VITAO DISNEY SNACKS CHEDDAR PC.C/30G",
+    "categoryId": "alimentos",
+    "brand": "Vitão",
+    "status": "inquiry",
+    "sku": "330",
+    "tags": [
+      "Snacks e salgados"
+    ]
+  },
+  {
+    "id": "331",
+    "name": "VITAO DISNEY SNACKS PIZZA PC.C/30G",
+    "categoryId": "alimentos",
+    "brand": "Vitão",
+    "status": "inquiry",
+    "sku": "331",
+    "tags": [
+      "Snacks e salgados"
+    ]
+  },
+  {
+    "id": "332",
+    "name": "VITAO ROSQUINHA S/GLUTEN CHOCOLATE PC.C/110G",
+    "categoryId": "alimentos",
+    "brand": "Vitão",
+    "status": "inquiry",
+    "sku": "332",
+    "tags": [
+      "Biscoitos, torradas e similares"
+    ]
+  },
+  {
+    "id": "333",
+    "name": "VITAO ROSQUINHA S/GLUTEN LEITE PC.C/110G",
+    "categoryId": "alimentos",
+    "brand": "Vitão",
+    "status": "inquiry",
+    "sku": "333",
+    "tags": [
+      "Biscoitos, torradas e similares"
+    ]
+  },
+  {
+    "id": "334",
+    "name": "SUPERCOFFEE 3.0 LINGUA DE GATO DP DP.C/14X10G",
+    "categoryId": "suplementos",
+    "brand": "Supercoffee",
+    "status": "inquiry",
+    "sku": "334",
+    "tags": [
+      "Nutrição esportiva e energéticos"
+    ]
+  },
+  {
+    "id": "335",
+    "name": "PINATI SWEET COCADINHA QUEIMADA DP.C/24X14G",
+    "categoryId": "alimentos",
+    "brand": "Pinati",
+    "status": "inquiry",
+    "sku": "335",
+    "tags": [
+      "Doces e barras"
+    ]
+  },
+  {
+    "id": "336",
+    "name": "BANANA PASSA 100G PC.C/100G",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "336",
+    "tags": [
+      "Castanhas e frutas secas"
+    ]
+  },
+  {
+    "id": "337",
+    "name": "BOLO DE CENOURA ZERO AC/GLUT. 290G",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "337",
+    "tags": [
+      "Pães, bolos e massas"
+    ]
+  },
+  {
+    "id": "338",
+    "name": "GRANOLA SEM GLUTEN 180G",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "338",
+    "tags": [
+      "Grãos, sementes e farinhas"
+    ]
+  },
+  {
+    "id": "339",
+    "name": "SALGADINHO BELIVE REQUEIJAO 25G",
+    "categoryId": "alimentos",
+    "brand": "Belive",
+    "status": "inquiry",
+    "sku": "339",
+    "tags": [
+      "Snacks e salgados"
+    ]
+  },
+  {
+    "id": "340",
+    "name": "SALGADINHO BELIVE PRESUNTO 25G",
+    "categoryId": "alimentos",
+    "brand": "Belive",
+    "status": "inquiry",
+    "sku": "340",
+    "tags": [
+      "Snacks e salgados"
+    ]
+  },
+  {
+    "id": "341",
+    "name": "SALGADINHO BELIVE QUEIJO 25G",
+    "categoryId": "alimentos",
+    "brand": "Belive",
+    "status": "inquiry",
+    "sku": "341",
+    "tags": [
+      "Snacks e salgados"
+    ]
+  },
+  {
+    "id": "342",
+    "name": "SALGADINHO BELIVE QUEIJO NACHO 25G",
+    "categoryId": "alimentos",
+    "brand": "Belive",
+    "status": "inquiry",
+    "sku": "342",
+    "tags": [
+      "Snacks e salgados"
+    ]
+  },
+  {
+    "id": "343",
+    "name": "CHIPS MANDIOCA LEMON PEPPER BELIVE 50G",
+    "categoryId": "alimentos",
+    "brand": "Belive",
+    "status": "inquiry",
+    "sku": "343",
+    "tags": [
+      "Snacks e salgados"
+    ]
+  },
+  {
+    "id": "344",
+    "name": "INTEGRAL - MIX GRAOS 400G",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "344",
+    "tags": [
+      "Pães, bolos e massas"
+    ]
+  },
+  {
+    "id": "345",
+    "name": "100% INTEGRAL TRADICIONAL 400G",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "345",
+    "tags": [
+      "Pães, bolos e massas"
+    ]
+  },
+  {
+    "id": "346",
+    "name": "INTEGRAL - BANANA E CANELA 400G",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "346",
+    "tags": [
+      "Pães, bolos e massas"
+    ]
+  },
+  {
+    "id": "347",
+    "name": "INTEGRAL - COCO 400G",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "347",
+    "tags": [
+      "Pães, bolos e massas"
+    ]
+  },
+  {
+    "id": "348",
+    "name": "OLEO ESSENCIAL LAVANDA FRANCESA 10ML",
+    "categoryId": "cuidados",
+    "status": "inquiry",
+    "sku": "348",
+    "tags": [
+      "Óleos, cosméticos e cuidado pessoal"
+    ]
+  },
+  {
+    "id": "349",
+    "name": "OLEO ESSENCIAL TEA TREE MELALEUCA 10ML",
+    "categoryId": "cuidados",
+    "status": "inquiry",
+    "sku": "349",
+    "tags": [
+      "Óleos, cosméticos e cuidado pessoal"
+    ]
+  },
+  {
+    "id": "350",
+    "name": "OLEO ESSENCIAL LARANJA DOCE 10ML",
+    "categoryId": "cuidados",
+    "status": "inquiry",
+    "sku": "350",
+    "tags": [
+      "Óleos, cosméticos e cuidado pessoal"
+    ]
+  },
+  {
+    "id": "351",
+    "name": "OLEO ESSENCIAL CAMOMILA ALEMA 5ML",
+    "categoryId": "cuidados",
+    "status": "inquiry",
+    "sku": "351",
+    "tags": [
+      "Óleos, cosméticos e cuidado pessoal"
+    ]
+  },
+  {
+    "id": "352",
+    "name": "HIDROLATO DE CAMOMILA ALEMA 120ML",
+    "categoryId": "cuidados",
+    "status": "inquiry",
+    "sku": "352",
+    "tags": [
+      "Óleos, cosméticos e cuidado pessoal"
+    ]
+  },
+  {
+    "id": "353",
+    "name": "HIDROLATO DE TEA TREE MELALEUCA 120ML",
+    "categoryId": "cuidados",
+    "status": "inquiry",
+    "sku": "353",
+    "tags": [
+      "Óleos, cosméticos e cuidado pessoal"
+    ]
+  },
+  {
+    "id": "354",
+    "name": "LOCAO BIFASICA GOTAS DE CONFORTO - CITRONELA E LAVANDA 100ML",
+    "categoryId": "cuidados",
+    "status": "inquiry",
+    "sku": "354",
+    "tags": [
+      "Óleos, cosméticos e cuidado pessoal"
+    ]
+  },
+  {
+    "id": "355",
+    "name": "LOCAO BIFASICA GOTAS DE CONFORTO - CITRONELA E LAVANDA REFIL 100ML",
+    "categoryId": "cuidados",
+    "status": "inquiry",
+    "sku": "355",
+    "tags": [
+      "Óleos, cosméticos e cuidado pessoal"
+    ]
+  },
+  {
+    "id": "356",
+    "name": "POMADA GOTAS DE DELICADEZA - CAMOMILA E COCO 30G",
+    "categoryId": "cuidados",
+    "status": "inquiry",
+    "sku": "356",
+    "tags": [
+      "Óleos, cosméticos e cuidado pessoal"
+    ]
+  },
+  {
+    "id": "357",
+    "name": "POMADA GOTAS DE CUIDADO - LAVANDA E TEA TREE 30G",
+    "categoryId": "cuidados",
+    "status": "inquiry",
+    "sku": "357",
+    "tags": [
+      "Óleos, cosméticos e cuidado pessoal"
+    ]
+  },
+  {
+    "id": "358",
+    "name": "POMADA GOTAS DE CONFORTO - LARANJA, LIMAO E COPAIBA 30G",
+    "categoryId": "cuidados",
+    "status": "inquiry",
+    "sku": "358",
+    "tags": [
+      "Óleos, cosméticos e cuidado pessoal"
+    ]
+  },
+  {
+    "id": "359",
+    "name": "POMADA GOTAS DE PROTECAO - EUCALIPTO E MANDARINA 30G",
+    "categoryId": "cuidados",
+    "status": "inquiry",
+    "sku": "359",
+    "tags": [
+      "Óleos, cosméticos e cuidado pessoal"
+    ]
+  },
+  {
+    "id": "360",
+    "name": "TONICO GOTAS DE DELICADEZA - CAMOMILA E COCO 10ML",
+    "categoryId": "cuidados",
+    "status": "inquiry",
+    "sku": "360",
+    "tags": [
+      "Óleos, cosméticos e cuidado pessoal"
+    ]
+  },
+  {
+    "id": "361",
+    "name": "OLEO CORPORAL GOTAS DE SUAVIDADE - SEMENTE DE UVA E MARACUJA 60ML",
+    "categoryId": "cuidados",
+    "status": "inquiry",
+    "sku": "361",
+    "tags": [
+      "Óleos, cosméticos e cuidado pessoal"
+    ]
+  },
+  {
+    "id": "362",
+    "name": "BOLSA DE SEMENTES - JOANINHA",
+    "categoryId": "outros",
+    "status": "inquiry",
+    "sku": "362",
+    "tags": [
+      "Acessórios de bem-estar"
+    ]
+  },
+  {
+    "id": "363",
+    "name": "BOLSA DE SEMENTES - CORACOES",
+    "categoryId": "outros",
+    "status": "inquiry",
+    "sku": "363",
+    "tags": [
+      "Acessórios de bem-estar"
+    ]
+  },
+  {
+    "id": "364",
+    "name": "BOLSA DE SEMENTES - FLORESTA",
+    "categoryId": "outros",
+    "status": "inquiry",
+    "sku": "364",
+    "tags": [
+      "Acessórios de bem-estar"
+    ]
+  },
+  {
+    "id": "365",
+    "name": "AMEIXA SEM CAROCO 110/132 10KG (PRUNAR)",
+    "categoryId": "alimentos",
+    "brand": "Prunar",
+    "status": "inquiry",
+    "sku": "365",
+    "tags": [
+      "Castanhas e frutas secas",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "366",
+    "name": "CHIPS DE MORANGO 1,5KG",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "366",
+    "tags": [
+      "Castanhas e frutas secas",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "367",
+    "name": "FARINHA DE MACA PREMIUM PURA 5KG (PERUANA)",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "367",
+    "tags": [
+      "Grãos, sementes e farinhas",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "368",
+    "name": "ALECRIM EM FLOCOS 2KG (VIDA EM GRAOS)",
+    "categoryId": "alimentos",
+    "brand": "Vida em Grãos",
+    "status": "inquiry",
+    "sku": "368",
+    "tags": [
+      "Temperos e especiarias",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "369",
+    "name": "AMACIANTE DE CARNE S/ GLUTAMATO 2KG (VIDA EM GRAOS)",
+    "categoryId": "alimentos",
+    "brand": "Vida em Grãos",
+    "status": "inquiry",
+    "sku": "369",
+    "tags": [
+      "Temperos e especiarias",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "370",
+    "name": "ARRUDA FOLHA 5KG",
+    "categoryId": "chas",
+    "status": "inquiry",
+    "sku": "370",
+    "tags": [
+      "Ervas e infusões",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "371",
+    "name": "BANCHA 1KG (VIDA EM GRAOS)",
+    "categoryId": "chas",
+    "brand": "Vida em Grãos",
+    "status": "inquiry",
+    "sku": "371",
+    "tags": [
+      "Ervas e infusões",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "372",
+    "name": "BICARBONATO DE SODIO 5KG",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "372",
+    "tags": [
+      "Grãos, sementes e farinhas",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "373",
+    "name": "BLUEBERRY 5,67KG (VIDA EM GRAOS)",
+    "categoryId": "alimentos",
+    "brand": "Vida em Grãos",
+    "status": "inquiry",
+    "sku": "373",
+    "tags": [
+      "Castanhas e frutas secas",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "374",
+    "name": "CANELA EM PO 100% PURA VIETNA 5KG",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "374",
+    "tags": [
+      "Temperos e especiarias",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "375",
+    "name": "CHEIRO VERDE",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "375",
+    "tags": [
+      "Temperos e especiarias",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "376",
+    "name": "COCO EM FLOCOS SEM ACUCAR 2KG (VIDA EM GRAOS)",
+    "categoryId": "alimentos",
+    "brand": "Vida em Grãos",
+    "status": "inquiry",
+    "sku": "376",
+    "tags": [
+      "Castanhas e frutas secas",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "377",
+    "name": "COLORAU COLORIFICO S/ GLUTAMATO 2KG (VIDA EM GRAOS)",
+    "categoryId": "alimentos",
+    "brand": "Vida em Grãos",
+    "status": "inquiry",
+    "sku": "377",
+    "tags": [
+      "Temperos e especiarias",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "378",
+    "name": "COMINHO EM GRAOS 99% 2KG (VIDA EM GRAOS)",
+    "categoryId": "alimentos",
+    "brand": "Vida em Grãos",
+    "status": "inquiry",
+    "sku": "378",
+    "tags": [
+      "Temperos e especiarias",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "379",
+    "name": "ENDRO 5KG (VIDA EM GRAOS)",
+    "categoryId": "alimentos",
+    "brand": "Vida em Grãos",
+    "status": "inquiry",
+    "sku": "379",
+    "tags": [
+      "Temperos e especiarias",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "380",
+    "name": "ERVA DOCE 1KG",
+    "categoryId": "chas",
+    "status": "inquiry",
+    "sku": "380",
+    "tags": [
+      "Ervas e infusões",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "381",
+    "name": "ERVA SAO JOAO EM FOLHAS 5KG",
+    "categoryId": "chas",
+    "status": "inquiry",
+    "sku": "381",
+    "tags": [
+      "Ervas e infusões",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "382",
+    "name": "FARELO DE AVEIA 10KG (DUBAI)",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "382",
+    "tags": [
+      "Grãos, sementes e farinhas",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "383",
+    "name": "FARINHA DE BERINJELA 5KG",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "383",
+    "tags": [
+      "Grãos, sementes e farinhas",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "384",
+    "name": "FARINHA DE BETERRABA 10KG (DESIDRATADA)",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "384",
+    "tags": [
+      "Grãos, sementes e farinhas",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "385",
+    "name": "FARINHA DE LINHACA DOURADA 5KG (CRUA)",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "385",
+    "tags": [
+      "Grãos, sementes e farinhas",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "386",
+    "name": "FARINHA DE MACA 2KG (FIBRA)",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "386",
+    "tags": [
+      "Grãos, sementes e farinhas",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "387",
+    "name": "FARINHA DE SOJA KINAKO INTEGRAL TORRADA 5KG (VIDA EM GRAOS)",
+    "categoryId": "alimentos",
+    "brand": "Vida em Grãos",
+    "status": "inquiry",
+    "sku": "387",
+    "tags": [
+      "Grãos, sementes e farinhas",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "388",
+    "name": "FENO GREGO EM GRAOS 2KG (VIDA EM GRAOS)",
+    "categoryId": "alimentos",
+    "brand": "Vida em Grãos",
+    "status": "inquiry",
+    "sku": "388",
+    "tags": [
+      "Grãos, sementes e farinhas",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "389",
+    "name": "FOLHA DE AMORA 5KG",
+    "categoryId": "chas",
+    "status": "inquiry",
+    "sku": "389",
+    "tags": [
+      "Ervas e infusões",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "390",
+    "name": "FUNCHO 5KG (VIDA EM GRAOS)",
+    "categoryId": "chas",
+    "brand": "Vida em Grãos",
+    "status": "inquiry",
+    "sku": "390",
+    "tags": [
+      "Ervas e infusões",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "391",
+    "name": "GENGIBRE EM PO 5KG (VIDA EM GRAOS)",
+    "categoryId": "alimentos",
+    "brand": "Vida em Grãos",
+    "status": "inquiry",
+    "sku": "391",
+    "tags": [
+      "Temperos e especiarias",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "392",
+    "name": "GUACO EM FOLHAS 1KG (VIDA EM GRAOS)",
+    "categoryId": "chas",
+    "brand": "Vida em Grãos",
+    "status": "inquiry",
+    "sku": "392",
+    "tags": [
+      "Ervas e infusões",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "393",
+    "name": "GUARANA EM PO PURO 10KG",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "393",
+    "tags": [
+      "Grãos, sementes e farinhas",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "394",
+    "name": "LEVEDO DE CERVEJA EM PO 2KG",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "394",
+    "tags": [
+      "Grãos, sementes e farinhas",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "395",
+    "name": "MANJERICAO 3KG (VIDA EM GRAOS)",
+    "categoryId": "alimentos",
+    "brand": "Vida em Grãos",
+    "status": "inquiry",
+    "sku": "395",
+    "tags": [
+      "Temperos e especiarias",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "396",
+    "name": "MANJERONA PREMIUM 2KG",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "396",
+    "tags": [
+      "Temperos e especiarias",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "397",
+    "name": "MARACUJA FOLHA 5KG",
+    "categoryId": "chas",
+    "status": "inquiry",
+    "sku": "397",
+    "tags": [
+      "Ervas e infusões",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "398",
+    "name": "MARAPUAMA RASURADA 1KG (VIDA EM GRAOS)",
+    "categoryId": "chas",
+    "brand": "Vida em Grãos",
+    "status": "inquiry",
+    "sku": "398",
+    "tags": [
+      "Ervas e infusões",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "399",
+    "name": "MELAO SAO CAETANO 5KG",
+    "categoryId": "chas",
+    "status": "inquiry",
+    "sku": "399",
+    "tags": [
+      "Ervas e infusões",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "400",
+    "name": "MELISSA 1KG",
+    "categoryId": "chas",
+    "status": "inquiry",
+    "sku": "400",
+    "tags": [
+      "Ervas e infusões",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "401",
+    "name": "MOSTARDA EM PO S/ GLUTAMATO 2KG (VIDA EM GRAOS)",
+    "categoryId": "alimentos",
+    "brand": "Vida em Grãos",
+    "status": "inquiry",
+    "sku": "401",
+    "tags": [
+      "Temperos e especiarias",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "402",
+    "name": "NOZ MOSCADA PO 2KG",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "402",
+    "tags": [
+      "Temperos e especiarias",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "403",
+    "name": "OREGANO PERUANO 3KG",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "403",
+    "tags": [
+      "Temperos e especiarias",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "404",
+    "name": "PASSIFLORA 1KG (VIDA EM GRAOS)",
+    "categoryId": "chas",
+    "brand": "Vida em Grãos",
+    "status": "inquiry",
+    "sku": "404",
+    "tags": [
+      "Ervas e infusões",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "405",
+    "name": "PICAO BRANCO 5KG",
+    "categoryId": "chas",
+    "status": "inquiry",
+    "sku": "405",
+    "tags": [
+      "Ervas e infusões",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "406",
+    "name": "PSYLLIUM HUSK 99% 10KG (CASCA)",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "406",
+    "tags": [
+      "Grãos, sementes e farinhas",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "407",
+    "name": "QUINUA EM FLOCOS BRANCA 5KG (VIDA EM GRAOS)",
+    "categoryId": "alimentos",
+    "brand": "Vida em Grãos",
+    "status": "inquiry",
+    "sku": "407",
+    "tags": [
+      "Grãos, sementes e farinhas",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "408",
+    "name": "SAL MARINHO (OUROMAR INTEGRAL) 10X1KG",
+    "categoryId": "alimentos",
+    "brand": "Ouromar",
+    "status": "inquiry",
+    "sku": "408",
+    "tags": [
+      "Mercearia e ingredientes",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "409",
+    "name": "SALSA DESIDRATADA PREMIUM IMPORTADA 3KG (VIDA EM GRAOS)",
+    "categoryId": "alimentos",
+    "brand": "Vida em Grãos",
+    "status": "inquiry",
+    "sku": "409",
+    "tags": [
+      "Temperos e especiarias",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "410",
+    "name": "TANSAGEM 1KG (VIDA EM GRAOS)",
+    "categoryId": "chas",
+    "brand": "Vida em Grãos",
+    "status": "inquiry",
+    "sku": "410",
+    "tags": [
+      "Ervas e infusões",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "411",
+    "name": "TEMPERO BAIANO S/ GLUTAMATO 2KG (VIDA EM GRAOS)",
+    "categoryId": "alimentos",
+    "brand": "Vida em Grãos",
+    "status": "inquiry",
+    "sku": "411",
+    "tags": [
+      "Temperos e especiarias",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "412",
+    "name": "TOMILHO EM FLOCOS 2KG (VIDA EM GRAOS)",
+    "categoryId": "alimentos",
+    "brand": "Vida em Grãos",
+    "status": "inquiry",
+    "sku": "412",
+    "tags": [
+      "Temperos e especiarias",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "413",
+    "name": "UXI AMARELO 1KG",
+    "categoryId": "chas",
+    "status": "inquiry",
+    "sku": "413",
+    "tags": [
+      "Ervas e infusões",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "414",
+    "name": "XAROPE DE GUARANA 12X500ML",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "414",
+    "tags": [
+      "Mercearia e ingredientes",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "415",
+    "name": "XEREM DE CAJU G2T 5.67KG (VIDA EM GRAOS)",
+    "categoryId": "alimentos",
+    "brand": "Vida em Grãos",
+    "status": "inquiry",
+    "sku": "415",
+    "tags": [
+      "Castanhas e frutas secas",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "416",
+    "name": "YPE ROXO RASURADO 1KG",
+    "categoryId": "chas",
+    "status": "inquiry",
+    "sku": "416",
+    "tags": [
+      "Ervas e infusões",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "417",
+    "name": "INTEGRAL - ZERO 400G",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "417",
+    "tags": [
+      "Pães, bolos e massas"
+    ]
+  },
+  {
+    "id": "418",
+    "name": "CURCUMA PURA A GRANEL",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "418",
+    "tags": [
+      "Temperos e especiarias",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "419",
+    "name": "AMENDOIM SEM PELE TORRADO A GRANEL",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "419",
+    "tags": [
+      "Castanhas e frutas secas",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "420",
+    "name": "GRANOLA GOLD A GRANEL",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "420",
+    "tags": [
+      "Grãos, sementes e farinhas",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "421",
+    "name": "SOFT BAR CHOCOLATE BELGA 54G",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "421",
+    "tags": [
+      "Doces e barras"
+    ]
+  },
+  {
+    "id": "422",
+    "name": "BOLD BAR COOKIES BLACK 60G",
+    "categoryId": "alimentos",
+    "brand": "Bold",
+    "status": "inquiry",
+    "sku": "422",
+    "tags": [
+      "Doces e barras"
+    ]
+  },
+  {
+    "id": "423",
+    "name": "BOLD BAR MOUSSE DE MORANGO 60G",
+    "categoryId": "alimentos",
+    "brand": "Bold",
+    "status": "inquiry",
+    "sku": "423",
+    "tags": [
+      "Doces e barras"
+    ]
+  },
+  {
+    "id": "424",
+    "name": "BOLD BAR TRUFA DE CHOCOLATE 60G",
+    "categoryId": "alimentos",
+    "brand": "Bold",
+    "status": "inquiry",
+    "sku": "424",
+    "tags": [
+      "Doces e barras"
+    ]
+  },
+  {
+    "id": "425",
+    "name": "BOLD WAFER CHOCOLATE BRANCO 40G",
+    "categoryId": "alimentos",
+    "brand": "Bold",
+    "status": "inquiry",
+    "sku": "425",
+    "tags": [
+      "Doces e barras"
+    ]
+  },
+  {
+    "id": "426",
+    "name": "CHOC. 70% CACAU 80G GOLDKO",
+    "categoryId": "alimentos",
+    "brand": "Goldko",
+    "status": "inquiry",
+    "sku": "426",
+    "tags": [
+      "Doces e barras"
+    ]
+  },
+  {
+    "id": "427",
+    "name": "CHOCOLATE 70% CACAU 20G GOLDKO",
+    "categoryId": "alimentos",
+    "brand": "Goldko",
+    "status": "inquiry",
+    "sku": "427",
+    "tags": [
+      "Doces e barras"
+    ]
+  },
+  {
+    "id": "428",
+    "name": "MAC ALFREDO 115G HOLYSOUP",
+    "categoryId": "alimentos",
+    "brand": "Holysoup",
+    "status": "inquiry",
+    "sku": "428",
+    "tags": [
+      "Pães, bolos e massas"
+    ]
+  },
+  {
+    "id": "429",
+    "name": "MAC BOLONHESA 115G HOLYFOODS",
+    "categoryId": "alimentos",
+    "brand": "Holyfoods",
+    "status": "inquiry",
+    "sku": "429",
+    "tags": [
+      "Pães, bolos e massas"
+    ]
+  },
+  {
+    "id": "430",
+    "name": "MAC CAIPIRA 115G HOLYFOODS",
+    "categoryId": "alimentos",
+    "brand": "Holyfoods",
+    "status": "inquiry",
+    "sku": "430",
+    "tags": [
+      "Pães, bolos e massas"
+    ]
+  },
+  {
+    "id": "431",
+    "name": "MAC QUEIJO 132G HOLYSOUP",
+    "categoryId": "alimentos",
+    "brand": "Holysoup",
+    "status": "inquiry",
+    "sku": "431",
+    "tags": [
+      "Pães, bolos e massas"
+    ]
+  },
+  {
+    "id": "432",
+    "name": "SUSPIRO TRAD ZERO 14G 30G LA GANEXA",
+    "categoryId": "alimentos",
+    "brand": "La Ganexa",
+    "status": "inquiry",
+    "sku": "432",
+    "tags": [
+      "Doces e barras"
+    ]
+  },
+  {
+    "id": "433",
+    "name": "100% CREATINE 300G NUTRIFY",
+    "categoryId": "suplementos",
+    "brand": "Nutrify",
+    "status": "inquiry",
+    "sku": "433",
+    "tags": [
+      "Proteínas, creatina e nutrição esportiva"
+    ]
+  },
+  {
+    "id": "434",
+    "name": "ME OLEO DE ANDIROBA 30ML",
+    "categoryId": "cuidados",
+    "status": "inquiry",
+    "sku": "434",
+    "tags": [
+      "Óleos, cosméticos e cuidado pessoal"
+    ]
+  },
+  {
+    "id": "435",
+    "name": "ME OLEO DE COPAIBA 30ML",
+    "categoryId": "cuidados",
+    "status": "inquiry",
+    "sku": "435",
+    "tags": [
+      "Óleos, cosméticos e cuidado pessoal"
+    ]
+  },
+  {
+    "id": "436",
+    "name": "ME OLEO DE YLANG YLANG 10ML",
+    "categoryId": "cuidados",
+    "status": "inquiry",
+    "sku": "436",
+    "tags": [
+      "Óleos, cosméticos e cuidado pessoal"
+    ]
+  },
+  {
+    "id": "437",
+    "name": "ME OLEO DE LAVANDA 20ML",
+    "categoryId": "cuidados",
+    "status": "inquiry",
+    "sku": "437",
+    "tags": [
+      "Óleos, cosméticos e cuidado pessoal"
+    ]
+  },
+  {
+    "id": "438",
+    "name": "ME OLEO DE SEMENTE DE ABOBORA 30ML",
+    "categoryId": "cuidados",
+    "status": "inquiry",
+    "sku": "438",
+    "tags": [
+      "Óleos, cosméticos e cuidado pessoal"
+    ]
+  },
+  {
+    "id": "439",
+    "name": "ME OLEO DE MENTA PIPERITA 10ML",
+    "categoryId": "cuidados",
+    "status": "inquiry",
+    "sku": "439",
+    "tags": [
+      "Óleos, cosméticos e cuidado pessoal"
+    ]
+  },
+  {
+    "id": "440",
+    "name": "ME OLEO DE CRAVO 10ML",
+    "categoryId": "cuidados",
+    "status": "inquiry",
+    "sku": "440",
+    "tags": [
+      "Óleos, cosméticos e cuidado pessoal"
+    ]
+  },
+  {
+    "id": "441",
+    "name": "ME OLEO DE HORTELA 20ML",
+    "categoryId": "cuidados",
+    "status": "inquiry",
+    "sku": "441",
+    "tags": [
+      "Óleos, cosméticos e cuidado pessoal"
+    ]
+  },
+  {
+    "id": "442",
+    "name": "FN B - TRIX (VIT. B12 - 0,75MCG) 20ML SABOR MORANGO KIDS",
+    "categoryId": "vitaminas",
+    "status": "inquiry",
+    "sku": "442",
+    "tags": [
+      "Vitaminas e minerais"
+    ]
+  },
+  {
+    "id": "443",
+    "name": "FN OLEO DE CURCUMA + COLAGENO TIPO 2 GOTAS 30ML (SABOR LARANJA)",
+    "categoryId": "suplementos",
+    "status": "inquiry",
+    "sku": "443",
+    "tags": [
+      "Ômegas e óleos em suplemento"
+    ]
+  },
+  {
+    "id": "444",
+    "name": "FN FERRIX (FERRO 5MG/PORCAO) 30ML SABOR MORANGO KIDS",
+    "categoryId": "vitaminas",
+    "status": "inquiry",
+    "sku": "444",
+    "tags": [
+      "Vitaminas e minerais"
+    ]
+  },
+  {
+    "id": "445",
+    "name": "FN METILFOLATO MAXFOL (B9, B6, B12) SABOR FRUTAS 30ML",
+    "categoryId": "vitaminas",
+    "status": "inquiry",
+    "sku": "445",
+    "tags": [
+      "Vitaminas e minerais"
+    ]
+  },
+  {
+    "id": "446",
+    "name": "FN VITAMINA D3 + K2 GOTAS 20ML (SABOR LARANJA)",
+    "categoryId": "vitaminas",
+    "status": "inquiry",
+    "sku": "446",
+    "tags": [
+      "Vitaminas e minerais"
+    ]
+  },
+  {
+    "id": "447",
+    "name": "FN PSYLLIUM 500 MG 90 CAPS",
+    "categoryId": "suplementos",
+    "status": "inquiry",
+    "sku": "447",
+    "tags": [
+      "Fibras e outros suplementos"
+    ]
+  },
+  {
+    "id": "448",
+    "name": "FNB PICOLINATO DE CROMO 250MCG 60 CAPS",
+    "categoryId": "vitaminas",
+    "status": "inquiry",
+    "sku": "448",
+    "tags": [
+      "Vitaminas e minerais"
+    ]
+  },
+  {
+    "id": "449",
+    "name": "COBERTURA P/SORVETE CHOC. OETKER FR.C/190G",
+    "categoryId": "alimentos",
+    "brand": "Oetker",
+    "status": "inquiry",
+    "sku": "449",
+    "tags": [
+      "Mercearia e ingredientes"
+    ]
+  },
+  {
+    "id": "450",
+    "name": "LIANE BISC. CANAPE CHURRASCO PC.C/90G",
+    "categoryId": "alimentos",
+    "brand": "Liane",
+    "imageUrl": "assets/products/450.webp",
+    "status": "inquiry",
+    "sku": "450",
+    "tags": [
+      "Biscoitos, torradas e similares"
+    ]
+  },
+  {
+    "id": "451",
+    "name": "LIANE BISC. CANAPE INTEGRAL PC.C/90G",
+    "categoryId": "alimentos",
+    "brand": "Liane",
+    "status": "inquiry",
+    "sku": "451",
+    "tags": [
+      "Biscoitos, torradas e similares"
+    ]
+  },
+  {
+    "id": "452",
+    "name": "LIANE RECHEADO CHOCOLATE BELGA PC.C/115G",
+    "categoryId": "alimentos",
+    "brand": "Liane",
+    "status": "inquiry",
+    "sku": "452",
+    "tags": [
+      "Biscoitos, torradas e similares"
+    ]
+  },
+  {
+    "id": "453",
+    "name": "LIANE WAFER CHOCOLATE BELGA PC.C/70G",
+    "categoryId": "alimentos",
+    "brand": "Liane",
+    "imageUrl": "assets/products/453.webp",
+    "status": "inquiry",
+    "sku": "453",
+    "tags": [
+      "Biscoitos, torradas e similares"
+    ]
+  },
+  {
+    "id": "454",
+    "name": "LIANE WAFER MORANGO PC.C/70G",
+    "categoryId": "alimentos",
+    "brand": "Liane",
+    "status": "inquiry",
+    "sku": "454",
+    "tags": [
+      "Biscoitos, torradas e similares"
+    ]
+  },
+  {
+    "id": "455",
+    "name": "COCO AMINOS COPRA FR.C/150ML",
+    "categoryId": "alimentos",
+    "brand": "Copra",
+    "status": "inquiry",
+    "sku": "455",
+    "tags": [
+      "Mercearia e ingredientes"
+    ]
+  },
+  {
+    "id": "456",
+    "name": "MANTEIGA DE COCO CREMOSA COPRA PT.C/200G",
+    "categoryId": "alimentos",
+    "brand": "Copra",
+    "status": "inquiry",
+    "sku": "456",
+    "tags": [
+      "Mercearia e ingredientes"
+    ]
+  },
+  {
+    "id": "457",
+    "name": "SESAMO OLEO GERGELIM HOT WOK FR.C/100ML",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "457",
+    "tags": [
+      "Mercearia e ingredientes"
+    ]
+  },
+  {
+    "id": "458",
+    "name": "NOTMAYO ORIGINAL FR.C/350G",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "458",
+    "tags": [
+      "Mercearia e ingredientes"
+    ]
+  },
+  {
+    "id": "459",
+    "name": "NOTMILK ORIGINAL ZERO CX.C/1L",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "459",
+    "tags": [
+      "Bebidas"
+    ]
+  },
+  {
+    "id": "460",
+    "name": "NOTMILKINHO CHOCOLATE CX.C/200ML",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "460",
+    "tags": [
+      "Bebidas"
+    ]
+  },
+  {
+    "id": "461",
+    "name": "BEBIDA DE AMENDOA 1L",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "461",
+    "tags": [
+      "Bebidas"
+    ]
+  },
+  {
+    "id": "462",
+    "name": "JUNGLE ENDURANCE TANGERINA 500ML",
+    "categoryId": "alimentos",
+    "brand": "Jungle",
+    "status": "inquiry",
+    "sku": "462",
+    "tags": [
+      "Bebidas"
+    ]
+  },
+  {
+    "id": "463",
+    "name": "JUNGLE LOWCARB MORANGO E LIMAO 500ML",
+    "categoryId": "alimentos",
+    "brand": "Jungle",
+    "status": "inquiry",
+    "sku": "463",
+    "tags": [
+      "Bebidas"
+    ]
+  },
+  {
+    "id": "464",
+    "name": "JUNGLE LOWCARB ABACAXI E HORTELA 500ML",
+    "categoryId": "alimentos",
+    "brand": "Jungle",
+    "status": "inquiry",
+    "sku": "464",
+    "tags": [
+      "Bebidas"
+    ]
+  },
+  {
+    "id": "465",
+    "name": "LEITE DE COCO EM PO",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "465",
+    "tags": [
+      "Grãos, sementes e farinhas",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "466",
+    "name": "SEMENTE DE GIRASSOL SEM CASCA",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "466",
+    "tags": [
+      "Grãos, sementes e farinhas",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "467",
+    "name": "SEMENTE DE LINHACA DOURADA",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "467",
+    "tags": [
+      "Grãos, sementes e farinhas",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "468",
+    "name": "FARINHA DE UVA",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "468",
+    "tags": [
+      "Grãos, sementes e farinhas",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "469",
+    "name": "TRIBULUS TERRESTRIS",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "469",
+    "tags": [
+      "Ervas e ingredientes",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "470",
+    "name": "SNACK PROTEIN QUEIJO 35G",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "470",
+    "tags": [
+      "Snacks e salgados"
+    ]
+  },
+  {
+    "id": "471",
+    "name": "WAFERS AL CACAO SCHAR S/GL.S/ LAC.125G",
+    "categoryId": "alimentos",
+    "brand": "Schär",
+    "status": "inquiry",
+    "sku": "471",
+    "tags": [
+      "Biscoitos, torradas e similares"
+    ]
+  },
+  {
+    "id": "472",
+    "name": "SNACK PROTEIN BARBECUE 35G",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "472",
+    "tags": [
+      "Snacks e salgados"
+    ]
+  },
+  {
+    "id": "473",
+    "name": "BOLINHO KIDS BRIGADEIRO ZERO AC/LC10X45G",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "473",
+    "tags": [
+      "Pães, bolos e massas"
+    ]
+  },
+  {
+    "id": "474",
+    "name": "CRACKERS SCHAR S/ GLUTEN S/ LACTOSE 210G",
+    "categoryId": "alimentos",
+    "brand": "Schär",
+    "status": "inquiry",
+    "sku": "474",
+    "tags": [
+      "Biscoitos, torradas e similares"
+    ]
+  },
+  {
+    "id": "475",
+    "name": "BISCOITO MARIA SCHAR S/GLUTEN 125G",
+    "categoryId": "alimentos",
+    "brand": "Schär",
+    "status": "inquiry",
+    "sku": "475",
+    "tags": [
+      "Biscoitos, torradas e similares"
+    ]
+  },
+  {
+    "id": "476",
+    "name": "PAOZINHO DE CENOURA S/ GLUTEN 200G",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "476",
+    "tags": [
+      "Pães, bolos e massas"
+    ]
+  },
+  {
+    "id": "477",
+    "name": "SNACK PROTEIN CEBOLA & SALSA 35G",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "477",
+    "tags": [
+      "Snacks e salgados"
+    ]
+  },
+  {
+    "id": "478",
+    "name": "PAO FRANCES SCHAR S/ GLUTEN S/ LACT.100G",
+    "categoryId": "alimentos",
+    "brand": "Schär",
+    "status": "inquiry",
+    "sku": "478",
+    "tags": [
+      "Pães, bolos e massas"
+    ]
+  },
+  {
+    "id": "479",
+    "name": "BOLINHO DOCE LT SPEC.S/AC/LAC/GLU.10X45G",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "479",
+    "tags": [
+      "Pães, bolos e massas"
+    ]
+  },
+  {
+    "id": "480",
+    "name": "CHOCOLATE OS SCHAR S/ GLUTEN 165G",
+    "categoryId": "alimentos",
+    "brand": "Schär",
+    "status": "inquiry",
+    "sku": "480",
+    "tags": [
+      "Doces e barras"
+    ]
+  },
+  {
+    "id": "481",
+    "name": "SNACK PROTEIN PRESUNTO 35G",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "481",
+    "tags": [
+      "Snacks e salgados"
+    ]
+  },
+  {
+    "id": "482",
+    "name": "CHIPS BATATA DOCE BARBECUE BELIVE 50G",
+    "categoryId": "alimentos",
+    "brand": "Belive",
+    "status": "inquiry",
+    "sku": "482",
+    "tags": [
+      "Snacks e salgados"
+    ]
+  },
+  {
+    "id": "483",
+    "name": "BRIOCHE DE COCO S/ GLUTEN 200G",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "483",
+    "tags": [
+      "Pães, bolos e massas"
+    ]
+  },
+  {
+    "id": "484",
+    "name": "CHIPS BATATA SWEET CHILLI BELIVE 50G",
+    "categoryId": "alimentos",
+    "brand": "Belive",
+    "status": "inquiry",
+    "sku": "484",
+    "tags": [
+      "Snacks e salgados"
+    ]
+  },
+  {
+    "id": "485",
+    "name": "PAO DE FORMA BATATA BELIVE S/GLUTEN 400G",
+    "categoryId": "alimentos",
+    "brand": "Belive",
+    "status": "inquiry",
+    "sku": "485",
+    "tags": [
+      "Pães, bolos e massas"
+    ]
+  },
+  {
+    "id": "486",
+    "name": "BOLD WHEY MILKSHAKE DE BAUNILHA 450G",
+    "categoryId": "suplementos",
+    "brand": "Bold",
+    "status": "inquiry",
+    "sku": "486",
+    "tags": [
+      "Proteínas, creatina e nutrição esportiva"
+    ]
+  },
+  {
+    "id": "487",
+    "name": "SUSPIRO MARACUJA ZERO 14G 30G LA GANEXA",
+    "categoryId": "alimentos",
+    "brand": "La Ganexa",
+    "status": "inquiry",
+    "sku": "487",
+    "tags": [
+      "Doces e barras"
+    ]
+  },
+  {
+    "id": "488",
+    "name": "MELATONINA GOTAS 20ML VITAFOR",
+    "categoryId": "suplementos",
+    "brand": "Vitafor",
+    "status": "inquiry",
+    "sku": "488",
+    "tags": [
+      "Outros suplementos"
+    ]
+  },
+  {
+    "id": "489",
+    "name": "ENERGY KICK CAFFEINE LIMAO 1KG",
+    "categoryId": "suplementos",
+    "status": "inquiry",
+    "sku": "489",
+    "tags": [
+      "Nutrição esportiva e energéticos"
+    ]
+  },
+  {
+    "id": "490",
+    "name": "PASTA CASTANHA DE CAJU CHOCO BELGA 300G",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "490",
+    "tags": [
+      "Mercearia e ingredientes"
+    ]
+  },
+  {
+    "id": "491",
+    "name": "CHOCOKI 300G ESSENTIAL",
+    "categoryId": "suplementos",
+    "brand": "Essential",
+    "status": "inquiry",
+    "sku": "491",
+    "tags": [
+      "Proteínas, creatina e nutrição esportiva"
+    ]
+  },
+  {
+    "id": "492",
+    "name": "SUPER OMEGA 3 TG LIQUID 150ML/20DS MIX DE FRUTAS ESSENTIAL",
+    "categoryId": "suplementos",
+    "brand": "Essential",
+    "status": "inquiry",
+    "sku": "492",
+    "tags": [
+      "Ômegas e óleos em suplemento"
+    ]
+  },
+  {
+    "id": "493",
+    "name": "BOMBOM MARSHMALLOW 70% 11,5G GOLDKO",
+    "categoryId": "alimentos",
+    "brand": "Goldko",
+    "status": "inquiry",
+    "sku": "493",
+    "tags": [
+      "Doces e barras"
+    ]
+  },
+  {
+    "id": "494",
+    "name": "POTE CREME DE AVELA 250G",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "494",
+    "tags": [
+      "Mercearia e ingredientes"
+    ]
+  },
+  {
+    "id": "495",
+    "name": "BISC. DE ARROZ ORIGINAL S/GLUTEN 90G JASMINE",
+    "categoryId": "alimentos",
+    "brand": "Jasmine",
+    "status": "inquiry",
+    "sku": "495",
+    "tags": [
+      "Biscoitos, torradas e similares"
+    ]
+  },
+  {
+    "id": "496",
+    "name": "SEM GLUTEN WRAP CHIA E LINHACA 240G",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "496",
+    "tags": [
+      "Pães, bolos e massas"
+    ]
+  },
+  {
+    "id": "497",
+    "name": "BARRA DE NUTS PRE TREINO 40G LOVE NUTS",
+    "categoryId": "alimentos",
+    "brand": "Love Nuts",
+    "status": "inquiry",
+    "sku": "497",
+    "tags": [
+      "Doces e barras"
+    ]
+  },
+  {
+    "id": "498",
+    "name": "MIX DA DISPOSICAO 40G LOVE NUTS",
+    "categoryId": "alimentos",
+    "brand": "Love Nuts",
+    "status": "inquiry",
+    "sku": "498",
+    "tags": [
+      "Castanhas e frutas secas"
+    ]
+  },
+  {
+    "id": "499",
+    "name": "MIX DO SONO 40G LOVE NUTS",
+    "categoryId": "alimentos",
+    "brand": "Love Nuts",
+    "status": "inquiry",
+    "sku": "499",
+    "tags": [
+      "Castanhas e frutas secas"
+    ]
+  },
+  {
+    "id": "500",
+    "name": "PIPOCA ART MANTEIGA 40G MAIS PURA",
+    "categoryId": "alimentos",
+    "brand": "Mais Pura",
+    "status": "inquiry",
+    "sku": "500",
+    "tags": [
+      "Snacks e salgados"
+    ]
+  },
+  {
+    "id": "501",
+    "name": "BARRA DE FRUTAS BANANA E ACAI 30G NATIKOS",
+    "categoryId": "alimentos",
+    "brand": "Natikos",
+    "status": "inquiry",
+    "sku": "501",
+    "tags": [
+      "Doces e barras"
+    ]
+  },
+  {
+    "id": "502",
+    "name": "SNACK PROTEICO LEMON PEPPER 40G OCEAN DROP",
+    "categoryId": "alimentos",
+    "brand": "Ocean Drop",
+    "status": "inquiry",
+    "sku": "502",
+    "tags": [
+      "Snacks e salgados"
+    ]
+  },
+  {
+    "id": "503",
+    "name": "SNACK PROTEICO PIZZA 40G OCEAN DROP",
+    "categoryId": "alimentos",
+    "brand": "Ocean Drop",
+    "status": "inquiry",
+    "sku": "503",
+    "tags": [
+      "Snacks e salgados"
+    ]
+  },
+  {
+    "id": "504",
+    "name": "SNACK PROTEICO QUEIJO 40G OCEAN DROP",
+    "categoryId": "alimentos",
+    "brand": "Ocean Drop",
+    "status": "inquiry",
+    "sku": "504",
+    "tags": [
+      "Snacks e salgados"
+    ]
+  },
+  {
+    "id": "505",
+    "name": "CHIPS B. DOCE SABOR DEFUMADO 60G RAIZZES",
+    "categoryId": "alimentos",
+    "brand": "Raizzes",
+    "status": "inquiry",
+    "sku": "505",
+    "tags": [
+      "Snacks e salgados"
+    ]
+  },
+  {
+    "id": "506",
+    "name": "CHIPS BATATA DOCE 60G RAIZZES",
+    "categoryId": "alimentos",
+    "brand": "Raizzes",
+    "status": "inquiry",
+    "sku": "506",
+    "tags": [
+      "Snacks e salgados"
+    ]
+  },
+  {
+    "id": "507",
+    "name": "GUMMIES PICKY EATER FOR KIDS C/ 30UNID",
+    "categoryId": "suplementos",
+    "status": "inquiry",
+    "sku": "507",
+    "tags": [
+      "Outros suplementos"
+    ]
+  },
+  {
+    "id": "508",
+    "name": "FERRO PLUS 30CAPS VITAFOR",
+    "categoryId": "vitaminas",
+    "brand": "Vitafor",
+    "status": "inquiry",
+    "sku": "508",
+    "tags": [
+      "Vitaminas e minerais"
+    ]
+  },
+  {
+    "id": "509",
+    "name": "SIMFORT ULTRA 60 CAPSULAS 390MG",
+    "categoryId": "suplementos",
+    "status": "inquiry",
+    "sku": "509",
+    "tags": [
+      "Outros suplementos"
+    ]
+  },
+  {
+    "id": "510",
+    "name": "SLEEPFOR 30CAPS NOVA FORMULA 470MG VITAFOR",
+    "categoryId": "suplementos",
+    "brand": "Vitafor",
+    "status": "inquiry",
+    "sku": "510",
+    "tags": [
+      "Outros suplementos"
+    ]
+  },
+  {
+    "id": "511",
+    "name": "FN MAGNESIO DIMALATO 60 CAPS",
+    "categoryId": "vitaminas",
+    "status": "inquiry",
+    "sku": "511",
+    "tags": [
+      "Vitaminas e minerais"
+    ]
+  },
+  {
+    "id": "512",
+    "name": "FN MAGNESIO TAURATO 60 CAPS",
+    "categoryId": "vitaminas",
+    "status": "inquiry",
+    "sku": "512",
+    "tags": [
+      "Vitaminas e minerais"
+    ]
+  },
+  {
+    "id": "513",
+    "name": "FN MAGNESIO CITRATO MALATO 60 CAPS",
+    "categoryId": "vitaminas",
+    "status": "inquiry",
+    "sku": "513",
+    "tags": [
+      "Vitaminas e minerais"
+    ]
+  },
+  {
+    "id": "514",
+    "name": "FN TREONATO (MAGNESIO + TREONINA) 600MG 60 CAPS",
+    "categoryId": "vitaminas",
+    "status": "inquiry",
+    "sku": "514",
+    "tags": [
+      "Vitaminas e minerais"
+    ]
+  },
+  {
+    "id": "515",
+    "name": "FN TRI MAGNESIO (TAURATO,MALATO E QUELATO) 60 CAPS",
+    "categoryId": "vitaminas",
+    "status": "inquiry",
+    "sku": "515",
+    "tags": [
+      "Vitaminas e minerais"
+    ]
+  },
+  {
+    "id": "516",
+    "name": "FN ULTRA CONDRIX FLEX 30 CAPS",
+    "categoryId": "suplementos",
+    "status": "inquiry",
+    "sku": "516",
+    "tags": [
+      "Outros suplementos"
+    ]
+  },
+  {
+    "id": "517",
+    "name": "AP PROPOFLEX KIDS SPRAY TUTTI-FRUTTI 35ML",
+    "categoryId": "outros",
+    "status": "inquiry",
+    "sku": "517",
+    "tags": [
+      "Própolis e produtos apícolas"
+    ]
+  },
+  {
+    "id": "518",
+    "name": "AP HALFRESH - BALA DIET C/ NANOPROPOLIS SABOR HORTELA - DISPLAY 6UN",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "518",
+    "tags": [
+      "Doces e barras"
+    ]
+  },
+  {
+    "id": "519",
+    "name": "AP PROPOFLEX XAROPE TUTTI-FRUTTI 150ML",
+    "categoryId": "outros",
+    "status": "inquiry",
+    "sku": "519",
+    "tags": [
+      "Própolis e produtos apícolas"
+    ]
+  },
+  {
+    "id": "520",
+    "name": "AP MANTEX - MANT. CACAU C/ ACIDO HIALURONICO BLISTER",
+    "categoryId": "cuidados",
+    "status": "inquiry",
+    "sku": "520",
+    "tags": [
+      "Óleos, cosméticos e cuidado pessoal"
+    ]
+  },
+  {
+    "id": "521",
+    "name": "FN MULHER + (PRIMULA, LINHACA, BORRAGEM, VIT. A D E K) 60 CAPS",
+    "categoryId": "vitaminas",
+    "status": "inquiry",
+    "sku": "521",
+    "tags": [
+      "Vitaminas e minerais"
+    ]
+  },
+  {
+    "id": "522",
+    "name": "AC OLEO DE GIRASSOL 100ML",
+    "categoryId": "cuidados",
+    "status": "inquiry",
+    "sku": "522",
+    "tags": [
+      "Óleos, cosméticos e cuidado pessoal"
+    ]
+  },
+  {
+    "id": "523",
+    "name": "ADEL OLEO DE COCO VIRGEM 200 ML POTE",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "523",
+    "tags": [
+      "Mercearia e ingredientes"
+    ]
+  },
+  {
+    "id": "524",
+    "name": "FN MULTIVITAMINICO AZ 500 MG 60 CAPS",
+    "categoryId": "vitaminas",
+    "status": "inquiry",
+    "sku": "524",
+    "tags": [
+      "Vitaminas e minerais"
+    ]
+  },
+  {
+    "id": "525",
+    "name": "PAO DE HAMBURGUER SCHAR S/GLUTEN 130G",
+    "categoryId": "alimentos",
+    "brand": "Schär",
+    "status": "inquiry",
+    "sku": "525",
+    "tags": [
+      "Pães, bolos e massas"
+    ]
+  },
+  {
+    "id": "526",
+    "name": "FARINHA MIX PRATICO S/GLUTEN S/LACT. 1KG",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "526",
+    "tags": [
+      "Grãos, sementes e farinhas"
+    ]
+  },
+  {
+    "id": "527",
+    "name": "WHEY PROTEIN SHAKE CHOCOLATE 250ML",
+    "categoryId": "suplementos",
+    "status": "inquiry",
+    "sku": "527",
+    "tags": [
+      "Proteínas, creatina e nutrição esportiva"
+    ]
+  },
+  {
+    "id": "528",
+    "name": "WHEY PROTEIN SHAKE DOCE DE LEITE 250ML",
+    "categoryId": "suplementos",
+    "status": "inquiry",
+    "sku": "528",
+    "tags": [
+      "Proteínas, creatina e nutrição esportiva"
+    ]
+  },
+  {
+    "id": "529",
+    "name": "BOLINHA DE FRUTAS MORANGO COM RECHEIO DE CREME DE MORANGO",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "529",
+    "tags": [
+      "Doces e barras"
+    ]
+  },
+  {
+    "id": "530",
+    "name": "COLLAGEN DRINK PINEAPPLE LEMON MINT 260ML NUTRIFY",
+    "categoryId": "suplementos",
+    "brand": "Nutrify",
+    "status": "inquiry",
+    "sku": "530",
+    "tags": [
+      "Colágeno"
+    ]
+  },
+  {
+    "id": "531",
+    "name": "COLLAGEN DRINK RED BERRIES 269ML NUTRIFY",
+    "categoryId": "suplementos",
+    "brand": "Nutrify",
+    "status": "inquiry",
+    "sku": "531",
+    "tags": [
+      "Colágeno"
+    ]
+  },
+  {
+    "id": "532",
+    "name": "COLLAGEN DRINK SPRITZ 269ML NUTRIFY",
+    "categoryId": "suplementos",
+    "brand": "Nutrify",
+    "status": "inquiry",
+    "sku": "532",
+    "tags": [
+      "Colágeno"
+    ]
+  },
+  {
+    "id": "533",
+    "name": "SHAKE2GO BAUNILHA 350ML",
+    "categoryId": "suplementos",
+    "status": "inquiry",
+    "sku": "533",
+    "tags": [
+      "Proteínas, creatina e nutrição esportiva"
+    ]
+  },
+  {
+    "id": "534",
+    "name": "SHAKE2GO CAFE 350ML",
+    "categoryId": "suplementos",
+    "status": "inquiry",
+    "sku": "534",
+    "tags": [
+      "Proteínas, creatina e nutrição esportiva"
+    ]
+  },
+  {
+    "id": "535",
+    "name": "SHAKE2GO CHOCOLATE 350ML",
+    "categoryId": "suplementos",
+    "status": "inquiry",
+    "sku": "535",
+    "tags": [
+      "Proteínas, creatina e nutrição esportiva"
+    ]
+  },
+  {
+    "id": "536",
+    "name": "MULTIVITAMINICO GLP-1 SUPPORT 90CAPS 620MG",
+    "categoryId": "vitaminas",
+    "status": "inquiry",
+    "sku": "536",
+    "tags": [
+      "Vitaminas e minerais"
+    ]
+  },
+  {
+    "id": "537",
+    "name": "SIMFORT ULTRA 30CAPS 390MG",
+    "categoryId": "suplementos",
+    "status": "inquiry",
+    "sku": "537",
+    "tags": [
+      "Outros suplementos"
+    ]
+  },
+  {
+    "id": "538",
+    "name": "MIX DE VEGETAIS",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "538",
+    "tags": [
+      "Grãos, sementes e farinhas",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "539",
+    "name": "FARINHA DE ARROZ",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "539",
+    "tags": [
+      "Grãos, sementes e farinhas",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "540",
+    "name": "CHA SECA BARRIGA",
+    "categoryId": "chas",
+    "status": "inquiry",
+    "sku": "540",
+    "tags": [
+      "Ervas e infusões",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "541",
+    "name": "CHA QUEBRA PEDRA",
+    "categoryId": "chas",
+    "status": "inquiry",
+    "sku": "541",
+    "tags": [
+      "Ervas e infusões",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "542",
+    "name": "PROPOMAX SPRAY HALITO FR.C/30ML",
+    "categoryId": "outros",
+    "brand": "Propomax",
+    "status": "inquiry",
+    "sku": "542",
+    "tags": [
+      "Própolis e produtos apícolas"
+    ]
+  },
+  {
+    "id": "543",
+    "name": "S.LOURENCO LEITE COND. ZERO LT.C/335G",
+    "categoryId": "alimentos",
+    "brand": "São Lourenço",
+    "status": "inquiry",
+    "sku": "543",
+    "tags": [
+      "Mercearia e ingredientes"
+    ]
+  },
+  {
+    "id": "544",
+    "name": "TORRADAS DE ARROZ CHIA/GERGELIM OKOSHI PC.C/75G",
+    "categoryId": "alimentos",
+    "brand": "Okoshi",
+    "status": "inquiry",
+    "sku": "544",
+    "tags": [
+      "Biscoitos, torradas e similares"
+    ]
+  },
+  {
+    "id": "545",
+    "name": "TORRADAS DE ARROZ INT.ORG. OKOSHI PC.C/75G",
+    "categoryId": "alimentos",
+    "brand": "Okoshi",
+    "imageUrl": "assets/products/545.webp",
+    "status": "inquiry",
+    "sku": "545",
+    "tags": [
+      "Biscoitos, torradas e similares"
+    ]
+  },
+  {
+    "id": "546",
+    "name": "TASTE KETCHUP ZERO FR.C/350G",
+    "categoryId": "alimentos",
+    "brand": "Taste",
+    "status": "inquiry",
+    "sku": "546",
+    "tags": [
+      "Mercearia e ingredientes"
+    ]
+  },
+  {
+    "id": "547",
+    "name": "LIANE KIDS MAIZENA CHOCOLATE PC.C/100G",
+    "categoryId": "alimentos",
+    "brand": "Liane",
+    "imageUrl": "assets/products/547.webp",
+    "status": "inquiry",
+    "sku": "547",
+    "tags": [
+      "Biscoitos, torradas e similares"
+    ]
+  },
+  {
+    "id": "548",
+    "name": "PROTEIN CRISP BAR. DUO CRUNCH DP.C/12X45G",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "548",
+    "tags": [
+      "Doces e barras"
+    ]
+  },
+  {
+    "id": "549",
+    "name": "MOVING ENERGY PRO 15G ICE LIMAO FD.C/6X310ML",
+    "categoryId": "alimentos",
+    "brand": "Moving",
+    "status": "inquiry",
+    "sku": "549",
+    "tags": [
+      "Bebidas"
+    ]
+  },
+  {
+    "id": "550",
+    "name": "ST PIERRE ZERO COLA FD.C/6X310ML",
+    "categoryId": "alimentos",
+    "brand": "St Pierre",
+    "status": "inquiry",
+    "sku": "550",
+    "tags": [
+      "Bebidas"
+    ]
+  },
+  {
+    "id": "551",
+    "name": "ST PIERRE ZERO GUARANA FD.C/6X310ML",
+    "categoryId": "alimentos",
+    "brand": "St Pierre",
+    "status": "inquiry",
+    "sku": "551",
+    "tags": [
+      "Bebidas"
+    ]
+  },
+  {
+    "id": "552",
+    "name": "ST PIERRE ZERO LARANJA FD.C/6X310ML",
+    "categoryId": "alimentos",
+    "brand": "St Pierre",
+    "status": "inquiry",
+    "sku": "552",
+    "tags": [
+      "Bebidas"
+    ]
+  },
+  {
+    "id": "553",
+    "name": "BROWNIE ZERO AC./GLUT./LACT. CHOC.10X40G",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "553",
+    "tags": [
+      "Pães, bolos e massas"
+    ]
+  },
+  {
+    "id": "554",
+    "name": "CRISP WAFER DARK CHOCOLATE 40G",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "554",
+    "tags": [
+      "Doces e barras"
+    ]
+  },
+  {
+    "id": "555",
+    "name": "PACOCA DULCE DE LECHE 20G BENDU",
+    "categoryId": "alimentos",
+    "brand": "Bendu",
+    "status": "inquiry",
+    "sku": "555",
+    "tags": [
+      "Doces e barras"
+    ]
+  },
+  {
+    "id": "556",
+    "name": "SOFT BAR COOKIES 54G",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "556",
+    "tags": [
+      "Doces e barras"
+    ]
+  },
+  {
+    "id": "557",
+    "name": "SUBLIME CHOCOLATE C/ BAUNILHA 40G BENDU",
+    "categoryId": "alimentos",
+    "brand": "Bendu",
+    "status": "inquiry",
+    "sku": "557",
+    "tags": [
+      "Doces e barras"
+    ]
+  },
+  {
+    "id": "558",
+    "name": "BAR BACIO DI LATTE CARAMELO SALGADO 45G NUTRATA",
+    "categoryId": "alimentos",
+    "brand": "Nutrata",
+    "status": "inquiry",
+    "sku": "558",
+    "tags": [
+      "Doces e barras"
+    ]
+  },
+  {
+    "id": "559",
+    "name": "BAR DARK CHARGE PROTEIN 45G NUTRATA",
+    "categoryId": "alimentos",
+    "brand": "Nutrata",
+    "status": "inquiry",
+    "sku": "559",
+    "tags": [
+      "Doces e barras"
+    ]
+  },
+  {
+    "id": "560",
+    "name": "BAR YO PRO CHOCOLATE 55G NUTRATA",
+    "categoryId": "alimentos",
+    "brand": "Nutrata",
+    "status": "inquiry",
+    "sku": "560",
+    "tags": [
+      "Doces e barras"
+    ]
+  },
+  {
+    "id": "561",
+    "name": "CREATINE HMB MACA VERDE COM HORTELA 300G NUTRIFY",
+    "categoryId": "suplementos",
+    "brand": "Nutrify",
+    "status": "inquiry",
+    "sku": "561",
+    "tags": [
+      "Proteínas, creatina e nutrição esportiva"
+    ]
+  },
+  {
+    "id": "562",
+    "name": "CHIPS BANANA COM CANELA  ACUCAR RAIZZES 60G",
+    "categoryId": "alimentos",
+    "brand": "Raizzes",
+    "status": "inquiry",
+    "sku": "562",
+    "tags": [
+      "Snacks e salgados"
+    ]
+  },
+  {
+    "id": "563",
+    "name": "MACA PERUANA",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "563",
+    "tags": [
+      "Grãos, sementes e farinhas",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "564",
+    "name": "PSYLLIUM EM FLOCOS",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "564",
+    "tags": [
+      "Grãos, sementes e farinhas",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "565",
+    "name": "SEMENTE DE CHIA TIPO 1",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "565",
+    "tags": [
+      "Grãos, sementes e farinhas",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "566",
+    "name": "FARINHA (FIBRA) DE MACA",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "566",
+    "tags": [
+      "Grãos, sementes e farinhas",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "567",
+    "name": "CASTANHA NATURAL",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "567",
+    "tags": [
+      "Castanhas e frutas secas",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "568",
+    "name": "XEREM DE CASTANHA X2T",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "568",
+    "tags": [
+      "Castanhas e frutas secas",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "569",
+    "name": "IMUNOCONDRIAL 30 COMPRIMIDOS",
+    "categoryId": "suplementos",
+    "status": "inquiry",
+    "sku": "569",
+    "tags": [
+      "Outros suplementos"
+    ]
+  },
+  {
+    "id": "570",
+    "name": "HIALUGEN 60 COMPRIMIDOS",
+    "categoryId": "suplementos",
+    "status": "inquiry",
+    "sku": "570",
+    "tags": [
+      "Outros suplementos"
+    ]
+  },
+  {
+    "id": "571",
+    "name": "CLARITY 30 CAPS",
+    "categoryId": "suplementos",
+    "status": "inquiry",
+    "sku": "571",
+    "tags": [
+      "Outros suplementos"
+    ]
+  },
+  {
+    "id": "572",
+    "name": "RESVITE 30 COMPRIMIDOS",
+    "categoryId": "suplementos",
+    "status": "inquiry",
+    "sku": "572",
+    "tags": [
+      "Outros suplementos"
+    ]
+  },
+  {
+    "id": "573",
+    "name": "OMEGAPURE EPA/DHA 60 CAPS 500MG",
+    "categoryId": "suplementos",
+    "status": "inquiry",
+    "sku": "573",
+    "tags": [
+      "Ômegas e óleos em suplemento"
+    ]
+  },
+  {
+    "id": "574",
+    "name": "OMEGAPURE DHA 60 CAPS 500MG",
+    "categoryId": "suplementos",
+    "status": "inquiry",
+    "sku": "574",
+    "tags": [
+      "Ômegas e óleos em suplemento"
+    ]
+  },
+  {
+    "id": "581",
+    "name": "VITALIN BOLINHO CHOCOLATE DP.C/8X30G",
+    "categoryId": "alimentos",
+    "brand": "Vitalin",
+    "status": "inquiry",
+    "sku": "581",
+    "tags": [
+      "Pães, bolos e massas"
+    ]
+  },
+  {
+    "id": "582",
+    "name": "CHA OETKER C/15 6 ERVAS CX.15SACHE",
+    "categoryId": "chas",
+    "brand": "Oetker",
+    "status": "inquiry",
+    "sku": "582",
+    "tags": [
+      "Chás embalados"
+    ]
+  },
+  {
+    "id": "583",
+    "name": "LIANE BISC. LEITE PC.C/330G",
+    "categoryId": "alimentos",
+    "brand": "Liane",
+    "status": "inquiry",
+    "sku": "583",
+    "tags": [
+      "Biscoitos, torradas e similares"
+    ]
+  },
+  {
+    "id": "584",
+    "name": "LIANE BISC. MARIA PC.C/330G",
+    "categoryId": "alimentos",
+    "brand": "Liane",
+    "status": "inquiry",
+    "sku": "584",
+    "tags": [
+      "Biscoitos, torradas e similares"
+    ]
+  },
+  {
+    "id": "585",
+    "name": "LIANE ROSQUINHAS COCO PC.C/280G",
+    "categoryId": "alimentos",
+    "brand": "Liane",
+    "status": "inquiry",
+    "sku": "585",
+    "tags": [
+      "Biscoitos, torradas e similares"
+    ]
+  },
+  {
+    "id": "586",
+    "name": "LIANE WAFER CHOCOLATE C/AVELA PC.C/70G",
+    "categoryId": "alimentos",
+    "brand": "Liane",
+    "status": "inquiry",
+    "sku": "586",
+    "tags": [
+      "Biscoitos, torradas e similares"
+    ]
+  },
+  {
+    "id": "587",
+    "name": "PAPINHA PAPAPA CARNE ARROZ LEGUMES 120G",
+    "categoryId": "alimentos",
+    "brand": "Papapá",
+    "imageUrl": "assets/products/587.webp",
+    "status": "inquiry",
+    "sku": "587",
+    "tags": [
+      "Nutrição infantil"
+    ]
+  },
+  {
+    "id": "588",
+    "name": "PAPINHA PAPAPA ORGANICA MANGA 100G",
+    "categoryId": "alimentos",
+    "brand": "Papapá",
+    "status": "inquiry",
+    "sku": "588",
+    "tags": [
+      "Nutrição infantil"
+    ]
+  },
+  {
+    "id": "589",
+    "name": "BISCOITO PARA FASE DA DENTICAO VEGETAIS PAPAPA 36G",
+    "categoryId": "alimentos",
+    "brand": "Papapá",
+    "imageUrl": "assets/products/589.webp",
+    "status": "inquiry",
+    "sku": "589",
+    "tags": [
+      "Nutrição infantil"
+    ]
+  },
+  {
+    "id": "590",
+    "name": "CEREAL INFANTIL PAPAPA MULTICEREAIS SC 170G",
+    "categoryId": "alimentos",
+    "brand": "Papapá",
+    "imageUrl": "assets/products/590.webp",
+    "status": "inquiry",
+    "sku": "590",
+    "tags": [
+      "Nutrição infantil"
+    ]
+  },
+  {
+    "id": "591",
+    "name": "BISCOITO INFANTIL PAPAPA BISCOTTI COM BANANA E CACAU 60G",
+    "categoryId": "alimentos",
+    "brand": "Papapá",
+    "imageUrl": "assets/products/591.webp",
+    "status": "inquiry",
+    "sku": "591",
+    "tags": [
+      "Nutrição infantil"
+    ]
+  },
+  {
+    "id": "592",
+    "name": "BISCOITO INFANTIL PAPAP BISCOTTI COM MARACUJ E CAMOMILA 60G",
+    "categoryId": "alimentos",
+    "brand": "Papapá",
+    "imageUrl": "assets/products/592.webp",
+    "status": "inquiry",
+    "sku": "592",
+    "tags": [
+      "Nutrição infantil"
+    ]
+  },
+  {
+    "id": "593",
+    "name": "BISCOITO INFANTIL PAPAPA BISCOTTI COM LARANJA E CENOURA 60G",
+    "categoryId": "alimentos",
+    "brand": "Papapá",
+    "imageUrl": "assets/products/593.webp",
+    "status": "inquiry",
+    "sku": "593",
+    "tags": [
+      "Nutrição infantil"
+    ]
+  },
+  {
+    "id": "594",
+    "name": "BEBIDA LACTEA CHOCOLATE - ERA UMA VEZ 200ML",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "594",
+    "tags": [
+      "Bebidas"
+    ]
+  },
+  {
+    "id": "595",
+    "name": "SALGADINHO INTEGRAL ORGANICO CEBOLA E SALSA PAPAPA ERA UMA VEZ 40G",
+    "categoryId": "alimentos",
+    "brand": "Papapá",
+    "imageUrl": "assets/products/595.webp",
+    "status": "inquiry",
+    "sku": "595",
+    "tags": [
+      "Nutrição infantil"
+    ]
+  },
+  {
+    "id": "596",
+    "name": "BISCOITO INFANTIL PAPAPA ORGANICO TOMATE/MANJERICAO 20G",
+    "categoryId": "alimentos",
+    "brand": "Papapá",
+    "imageUrl": "assets/products/596.webp",
+    "status": "inquiry",
+    "sku": "596",
+    "tags": [
+      "Nutrição infantil"
+    ]
+  },
+  {
+    "id": "597",
+    "name": "ALFAZEMA AZUL 1KG",
+    "categoryId": "chas",
+    "status": "inquiry",
+    "sku": "597",
+    "tags": [
+      "Ervas e infusões",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "598",
+    "name": "ALHO GRANULADO 8/16 DESIDRATADO 2KG (VIDA EM GRAOS)",
+    "categoryId": "alimentos",
+    "brand": "Vida em Grãos",
+    "status": "inquiry",
+    "sku": "598",
+    "tags": [
+      "Temperos e especiarias",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "599",
+    "name": "LOURO EM FOLHAS 1,5KG (VIDA EM GRAOS)",
+    "categoryId": "alimentos",
+    "brand": "Vida em Grãos",
+    "status": "inquiry",
+    "sku": "599",
+    "tags": [
+      "Temperos e especiarias",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "600",
+    "name": "PAPRICA DOCE S/ GLUTAMATO 2KG (VIDA EM GRAOS)",
+    "categoryId": "alimentos",
+    "brand": "Vida em Grãos",
+    "status": "inquiry",
+    "sku": "600",
+    "tags": [
+      "Temperos e especiarias",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "601",
+    "name": "PIMENTA PRETA PO 95% 2KG (VIDA EM GRAOS)",
+    "categoryId": "alimentos",
+    "brand": "Vida em Grãos",
+    "status": "inquiry",
+    "sku": "601",
+    "tags": [
+      "Temperos e especiarias",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "602",
+    "name": "SAL PARRILA COM ALHO FRITO S/ GLUTAMATO 5KG",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "602",
+    "tags": [
+      "Temperos e especiarias",
+      "venda por kg"
+    ]
+  },
+  {
+    "id": "603",
+    "name": "FN VITAMINAS ADEK 60 CAPS",
+    "categoryId": "vitaminas",
+    "status": "inquiry",
+    "sku": "603",
+    "tags": [
+      "Vitaminas e minerais"
+    ]
+  },
+  {
+    "id": "604",
+    "name": "FN O-TRIX (OMEGA 3) KIDS SABOR MORANGO 30ML",
+    "categoryId": "suplementos",
+    "status": "inquiry",
+    "sku": "604",
+    "tags": [
+      "Ômegas e óleos em suplemento"
+    ]
+  },
+  {
+    "id": "605",
+    "name": "FN ZINTRIX (ZINCO 2MG/GOTA) 20ML SABOR MORANGO KIDS",
+    "categoryId": "vitaminas",
+    "status": "inquiry",
+    "sku": "605",
+    "tags": [
+      "Vitaminas e minerais"
+    ]
+  },
+  {
+    "id": "606",
+    "name": "FN D - TRIX (VIT D 400 UI/GOTA) 30ML SABOR MORANGO KIDS",
+    "categoryId": "vitaminas",
+    "status": "inquiry",
+    "sku": "606",
+    "tags": [
+      "Vitaminas e minerais"
+    ]
+  },
+  {
+    "id": "607",
+    "name": "FN MAGNESIO QUELATO 90 CAPS",
+    "categoryId": "vitaminas",
+    "status": "inquiry",
+    "sku": "607",
+    "tags": [
+      "Vitaminas e minerais"
+    ]
+  },
+  {
+    "id": "608",
+    "name": "FN SUPER OMEGA 3 (33 EPA/22 DHA) 1000 MG 60 SOFTCAPS",
+    "categoryId": "suplementos",
+    "status": "inquiry",
+    "sku": "608",
+    "tags": [
+      "Ômegas e óleos em suplemento"
+    ]
+  },
+  {
+    "id": "609",
+    "name": "AC OLEO DE MELALEUCA TEA TREE 30ML",
+    "categoryId": "cuidados",
+    "status": "inquiry",
+    "sku": "609",
+    "tags": [
+      "Óleos, cosméticos e cuidado pessoal"
+    ]
+  },
+  {
+    "id": "610",
+    "name": "FN OLEO DE ABACATE + VIT. E GOTAS 30 ML",
+    "categoryId": "vitaminas",
+    "status": "inquiry",
+    "sku": "610",
+    "tags": [
+      "Vitaminas e minerais"
+    ]
+  },
+  {
+    "id": "611",
+    "name": "FN OLEO DE SEMENTE DE ABOBORA 1000 MG 60 CAPS",
+    "categoryId": "suplementos",
+    "status": "inquiry",
+    "sku": "611",
+    "tags": [
+      "Ômegas e óleos em suplemento"
+    ]
+  },
+  {
+    "id": "612",
+    "name": "ME OLEO TPM CALM 10ML- BLEND DE ME OLEOS ESSENCIAIS",
+    "categoryId": "cuidados",
+    "status": "inquiry",
+    "sku": "612",
+    "tags": [
+      "Óleos, cosméticos e cuidado pessoal"
+    ]
+  },
+  {
+    "id": "613",
+    "name": "FN FERRO QUELATO + VITAMINA C 60 CAPS",
+    "categoryId": "vitaminas",
+    "status": "inquiry",
+    "sku": "613",
+    "tags": [
+      "Vitaminas e minerais"
+    ]
+  },
+  {
+    "id": "614",
+    "name": "FN VITA C 500 ( VITAMINA C 500MG) 60 CAPS",
+    "categoryId": "vitaminas",
+    "status": "inquiry",
+    "sku": "614",
+    "tags": [
+      "Vitaminas e minerais"
+    ]
+  },
+  {
+    "id": "615",
+    "name": "FN PINUS PINASTER 60 CAPS",
+    "categoryId": "suplementos",
+    "status": "inquiry",
+    "sku": "615",
+    "tags": [
+      "Outros suplementos"
+    ]
+  },
+  {
+    "id": "616",
+    "name": "AP PROPOFLEX EXPECTO 150ML",
+    "categoryId": "outros",
+    "status": "inquiry",
+    "sku": "616",
+    "tags": [
+      "Própolis e produtos apícolas"
+    ]
+  },
+  {
+    "id": "620",
+    "name": "AP PROPOFLEX KIDS EXT. AQUOSO SABOR MORANGO GTS 30ML",
+    "categoryId": "outros",
+    "status": "inquiry",
+    "sku": "620",
+    "tags": [
+      "Própolis e produtos apícolas"
+    ]
+  },
+  {
+    "id": "621",
+    "name": "RN ESPINHEIRA SANTA 500MG 60 CAPS",
+    "categoryId": "suplementos",
+    "status": "inquiry",
+    "sku": "621",
+    "tags": [
+      "Outros suplementos"
+    ]
+  },
+  {
+    "id": "622",
+    "name": "RN UXI AMAR C/ UNHA DE GATO 90 CAPS",
+    "categoryId": "suplementos",
+    "status": "inquiry",
+    "sku": "622",
+    "tags": [
+      "Outros suplementos"
+    ]
+  },
+  {
+    "id": "623",
+    "name": "BN ASHWAGANDHA 120 CAPS 500 MG",
+    "categoryId": "suplementos",
+    "status": "inquiry",
+    "sku": "623",
+    "tags": [
+      "Outros suplementos"
+    ]
+  },
+  {
+    "id": "624",
+    "name": "RN 38 ERVAS 500MG 100 CAPS",
+    "categoryId": "suplementos",
+    "status": "inquiry",
+    "sku": "624",
+    "tags": [
+      "Outros suplementos"
+    ]
+  },
+  {
+    "id": "625",
+    "name": "RN ARNICA 500MG 60 CAPS",
+    "categoryId": "suplementos",
+    "status": "inquiry",
+    "sku": "625",
+    "tags": [
+      "Outros suplementos"
+    ]
+  },
+  {
+    "id": "626",
+    "name": "RN CALMO ERVAS 500MG 60 CAPS",
+    "categoryId": "suplementos",
+    "status": "inquiry",
+    "sku": "626",
+    "tags": [
+      "Outros suplementos"
+    ]
+  },
+  {
+    "id": "627",
+    "name": "RN CARDO MARIANO (SILYBUM MARIANUM) 500MG 60 CAPS",
+    "categoryId": "suplementos",
+    "status": "inquiry",
+    "sku": "627",
+    "tags": [
+      "Outros suplementos"
+    ]
+  },
+  {
+    "id": "628",
+    "name": "RN CANELA DE VELHO COM SUCUPIRA 500MG 60 CAPS",
+    "categoryId": "suplementos",
+    "status": "inquiry",
+    "sku": "628",
+    "tags": [
+      "Outros suplementos"
+    ]
+  },
+  {
+    "id": "629",
+    "name": "RN ZEDOARIA 500MG 60CAPS",
+    "categoryId": "suplementos",
+    "status": "inquiry",
+    "sku": "629",
+    "tags": [
+      "Outros suplementos"
+    ]
+  },
+  {
+    "id": "630",
+    "name": "KE BERBERINA 500MG 60 CAPS",
+    "categoryId": "suplementos",
+    "status": "inquiry",
+    "sku": "630",
+    "tags": [
+      "Outros suplementos"
+    ]
+  },
+  {
+    "id": "631",
+    "name": "BN FENO GREGO 60 CAPS 500MG",
+    "categoryId": "suplementos",
+    "status": "inquiry",
+    "sku": "631",
+    "tags": [
+      "Outros suplementos"
+    ]
+  },
+  {
+    "id": "632",
+    "name": "RN QUEBRA PEDRA 500MG 90 CAPS",
+    "categoryId": "suplementos",
+    "status": "inquiry",
+    "sku": "632",
+    "tags": [
+      "Outros suplementos"
+    ]
+  },
+  {
+    "id": "633",
+    "name": "RN CASTANHA DA INDIA 500MG 90 CAPS",
+    "categoryId": "suplementos",
+    "status": "inquiry",
+    "sku": "633",
+    "tags": [
+      "Outros suplementos"
+    ]
+  },
+  {
+    "id": "634",
+    "name": "CHIPS SOUR CREAM 40G BENDU",
+    "categoryId": "alimentos",
+    "brand": "Bendu",
+    "imageUrl": "assets/products/634.webp",
+    "status": "inquiry",
+    "sku": "634",
+    "tags": [
+      "Snacks e salgados"
+    ]
+  },
+  {
+    "id": "635",
+    "name": "BOLD WAFER CHOCOLATE AO LEITE 40G",
+    "categoryId": "alimentos",
+    "brand": "Bold",
+    "status": "inquiry",
+    "sku": "635",
+    "tags": [
+      "Doces e barras"
+    ]
+  },
+  {
+    "id": "636",
+    "name": "COOKIE DIET AMENDOAS E CASTANHAS 120G",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "636",
+    "tags": [
+      "Biscoitos, torradas e similares"
+    ]
+  },
+  {
+    "id": "637",
+    "name": "COOKIE S/GLUTEN CAST.PARA/CAJU 120G",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "637",
+    "tags": [
+      "Biscoitos, torradas e similares"
+    ]
+  },
+  {
+    "id": "638",
+    "name": "CLEANPRO WHEY ZERO LACTOSE GELATO DI LATTE 450G NUTRIFY",
+    "categoryId": "suplementos",
+    "brand": "Nutrify",
+    "status": "inquiry",
+    "sku": "638",
+    "tags": [
+      "Proteínas, creatina e nutrição esportiva"
+    ]
+  },
+  {
+    "id": "639",
+    "name": "COENZIMA COQ 10 200MG 30CAPS VITAFOR",
+    "categoryId": "suplementos",
+    "brand": "Vitafor",
+    "status": "inquiry",
+    "sku": "639",
+    "tags": [
+      "Outros suplementos"
+    ]
+  },
+  {
+    "id": "640",
+    "name": "ENZYFOR C/10 SACHES 3 G",
+    "categoryId": "suplementos",
+    "status": "inquiry",
+    "sku": "640",
+    "tags": [
+      "Outros suplementos"
+    ]
+  },
+  {
+    "id": "641",
+    "name": "OMEGAFOR MEMORY 60CAPS 1000MG (NOVO) VITAFOR",
+    "categoryId": "suplementos",
+    "brand": "Vitafor",
+    "status": "inquiry",
+    "sku": "641",
+    "tags": [
+      "Ômegas e óleos em suplemento"
+    ]
+  },
+  {
+    "id": "642",
+    "name": "SIMFORT FEMME 30CAPS 650MG",
+    "categoryId": "suplementos",
+    "status": "inquiry",
+    "sku": "642",
+    "tags": [
+      "Outros suplementos"
+    ]
+  },
+  {
+    "id": "643",
+    "name": "V FORT ULTRA 240G LIMAO VITAFOR",
+    "categoryId": "suplementos",
+    "brand": "Vitafor",
+    "status": "inquiry",
+    "sku": "643",
+    "tags": [
+      "Proteínas, creatina e nutrição esportiva"
+    ]
+  },
+  {
+    "id": "644",
+    "name": "YAI CHA LIMAO SICILIANO E HORTELA FD.C/6X290G",
+    "categoryId": "alimentos",
+    "brand": "Yai",
+    "status": "inquiry",
+    "sku": "644",
+    "tags": [
+      "Bebidas"
+    ]
+  },
+  {
+    "id": "645",
+    "name": "LIANE BISC. LEITE PC.C/270G",
+    "categoryId": "alimentos",
+    "brand": "Liane",
+    "imageUrl": "assets/products/645.webp",
+    "status": "inquiry",
+    "sku": "645",
+    "tags": [
+      "Biscoitos, torradas e similares"
+    ]
+  },
+  {
+    "id": "646",
+    "name": "LIANE BISC. MAIZENA PC.C/270G",
+    "categoryId": "alimentos",
+    "brand": "Liane",
+    "imageUrl": "assets/products/646.webp",
+    "status": "inquiry",
+    "sku": "646",
+    "tags": [
+      "Biscoitos, torradas e similares"
+    ]
+  },
+  {
+    "id": "647",
+    "name": "VITAO DISNEY SNACKS REQUEIJAO PC.C/30G",
+    "categoryId": "alimentos",
+    "brand": "Vitão",
+    "status": "inquiry",
+    "sku": "647",
+    "tags": [
+      "Snacks e salgados"
+    ]
+  },
+  {
+    "id": "648",
+    "name": "SUPERCOFFEE 3.0 LINGUA DE GATO DP DP.C/14X10G",
+    "categoryId": "suplementos",
+    "brand": "Supercoffee",
+    "status": "inquiry",
+    "sku": "648",
+    "tags": [
+      "Nutrição esportiva e energéticos"
+    ]
+  },
+  {
+    "id": "649",
+    "name": "ST PIERRE ZERO TROPICAL FD.C/6X310ML",
+    "categoryId": "alimentos",
+    "brand": "St Pierre",
+    "status": "inquiry",
+    "sku": "649",
+    "tags": [
+      "Bebidas"
+    ]
+  },
+  {
+    "id": "650",
+    "name": "FN MULTRIX XAROPE INFANTIL A-Z 120ML (SABOR LARANJA) KIDS",
+    "categoryId": "vitaminas",
+    "status": "inquiry",
+    "sku": "650",
+    "tags": [
+      "Vitaminas e minerais"
+    ]
+  },
+  {
+    "id": "651",
+    "name": "BN MOROVIT (CITRUS SINENSIS L.) 120 CAPS",
+    "categoryId": "suplementos",
+    "status": "inquiry",
+    "sku": "651",
+    "tags": [
+      "Outros suplementos"
+    ]
+  },
+  {
+    "id": "652",
+    "name": "ME OLEO DE ABACATE 30ML",
+    "categoryId": "cuidados",
+    "status": "inquiry",
+    "sku": "652",
+    "tags": [
+      "Óleos, cosméticos e cuidado pessoal"
+    ]
+  },
+  {
+    "id": "653",
+    "name": "RN ESPINHEIRA SANTA 500MG 90 CAPS",
+    "categoryId": "suplementos",
+    "status": "inquiry",
+    "sku": "653",
+    "tags": [
+      "Outros suplementos"
+    ]
+  },
+  {
+    "id": "654",
+    "name": "KE BERINJELA COM ALCACHOFRA 500MG 60 CAPS",
+    "categoryId": "suplementos",
+    "status": "inquiry",
+    "sku": "654",
+    "tags": [
+      "Outros suplementos"
+    ]
+  },
+  {
+    "id": "655",
+    "name": "KE ALOE VERA 500MG 60 CAPS",
+    "categoryId": "suplementos",
+    "status": "inquiry",
+    "sku": "655",
+    "tags": [
+      "Outros suplementos"
+    ]
+  },
+  {
+    "id": "656",
+    "name": "KE OZEFITT 500MG 60 CAPS",
+    "categoryId": "suplementos",
+    "status": "inquiry",
+    "sku": "656",
+    "tags": [
+      "Outros suplementos"
+    ]
+  },
+  {
+    "id": "657",
+    "name": "PF MAGNESIO + INOSITOL 210G MARACUJA",
+    "categoryId": "vitaminas",
+    "status": "inquiry",
+    "sku": "657",
+    "tags": [
+      "Vitaminas e minerais"
+    ]
+  },
+  {
+    "id": "658",
+    "name": "PF MAGNESIO + INOSITOL NOITE 210G MARACUJA",
+    "categoryId": "vitaminas",
+    "status": "inquiry",
+    "sku": "658",
+    "tags": [
+      "Vitaminas e minerais"
+    ]
+  },
+  {
+    "id": "659",
+    "name": "ESS. INTERIORES FOLHAS BAMBU 140ML",
+    "categoryId": "cuidados",
+    "status": "inquiry",
+    "sku": "659",
+    "tags": [
+      "Aromatização e casa"
+    ]
+  },
+  {
+    "id": "660",
+    "name": "SAB. DE PROPOLIS 100G",
+    "categoryId": "cuidados",
+    "status": "inquiry",
+    "sku": "660",
+    "tags": [
+      "Óleos, cosméticos e cuidado pessoal"
+    ]
+  },
+  {
+    "id": "661",
+    "name": "PAOZINHO DE CEBOLA S/ GLUTEN 200G",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "661",
+    "tags": [
+      "Pães, bolos e massas"
+    ]
+  },
+  {
+    "id": "662",
+    "name": "COOKIES ZERO AVELA/CH.S/GLUT/LACT.10X67G",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "662",
+    "tags": [
+      "Biscoitos, torradas e similares"
+    ]
+  },
+  {
+    "id": "663",
+    "name": "SNACKS DE ARROZ CEBOLA & SALSA 35G",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "663",
+    "tags": [
+      "Snacks e salgados"
+    ]
+  },
+  {
+    "id": "664",
+    "name": "SAB. DE LEITE DE CABRA 100G",
+    "categoryId": "cuidados",
+    "status": "inquiry",
+    "sku": "664",
+    "tags": [
+      "Óleos, cosméticos e cuidado pessoal"
+    ]
+  },
+  {
+    "id": "665",
+    "name": "ESS. INTERIORES CHEIRINHO TALCO 140ML",
+    "categoryId": "cuidados",
+    "status": "inquiry",
+    "sku": "665",
+    "tags": [
+      "Aromatização e casa"
+    ]
+  },
+  {
+    "id": "666",
+    "name": "GRANOLA CHOCOLATE 200G",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "666",
+    "tags": [
+      "Grãos, sementes e farinhas"
+    ]
+  },
+  {
+    "id": "667",
+    "name": "SAB. DE CALENDULA 100G",
+    "categoryId": "cuidados",
+    "status": "inquiry",
+    "sku": "667",
+    "tags": [
+      "Óleos, cosméticos e cuidado pessoal"
+    ]
+  },
+  {
+    "id": "668",
+    "name": "ESS. INTERIORES CHA BRANCO 140ML",
+    "categoryId": "cuidados",
+    "status": "inquiry",
+    "sku": "668",
+    "tags": [
+      "Aromatização e casa"
+    ]
+  },
+  {
+    "id": "669",
+    "name": "GRANOLA PREMIUM 200G",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "669",
+    "tags": [
+      "Grãos, sementes e farinhas"
+    ]
+  },
+  {
+    "id": "670",
+    "name": "GELEIA PIMENTA VERMELHA QUEENSBERRY VD.C/320G",
+    "categoryId": "alimentos",
+    "brand": "Queensberry",
+    "status": "inquiry",
+    "sku": "670",
+    "tags": [
+      "Mercearia e ingredientes"
+    ]
+  },
+  {
+    "id": "671",
+    "name": "LIANE WAFER BRIGADEIRO DE PANELA PC.C/70G",
+    "categoryId": "alimentos",
+    "brand": "Liane",
+    "status": "inquiry",
+    "sku": "671",
+    "tags": [
+      "Biscoitos, torradas e similares"
+    ]
+  },
+  {
+    "id": "672",
+    "name": "LIANE CREAM CRACKER MANTEIGA PC.C/270G",
+    "categoryId": "alimentos",
+    "brand": "Liane",
+    "status": "inquiry",
+    "sku": "672",
+    "tags": [
+      "Biscoitos, torradas e similares"
+    ]
+  },
+  {
+    "id": "673",
+    "name": "NUDE CONDENSADO DE AVEIA TP.C/330G",
+    "categoryId": "alimentos",
+    "brand": "Nude",
+    "status": "inquiry",
+    "sku": "673",
+    "tags": [
+      "Mercearia e ingredientes"
+    ]
+  },
+  {
+    "id": "674",
+    "name": "NOTCREME DE LEITE CX.C/200G",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "674",
+    "tags": [
+      "Mercearia e ingredientes"
+    ]
+  },
+  {
+    "id": "675",
+    "name": "NOTSHAKE PROTEIN CHAI LATTE CX.C/250ML",
+    "categoryId": "suplementos",
+    "status": "inquiry",
+    "sku": "675",
+    "tags": [
+      "Proteínas, creatina e nutrição esportiva"
+    ]
+  },
+  {
+    "id": "676",
+    "name": "NOTSHAKE PROTEIN CHOCOLATE CX.C/250ML",
+    "categoryId": "suplementos",
+    "status": "inquiry",
+    "sku": "676",
+    "tags": [
+      "Proteínas, creatina e nutrição esportiva"
+    ]
+  },
+  {
+    "id": "677",
+    "name": "CHIPS WHITE CHEESE 40G BENDU",
+    "categoryId": "alimentos",
+    "brand": "Bendu",
+    "imageUrl": "assets/products/677.webp",
+    "status": "inquiry",
+    "sku": "677",
+    "tags": [
+      "Snacks e salgados"
+    ]
+  },
+  {
+    "id": "678",
+    "name": "SUBLIME AVELA ZERO ACUCAR 40G BENDU",
+    "categoryId": "alimentos",
+    "brand": "Bendu",
+    "status": "inquiry",
+    "sku": "678",
+    "tags": [
+      "Doces e barras"
+    ]
+  },
+  {
+    "id": "679",
+    "name": "PASTA AMENDOIN CROCANTE 450G FITFOOD",
+    "categoryId": "alimentos",
+    "brand": "Fit Food",
+    "status": "inquiry",
+    "sku": "679",
+    "tags": [
+      "Mercearia e ingredientes"
+    ]
+  },
+  {
+    "id": "680",
+    "name": "RISOTO DE QUEIJO 120G HOLYFOODS",
+    "categoryId": "alimentos",
+    "brand": "Holyfoods",
+    "status": "inquiry",
+    "sku": "680",
+    "tags": [
+      "Pães, bolos e massas"
+    ]
+  },
+  {
+    "id": "681",
+    "name": "SOPA DETOX 130G HOLYSOUP",
+    "categoryId": "alimentos",
+    "brand": "Holysoup",
+    "status": "inquiry",
+    "sku": "681",
+    "tags": [
+      "Pães, bolos e massas"
+    ]
+  },
+  {
+    "id": "682",
+    "name": "BOLINHA DE FRUTAS BANANA COM RECHEIO DE CHOCOLATE",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "682",
+    "tags": [
+      "Doces e barras"
+    ]
+  },
+  {
+    "id": "683",
+    "name": "TABLETE DE FRUTAS PACKS 60G BANANA E CACAU",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "683",
+    "tags": [
+      "Doces e barras"
+    ]
+  },
+  {
+    "id": "684",
+    "name": "CARBOFORT 400G VITAFOR",
+    "categoryId": "suplementos",
+    "brand": "Vitafor",
+    "status": "inquiry",
+    "sku": "684",
+    "tags": [
+      "Nutrição esportiva e energéticos"
+    ]
+  },
+  {
+    "id": "685",
+    "name": "ESPEFOR SEM SABOR 250G VITAFOR",
+    "categoryId": "suplementos",
+    "brand": "Vitafor",
+    "status": "inquiry",
+    "sku": "685",
+    "tags": [
+      "Outros suplementos"
+    ]
+  },
+  {
+    "id": "686",
+    "name": "FITZEI CARAMELO E AMENDOIM 40G VITAFOR",
+    "categoryId": "alimentos",
+    "brand": "Fitzei",
+    "status": "inquiry",
+    "sku": "686",
+    "tags": [
+      "Doces e barras"
+    ]
+  },
+  {
+    "id": "687",
+    "name": "FITZEI SNACK CHURRASCO 45G VITAFOR",
+    "categoryId": "alimentos",
+    "brand": "Fitzei",
+    "imageUrl": "assets/products/687.webp",
+    "status": "inquiry",
+    "sku": "687",
+    "tags": [
+      "Snacks e salgados"
+    ]
+  },
+  {
+    "id": "688",
+    "name": "FITZEI SNACK ERVAS FINAS 45G VITAFOR",
+    "categoryId": "alimentos",
+    "brand": "Fitzei",
+    "imageUrl": "assets/products/688.webp",
+    "status": "inquiry",
+    "sku": "688",
+    "tags": [
+      "Snacks e salgados"
+    ]
+  },
+  {
+    "id": "689",
+    "name": "FITZEI SNACKS CRISPY GARLIC 45G VITAFOR",
+    "categoryId": "alimentos",
+    "brand": "Fitzei",
+    "status": "inquiry",
+    "sku": "689",
+    "tags": [
+      "Snacks e salgados"
+    ]
+  },
+  {
+    "id": "690",
+    "name": "BOLINHO COCO/CHOCO S/AC/LACT/GLUT 10X40G",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "690",
+    "tags": [
+      "Pães, bolos e massas"
+    ]
+  },
+  {
+    "id": "691",
+    "name": "BOLINHO BANAN/CAN./CHIA S/GL.S/ACU 10X40",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "691",
+    "tags": [
+      "Pães, bolos e massas"
+    ]
+  },
+  {
+    "id": "692",
+    "name": "BOLINHO KIDS BAUNILHA ZERO AC/LACT10X45G",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "692",
+    "tags": [
+      "Pães, bolos e massas"
+    ]
+  },
+  {
+    "id": "693",
+    "name": "FN SOLENUS ( GABA 150MG/ML) SABOR MARACUJA 30 ML",
+    "categoryId": "suplementos",
+    "status": "inquiry",
+    "sku": "693",
+    "tags": [
+      "Outros suplementos"
+    ]
+  },
+  {
+    "id": "694",
+    "name": "FN CRANBERRY 500 MG 60 CAPS",
+    "categoryId": "suplementos",
+    "status": "inquiry",
+    "sku": "694",
+    "tags": [
+      "Outros suplementos"
+    ]
+  },
+  {
+    "id": "695",
+    "name": "FN ESPIRULINA 450MG 60 CAPS",
+    "categoryId": "suplementos",
+    "status": "inquiry",
+    "sku": "695",
+    "tags": [
+      "Outros suplementos"
+    ]
+  },
+  {
+    "id": "696",
+    "name": "FN MULTRIX XAROPE INFANTIL A-Z 120ML (SABOR UVA) KIDS",
+    "categoryId": "vitaminas",
+    "status": "inquiry",
+    "sku": "696",
+    "tags": [
+      "Vitaminas e minerais"
+    ]
+  },
+  {
+    "id": "697",
+    "name": "FN RESVERATROL NATURAL (VERI-TE) 30 CAPS",
+    "categoryId": "suplementos",
+    "status": "inquiry",
+    "sku": "697",
+    "tags": [
+      "Outros suplementos"
+    ]
+  },
+  {
+    "id": "698",
+    "name": "FN REDUC FIBRAS 260G SABOR:PINK LEMONADE",
+    "categoryId": "suplementos",
+    "status": "inquiry",
+    "sku": "698",
+    "tags": [
+      "Fibras e outros suplementos"
+    ]
+  },
+  {
+    "id": "699",
+    "name": "FN VITAMINA B12 (METILCOBALAMINA) IDR 414% 60 CAPS",
+    "categoryId": "vitaminas",
+    "status": "inquiry",
+    "sku": "699",
+    "tags": [
+      "Vitaminas e minerais"
+    ]
+  },
+  {
+    "id": "700",
+    "name": "FN VITAMINA B12 (METILCOBALAMINA) SUBLINGUAL (9,94 MCG/ GOTAS) 20ML SABOR MORANG",
+    "categoryId": "vitaminas",
+    "status": "inquiry",
+    "sku": "700",
+    "tags": [
+      "Vitaminas e minerais"
+    ]
+  },
+  {
+    "id": "701",
+    "name": "ADEL AGUA DE COCO VERDE VITCOCO 200ML",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "701",
+    "tags": [
+      "Bebidas"
+    ]
+  },
+  {
+    "id": "702",
+    "name": "RN AMORA MIURA 500MG 60 CAPS",
+    "categoryId": "suplementos",
+    "status": "inquiry",
+    "sku": "702",
+    "tags": [
+      "Outros suplementos"
+    ]
+  },
+  {
+    "id": "703",
+    "name": "RN BARBATIMAO 500MG 60 CAPS",
+    "categoryId": "suplementos",
+    "status": "inquiry",
+    "sku": "703",
+    "tags": [
+      "Outros suplementos"
+    ]
+  },
+  {
+    "id": "704",
+    "name": "RN MARACUJA PASSIFLORA 500MG 60 CAPS",
+    "categoryId": "suplementos",
+    "status": "inquiry",
+    "sku": "704",
+    "tags": [
+      "Outros suplementos"
+    ]
+  },
+  {
+    "id": "705",
+    "name": "RN MULUNGU 500MG 90 CAPS",
+    "categoryId": "suplementos",
+    "status": "inquiry",
+    "sku": "705",
+    "tags": [
+      "Outros suplementos"
+    ]
+  },
+  {
+    "id": "706",
+    "name": "KE CAMOMILA 500MG 60 CAPS",
+    "categoryId": "suplementos",
+    "status": "inquiry",
+    "sku": "706",
+    "tags": [
+      "Outros suplementos"
+    ]
+  },
+  {
+    "id": "707",
+    "name": "KE ISOFLAVONA 60 CAPS",
+    "categoryId": "suplementos",
+    "status": "inquiry",
+    "sku": "707",
+    "tags": [
+      "Outros suplementos"
+    ]
+  },
+  {
+    "id": "708",
+    "name": "RN CARQUEJA 500MG 60 CAPS",
+    "categoryId": "suplementos",
+    "status": "inquiry",
+    "sku": "708",
+    "tags": [
+      "Outros suplementos"
+    ]
+  },
+  {
+    "id": "709",
+    "name": "RN VALERIANA 500MG 90 CAPS",
+    "categoryId": "suplementos",
+    "status": "inquiry",
+    "sku": "709",
+    "tags": [
+      "Outros suplementos"
+    ]
+  },
+  {
+    "id": "710",
+    "name": "PF CARBONATO DE CALCIO 60 CAPS",
+    "categoryId": "vitaminas",
+    "status": "inquiry",
+    "sku": "710",
+    "tags": [
+      "Vitaminas e minerais"
+    ]
+  },
+  {
+    "id": "711",
+    "name": "ROOTS TO GO CHIPS AZEITE E MAJERICAO PC.C/45G",
+    "categoryId": "alimentos",
+    "brand": "Roots To Go",
+    "status": "inquiry",
+    "sku": "711",
+    "tags": [
+      "Snacks e salgados"
+    ]
+  },
+  {
+    "id": "712",
+    "name": "ROOTS TO GO CHIPS ESPECIARIAS PC.C/45G",
+    "categoryId": "alimentos",
+    "brand": "Roots To Go",
+    "status": "inquiry",
+    "sku": "712",
+    "tags": [
+      "Snacks e salgados"
+    ]
+  },
+  {
+    "id": "713",
+    "name": "LIANE RECHEADO KIDS BRIGADEIRO PC.C/115G",
+    "categoryId": "alimentos",
+    "brand": "Liane",
+    "status": "inquiry",
+    "sku": "713",
+    "tags": [
+      "Biscoitos, torradas e similares"
+    ]
+  },
+  {
+    "id": "714",
+    "name": "LIANE RECHEADO KIDS CHOCOLATE PC.C/115G",
+    "categoryId": "alimentos",
+    "brand": "Liane",
+    "imageUrl": "assets/products/714.webp",
+    "status": "inquiry",
+    "sku": "714",
+    "tags": [
+      "Biscoitos, torradas e similares"
+    ]
+  },
+  {
+    "id": "715",
+    "name": "LIANE RECHEADO KIDS MORANGO PC.C/115G",
+    "categoryId": "alimentos",
+    "brand": "Liane",
+    "imageUrl": "assets/products/715.webp",
+    "status": "inquiry",
+    "sku": "715",
+    "tags": [
+      "Biscoitos, torradas e similares"
+    ]
+  },
+  {
+    "id": "716",
+    "name": "LIANE WAFER MOUSSE DE LIMAO PC.C/70G",
+    "categoryId": "alimentos",
+    "brand": "Liane",
+    "imageUrl": "assets/products/716.webp",
+    "status": "inquiry",
+    "sku": "716",
+    "tags": [
+      "Biscoitos, torradas e similares"
+    ]
+  },
+  {
+    "id": "717",
+    "name": "LIANE CREAM CRACKER PC.C/270G",
+    "categoryId": "alimentos",
+    "brand": "Liane",
+    "status": "inquiry",
+    "sku": "717",
+    "tags": [
+      "Biscoitos, torradas e similares"
+    ]
+  },
+  {
+    "id": "718",
+    "name": "NUDE KIDS CHOCOLATE CX.C/180ML",
+    "categoryId": "alimentos",
+    "brand": "Nude",
+    "status": "inquiry",
+    "sku": "718",
+    "tags": [
+      "Bebidas"
+    ]
+  },
+  {
+    "id": "719",
+    "name": "MOVING PROTEIN PRO 20G ABAC./HORTELA FD.C/6X310ML",
+    "categoryId": "suplementos",
+    "brand": "Moving",
+    "status": "inquiry",
+    "sku": "719",
+    "tags": [
+      "Proteínas, creatina e nutrição esportiva"
+    ]
+  },
+  {
+    "id": "720",
+    "name": "TEMPERO LEMON PEPPER A GRANEL",
+    "categoryId": "alimentos",
+    "status": "inquiry",
+    "sku": "720",
+    "tags": [
+      "Temperos e especiarias",
+      "venda por kg"
+    ]
+  }
+]
