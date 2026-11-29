@@ -9,9 +9,10 @@
   <title>Raylis | Produtos Naturais</title>
   <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml" />
   <link rel="stylesheet" href="./styles/contacts.css" />
+  <link rel="preload" href="./assets/fonts/manrope.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="./styles.css" />
   <script type="module" src="./src/app.mjs"></script>
-  <meta name="raylis-design" content="catalogo-mobile-v2" />
+  <meta name="raylis-design" content="catalogo-editorial-v3" />
 </head>
 <body id="inicio">
   <a class="skip-link" href="#catalogo">Ir para o catálogo</a>
@@ -50,20 +51,21 @@
     <section class="hero" aria-labelledby="hero-title">
       <div class="container hero-card" id="hero-card">
         <div class="hero-content">
-          <p class="hero-kicker"><span class="location-dot"></span> JAGUARIBARA · CE</p>
-          <h1 id="hero-title">Produtos naturais.<br><em>Perto de você.</em></h1>
-          <p class="hero-description">Encontre os produtos da Raylis e consulte nossa loja.</p>
+          <h1 id="hero-title">O natural faz parte<br class="hero-break"> do <em>seu dia.</em></h1>
+          <p class="hero-description">Sua loja de produtos naturais.</p>
+          <span class="hero-location">JAGUARIBARA · CE</span>
         </div>
         <div class="hero-search">
           <p class="search-heading">O que você procura?</p>
           <form id="search-form" class="search-field" role="search">
             <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8" /><path d="m16 16 5 5" /></svg>
             <label class="sr-only" for="search-input">Buscar produtos</label>
-            <input id="search-input" type="search" name="q" placeholder="Ex.: chá, granola, vitamina C" enterkeyhint="search" autocomplete="off" />
+            <input id="search-input" type="search" name="q" placeholder="Qual produto você procura?" enterkeyhint="search" autocomplete="off" />
             <button class="search-clear" id="search-clear" type="button" aria-label="Limpar busca" hidden>×</button>
             <button type="submit" class="search-submit">Buscar</button>
           </form>
-          <p id="search-summary" class="search-summary" hidden></p>
+          <p id="search-summary" class="search-summary" aria-live="polite" hidden></p>
+          <div class="search-shortcuts" id="search-shortcuts" aria-label="Atalhos de busca"></div>
         </div>
       </div>
     </section>
@@ -71,7 +73,7 @@
     <section id="categorias" class="categories-section" aria-labelledby="categories-title">
       <div class="container">
         <div class="section-heading compact-heading">
-          <div><h2 id="categories-title">Explore por categoria</h2></div>
+          <div><h2 id="categories-title">Encontre por categoria</h2></div>
           <div class="rail-controls" aria-label="Navegar pelas categorias" hidden>
             <button id="category-prev" type="button" aria-label="Categorias anteriores"><span aria-hidden="true">←</span></button>
             <button id="category-next" type="button" aria-label="Próximas categorias"><span aria-hidden="true">→</span></button>
@@ -81,10 +83,17 @@
       </div>
     </section>
 
+    <section id="featured" class="featured-section" aria-labelledby="featured-title" hidden>
+      <div class="container">
+        <div class="section-heading featured-heading"><h2 id="featured-title">Nas prateleiras</h2><a href="?fotos=1#catalogo">Ver com foto <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></div>
+        <p class="featured-intro">Uma seleção do nosso catálogo com fotos reais.</p>
+        <div id="featured-products" class="featured-products"></div>
+      </div>
+    </section>
     <section id="catalogo" class="catalog-section" aria-labelledby="catalog-title">
       <div class="container">
         <div class="section-heading catalog-heading">
-          <div><h2 id="catalog-title">Catálogo</h2></div>
+          <div><h2 id="catalog-title">Todos os produtos</h2></div>
           <p class="catalog-subtitle">Consulte produtos, preços e disponibilidade com a loja.</p>
         </div>
         <div id="demo-notice" class="demo-notice" hidden role="status">
@@ -98,7 +107,7 @@
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M7 12h10M10 17h4" /></svg><span>Filtros</span><span class="filter-badge" id="filter-badge" hidden>0</span>
             </button>
             <div class="sort-field"><label class="sr-only" for="sort-select">Ordenar produtos</label>
-              <select id="sort-select"><option value="name-asc">Nome: A a Z</option><option value="name-desc">Nome: Z a A</option><option value="newest">Mais recentes</option></select>
+              <select id="sort-select"><option value="relevance">Mais relevantes</option><option value="name-asc">Nome: A a Z</option><option value="name-desc">Nome: Z a A</option><option value="photos">Com foto primeiro</option></select>
             </div>
           </div>
         </div>
@@ -110,7 +119,9 @@
             <div class="filter-header"><h3 id="filters-title">Refinar resultados</h3><button type="button" id="filter-close" class="icon-button" aria-label="Fechar filtros">×</button></div>
             <fieldset class="filter-group"><legend>Categorias</legend><div id="filter-categories" class="filter-category-list"></div></fieldset>
             <div class="filter-group"><label for="brand-select">Marca</label><select id="brand-select"><option value="">Todas as marcas</option></select></div>
-            <fieldset class="filter-group"><legend>Disponibilidade</legend>
+            <div class="filter-group"><label for="family-select">Tipo de produto</label><select id="family-select"><option value="">Todos os tipos</option></select></div>
+            <label class="radio-line photo-filter"><input id="photo-only" type="checkbox" /> Apenas produtos com foto</label>
+            <fieldset class="filter-group" id="availability-group"><legend>Disponibilidade</legend>
               <label class="radio-line"><input type="radio" name="availability" value="all" checked /> Todos</label>
               <label class="radio-line"><input type="radio" name="availability" value="available" /> Disponíveis</label>
               <label class="radio-line"><input type="radio" name="availability" value="inquiry" /> Sob consulta</label>

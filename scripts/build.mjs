@@ -8,13 +8,14 @@ export const PROJECT_ROOT = resolve(fileURLToPath(new URL('../', import.meta.url
 export const OUTPUT_DIR = resolve(PROJECT_ROOT, 'dist');
 export const ROOT_FILES = Object.freeze(['index.html', 'styles.css', '_headers', 'data/products.json']);
 export const PUBLIC_DIRS = Object.freeze({
-  assets: ['.svg', '.png', '.jpg', '.jpeg', '.webp', '.avif', '.gif', '.ico'],
+  assets: ['.svg', '.png', '.jpg', '.jpeg', '.webp', '.avif', '.gif', '.ico', '.woff2'],
   styles: ['.css'],
   src: ['.mjs', '.js']
 });
 
 export function isAllowedPublicAsset(directory, filename) {
   if (!filename || filename.startsWith('.') || filename.includes('/') || filename.includes('\\')) return false;
+  if(directory==="assets" && ["Fraunces-OFL.txt","Manrope-OFL.txt"].includes(filename))return true;
   const extensions = PUBLIC_DIRS[directory];
   return Array.isArray(extensions) && extensions.includes(extname(filename).toLowerCase());
 }

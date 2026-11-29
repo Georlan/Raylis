@@ -36,21 +36,36 @@ export function cleanProducts(input) {
     return true;
   });
 }
-export function matchesProduct(item, {q="", category="", brand="", availability="all"}={}) {
+// Variantes comuns de escrita: ampliar a busca sem inventar propriedades.
+function searchNormalize(value){
+  return normalize(value).replace(/\bcreatine\b/g,"creatina");
+}
+function searchScore(item,q){
+  const terms=searchNormalize(q).split(" ").filter(Boolean);
+  if(!terms.length)return 0;
+  const name=searchNormalize(item.name);
+  const primary=searchNormalize([item.name,item.brand].join(" "));
+  return (name===terms.join(" ")?100:0)+(terms.every(t=>name.includes(t))?50:0)+(terms.every(t=>primary.includes(t))?25:0)+terms.filter(t=>name.includes(t)).length*5;
+}
+export function matchesProduct(item, {q="", category="", brand="", availability="all", family="", photos=false}={}) {
   if (category && item.categoryId !== category) return false;
   if (brand && item.brand !== brand) return false;
+  if (family && !(item.tags || []).includes(family)) return false;
+  if (photos && !sanitizeImageSrc(item.imageUrl)) return false;
   if (availability === "available" && item.status !== "available") return false;
   if (availability === "inquiry" && item.status !== "inquiry") return false;
-  const query = normalize(q);
+  const query = searchNormalize(q);
   if (!query) return true;
   const categoryName = CATEGORIES.find(c => c.id === item.categoryId)?.name ?? "";
-  const searchText = normalize([item.name, item.brand, item.shortDescription, item.categoryId, categoryName, ...(Array.isArray(item.tags) ? item.tags : [])].join(" "));
+  const searchText = searchNormalize([item.name, item.brand, item.shortDescription, item.categoryId, categoryName, ...(Array.isArray(item.tags) ? item.tags : [])].join(" "));
   return query.split(" ").every(term => searchText.includes(term));
 }
 export function selectProducts(items, filters={}) {
   const matched = items.filter(item => matchesProduct(item,filters));
   const sort = filters.sort || "name-asc";
   return matched.sort((a,b) => {
+    if(sort==="relevance"){const delta=searchScore(b,filters.q||"")-searchScore(a,filters.q||"");if(delta)return delta;}
+    if(sort==="photos"){const delta=Number(!!sanitizeImageSrc(b.imageUrl))-Number(!!sanitizeImageSrc(a.imageUrl));if(delta)return delta;}
     if(sort==="name-desc") return collator.compare(b.name,a.name);
     if(sort==="newest") {
       const d = (Date.parse(b.addedAt || "") || 0) - (Date.parse(a.addedAt || "") || 0);

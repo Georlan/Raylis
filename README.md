@@ -4,9 +4,9 @@ Base inicial do site/catálogo digital da **Raylis Produtos Naturais**, criada p
 
 **Estado (28/11/2026):** catálogo real inicial importado com 707 produtos, dos 717 registros originais, incluindo 23 fotografias reais. Todos os itens estão sob consulta. A versão pública não exibe itens fictícios como mercadorias reais.
 
-## Interface mobile-first — Raylis 2.0
+## Interface mobile-first — Raylis 3.0
 
-A interface prioriza busca e descoberta do catálogo. A nova abertura tipográfica não usa fotografia gerada; categorias têm ícones vetoriais e nomes visíveis. Produtos sem fotos reais exibem um aviso neutro, não uma representação fictícia. O logotipo oficial, a busca sem acentos, os filtros, a paginação, o modo demo, o catálogo JSON e os canais oficiais foram preservados.
+A interface prioriza busca e descoberta do catálogo. A abertura editorial usa Fraunces e Manrope locais; categorias em formato de prateleira, atalhos de busca, fotos reais em destaque e listagem compacta. Produtos sem fotos reais exibem um aviso neutro, não uma representação fictícia. O logotipo oficial, a busca sem acentos, os filtros, a paginação, o modo demo, o catálogo JSON e os canais oficiais foram preservados.
 
 - Busca com botão explícito antes das categorias, campo de 16 px e retorno de contagem.
 - Categorias em grade, duas colunas no celular, sem trilho obrigatório.
@@ -20,8 +20,8 @@ A interface prioriza busca e descoberta do catálogo. A nova abertura tipográfi
 
 - Layout responsivo para celulares, tablets e desktop.
 - Pesquisa por nome, categoria, marca, descrição e tags (insensível a acentos).
-- Filtros por categoria, marca e disponibilidade, com contadores e remoção rápida.
-- Ordenação alfabética e por data de cadastro.
+- Filtros por categoria, tipo, marca, foto e disponibilidade quando relevante, com contadores e remoção rápida.
+- Ordenação por relevância, nome e presença de foto.
 - Carregamento progressivo de 12 em 12 produtos (não renderiza 500 cards de uma só vez).
 - Painel de detalhes de produto e espaço reservado para fotos.
 - Estado vazio apropriado enquanto o catálogo real é preparado.
