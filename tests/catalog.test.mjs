@@ -51,3 +51,14 @@ test("impede URLs de imagem perigosas",()=>{
   assert.equal(sanitizeImageSrc("assets/foto.jpg"),"assets/foto.jpg");
   assert.equal(sanitizeImageSrc("https://exemplo.com/foto.webp"),"https://exemplo.com/foto.webp");
 });
+
+test("busca por creatina prioriza o nome e reconhece creatine",()=>{
+  const products=[
+    {id:"1",name:"Whey",categoryId:"suplementos",tags:["Proteínas, creatina e nutrição esportiva"]},
+    {id:"2",name:"Creatine 300G",categoryId:"suplementos",imageUrl:"assets/products/2.webp"}
+  ];
+  assert.deepEqual(selectProducts(products,{q:"creatina",sort:"relevance"}).map(p=>p.id),["2","1"]);
+  assert.deepEqual(selectProducts(products,{photos:true}).map(p=>p.id),["2"]);
+  assert.deepEqual(selectProducts(products,{family:"Proteínas, creatina e nutrição esportiva"}).map(p=>p.id),["1"]);
+  assert.equal(selectProducts(products,{sort:"photos"})[0].id,"2");
+});
